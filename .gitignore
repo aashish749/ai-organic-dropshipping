@@ -1,0 +1,21 @@
+# secrets
+api-keys
+.env*
+
+# videos and media live in the Hub / on each computer, not in git
+*.mp4
+*.mov
+*.webm
+*.m4a
+*.wav
+*.mp3
+products/*/assets/**
+products/*/inspiration/**
+products/*/.frames/
+!products/*/assets/**/
+!products/*/inspiration/
+
+# local tool state
+.playwright-mcp/
+.DS_Store
+__pycache__/

@@ -1,0 +1,32 @@
+# Rules
+
+- **Folder layout (keep it this simple, don't add folders unasked):**
+  ```
+  products/<product>/
+    product.md        notes on the product
+    library.json      ONE file describing every video below. Read this first; don't re-watch videos.
+    assets/hooks/     our hook clips
+    assets/body/      our body clips
+    assets/cta/       our CTA clips
+    assets/images/    product + reference photos
+    inspiration/      competitor reels for this product
+    .frames/          hidden: one frame-grid image per video (operator doesn't need to see these)
+  ```
+- **Every new video (ours or competitor) gets processed right away:**
+  1. Frame grid → `.frames/<video-name>--every-<N>s.jpg`. Interval: 0.5s for clips up to ~15s, then wider so the grid stays ~30 frames (`N = max(0.5, duration/30)` rounded to 0.5). One image per video, never loose frame files. Homebrew ffmpeg has no drawtext, so the interval goes in the file name instead of on the frames.
+  2. Audio: check the level, and transcribe with `whisper-cli` + `~/.cache/whisper-models/ggml-large-v3-turbo-q5_0.bin`. Single words like "you" / "Oh" on quiet audio are Whisper hallucinations = no speech.
+  3. Add an entry to `library.json`: file, frames, role (hook/body/cta/inspiration), source, duration, resolution, setting, people, camera, on-screen captions (exact text + timing), audio, product look, shot-by-shot list with timestamps, edit notes (cut points, reusable bits). Competitor entries also get account, URL and plays.
+- **Competitor link given → pull it myself:** use Apify (`apify~instagram-scraper`, `directUrls`; key = FIRST `apify_api_…` in `api-keys`, second is a backup) to get plays, likes, comments, post date, caption, music, and the original video WITH audio (operator's own downloads are often trimmed/muted). Save to `inspiration/` named `<account>-<views>-<what-happens>-<length>.mp4`, then do the frame grid + library entry, including stats and `why_it_works`.
+- **CapCut drafts:** follow `capcut-editing/caption-style-rules.md` for every caption (TikTok look, 1–2 lines, never off-frame). Build drafts with `capcut-editing/build-capcut-drafts.py`.
+- **Editing happens in CapCut, done by the operator.** I don't cut/assemble final videos with ffmpeg unless asked. ffmpeg is only for analysis (frame grids, audio checks) and the Topaz upscale.
+- **Descriptive file names, always.** Every file I save gets a name that tells what's inside without opening it (e.g. `holy-bible-with-white-light-bookstore.jpg`, not `photo-3.jpg`). Lowercase, words joined with dashes.
+
+# Organic Hub (the team site)
+
+- The Hub is where the team's work lives: products, concepts, briefs, today's videos (who makes what), clips, finished videos, chat.
+  Use the `organic-hub` MCP tools for it, acting as the person who's signed in (`whoami`).
+- If the `organic-hub` tools aren't there: Hub → avatar menu → **Connect Claude Code** → paste the command → restart Claude Code.
+- Skills for the common jobs: `hub-my-videos` (what to make), `hub-upload-clips`, `hub-post-video` (#number + link),
+  `hub-new-product`, `hub-brief`, `hub-handpicked` (admin's Mac only).
+- `products/<product>/product.md` keeps the Hub product id so folder and Hub stay matched.
+- Big files (clips, finals) go to the Hub; this folder is for working files. Never commit videos to git.

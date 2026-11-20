@@ -1,0 +1,263 @@
+{
+  "product": "book-light",
+  "product_summary": "Clear acrylic LED panel that lays flat on a book page and lights the whole page evenly. Side bar has buttons + digital display (shows brightness level, e.g. 01/03/05/09/25). Light modes: warm amber, neutral, cool white. Can also stand upright on its base like a mini desk lamp.",
+  "frames_note": "Each video has one frame grid in .frames/ named <video-name>--every-<N>s.jpg. Read grids left-to-right, top-to-bottom: frame 1 = 0s, frame 2 = N s, etc. No timestamps are printed on the frames.",
+  "videos": [
+    {
+      "file": "assets/hooks/hook-red-cloth-cross-unwrap-reveals-bible-and-light-bookstore-5s.mp4",
+      "frames": ".frames/hook-red-cloth-cross-unwrap-reveals-bible-and-light-bookstore-5s--every-0.5s.jpg",
+      "role": "hook",
+      "source": "ours (AI generated, Higgsfield)",
+      "duration_s": 5.04,
+      "resolution": "480x854 (needs Topaz upscale for posting)",
+      "setting": "Bright bookstore aisle, shelves of books, ceiling spotlights. Barnes & Noble style 'Bestsellers' signage visible in background from 3.5s.",
+      "people": "Woman's hands only, dark burgundy nail polish, grey knit sweater sleeves. No face.",
+      "camera": "Handheld POV, static framing, slight natural sway.",
+      "captions_on_screen": "none",
+      "audio": "Near silent (about -40 dB), no voiceover. Add music in edit.",
+      "product_look": "Light housing is WHITE/light grey here (other clips are black). Light is OFF.",
+      "shots": [
+        {
+          "start": 0.0,
+          "end": 3.0,
+          "what": "Hands hold up a red satin drawstring bag with a gold embroidered cross, bookstore behind. Gift-reveal tension."
+        },
+        {
+          "start": 3.0,
+          "end": 3.5,
+          "what": "Bag is pulled off upward, black Bible corner appears."
+        },
+        {
+          "start": 3.5,
+          "end": 5.04,
+          "what": "Reveal: black 'HOLY BIBLE' (gold Jerusalem cross) held with the clear light panel standing behind it; thumb on the panel's round power button."
+        }
+      ],
+      "edit_notes": "Best cut point 3.0s (start of unwrap). 3.5-5.0 is a clean product+Bible reveal shot. Gift/surprise angle. Housing colour mismatch if combined with black-housing clips."
+    },
+    {
+      "file": "assets/hooks/hook-light-panel-held-over-bible-star-blanket-5s.mp4",
+      "frames": ".frames/hook-light-panel-held-over-bible-star-blanket-5s--every-0.5s.jpg",
+      "role": "hook",
+      "source": "ours",
+      "duration_s": 5.04,
+      "resolution": "480x854 (needs Topaz upscale for posting)",
+      "setting": "Daytime bedroom, bed with blue blanket with white stars, wooden wardrobe doors behind. Black 'HOLY BIBLE' with gold cross lies closed on the blanket.",
+      "people": "Hands only (no nail polish). No face.",
+      "camera": "Handheld POV, slight movement; goes soft-focus during the button close-up.",
+      "captions_on_screen": "none (this is the no-text version of the first 5s of body-panel-over-bible-then-lit-page-closeups-star-blanket-11s)",
+      "audio": "Near silent (about -43 dB), no voiceover.",
+      "product_look": "BLACK housing, light OFF, protective film still on panel at start.",
+      "shots": [
+        {
+          "start": 0.0,
+          "end": 2.0,
+          "what": "Panel held over the Bible; hand peels the protective film off the clear panel (unboxing feel)."
+        },
+        {
+          "start": 2.0,
+          "end": 3.5,
+          "what": "Close-up of finger pressing buttons on the black side bar; background blurry."
+        },
+        {
+          "start": 3.5,
+          "end": 5.04,
+          "what": "Bare clear panel tilted above the closed Bible on the star blanket."
+        }
+      ],
+      "edit_notes": "Film-peel at 0-2s is the satisfying moment. Light never turns on in this clip, so it needs a body clip showing the glow after it."
+    },
+    {
+      "file": "assets/body/body-panel-over-bible-then-lit-page-closeups-star-blanket-11s.mp4",
+      "frames": ".frames/body-panel-over-bible-then-lit-page-closeups-star-blanket-11s--every-0.5s.jpg",
+      "role": "body (actually hook + body in one; first 5.5s = same footage as hook-light-panel-held-over-bible-star-blanket-5s)",
+      "source": "ours (edited)",
+      "duration_s": 11.04,
+      "resolution": "720x1280",
+      "setting": "Same star-blanket bedroom by day, then darker shots of lit pages.",
+      "people": "Hands only.",
+      "camera": "Handheld POV, close-ups.",
+      "captions_on_screen": "'If you read books...📚' white text, top centre, 0.0-5.5s only. Nothing after.",
+      "audio": "NO audio track at all. Must add music.",
+      "product_look": "Black housing; light ON from 6s in warm, neutral and cool white. Display shows 01, 03, 05, 09.",
+      "shots": [
+        {
+          "start": 0.0,
+          "end": 5.5,
+          "what": "Film peel + button press + panel over closed Bible (same as hook clip) with caption."
+        },
+        {
+          "start": 5.5,
+          "end": 6.0,
+          "what": "White flash transition."
+        },
+        {
+          "start": 6.0,
+          "end": 6.5,
+          "what": "Lit open Bible at Psalm 23 / 24, warm-neutral glow."
+        },
+        {
+          "start": 6.5,
+          "end": 8.0,
+          "what": "Tilted close-up of cool-white lit page; display counts up 01 → 03 → 05 (brightness levels)."
+        },
+        {
+          "start": 8.0,
+          "end": 9.5,
+          "what": "Panel on a book page: warm amber, then neutral, then cool (colour modes), display 09."
+        },
+        {
+          "start": 9.5,
+          "end": 11.04,
+          "what": "Extreme close-up of an evenly lit NOVEL page (not Bible text)."
+        }
+      ],
+      "edit_notes": "6.5-8.0 = brightness demo, 8.0-9.5 = colour-mode demo; both reusable. Last 1.5s is a novel page, which works for a general-reader angle and is off-topic for a Bible angle."
+    },
+    {
+      "file": "assets/body/body-bible-reading-outdoors-then-night-psalm-philippians-10s.mp4",
+      "frames": ".frames/body-bible-reading-outdoors-then-night-psalm-philippians-10s--every-0.5s.jpg",
+      "role": "body",
+      "source": "ours (edited)",
+      "duration_s": 10.05,
+      "resolution": "720x1280",
+      "setting": "0-3s: UK back garden by day (red-brick house, fence, grey garden chairs, grass, overcast). 3s on: same garden at night, dark background.",
+      "people": "Hands only.",
+      "camera": "Handheld POV; night shots are close-ups of the page.",
+      "captions_on_screen": "none",
+      "audio": "Background audio present (about -18 dB), no voiceover. Likely music.",
+      "product_look": "Black housing with display ('25' in night shots). Warm amber + cool white modes. Also shown standing upright on its base.",
+      "shots": [
+        {
+          "start": 0.0,
+          "end": 1.0,
+          "what": "Day: hand pulls the panel out and shows it, garden behind."
+        },
+        {
+          "start": 1.0,
+          "end": 2.0,
+          "what": "Panel laid on a Bible open at John 1 in hand."
+        },
+        {
+          "start": 2.0,
+          "end": 3.0,
+          "what": "Hand makes a finger-flick/snap gesture over the book (transition trigger to night)."
+        },
+        {
+          "start": 3.0,
+          "end": 4.5,
+          "what": "Night: Psalm 23 page glowing warm amber."
+        },
+        {
+          "start": 4.5,
+          "end": 5.5,
+          "what": "John 1 page glowing warm."
+        },
+        {
+          "start": 5.5,
+          "end": 7.5,
+          "what": "Philippians 4 page: cool white → warm → cool white (colour switching), display '25'."
+        },
+        {
+          "start": 7.5,
+          "end": 9.0,
+          "what": "John 1 in cool white, hand holding the side bar."
+        },
+        {
+          "start": 9.0,
+          "end": 10.05,
+          "what": "Panel standing upright on its base above an open Bible (Philippians 4, red ribbon), like a desk lamp."
+        }
+      ],
+      "edit_notes": "Finger flick at 2.0-3.0s is a strong day-to-night transition. 3.0-9.0 is a run of lit Bible verses. 9.0-10.0 shows the desk-lamp mode, a good closing / CTA backdrop."
+    },
+    {
+      "file": "assets/body/body-hand-slides-light-onto-psalm-23-in-bed-glow-3s.mp4",
+      "frames": ".frames/body-hand-slides-light-onto-psalm-23-in-bed-glow-3s--every-0.5s.jpg",
+      "role": "body",
+      "source": "ours",
+      "duration_s": 3.02,
+      "resolution": "720x1280",
+      "setting": "Dark bedroom at night, grey crumpled duvet. Bible open at Psalm 23.",
+      "people": "One hand.",
+      "camera": "Static top-down-ish angle.",
+      "captions_on_screen": "none",
+      "audio": "Background audio present (about -15 dB), no voiceover.",
+      "product_look": "Black housing, display shows '25', warm amber glow.",
+      "shots": [
+        {
+          "start": 0.0,
+          "end": 1.0,
+          "what": "Hand slides the panel down onto the Psalm 23 page; display lights up."
+        },
+        {
+          "start": 1.0,
+          "end": 3.02,
+          "what": "Panel lies flat, whole page glowing warm, hand resting on the side bar. Calm, cosy."
+        }
+      ],
+      "edit_notes": "Cleanest 'it lights the whole page' shot. 1.0-3.0 works as a still-ish background for CTA text."
+    },
+    {
+      "file": "inspiration/readgloow-9m-if-you-read-books-film-peel-over-novel-then-lit-pages-11s.mp4",
+      "frames": ".frames/readgloow-9m-if-you-read-books-film-peel-over-novel-then-lit-pages-11s--every-0.5s.jpg",
+      "role": "inspiration",
+      "source": "competitor @readgloow (ReadGlow, thereadglow.com)",
+      "url": "https://www.instagram.com/reel/DSKtnhUAJ5t/",
+      "posted": "2025-12-12",
+      "stats_checked": "2026-11-17",
+      "plays": 9516802,
+      "likes": 330672,
+      "comments": 1641,
+      "post_caption": "Tag that book addict ✨📚 #reader #bookworm #readinglight #bookish #books",
+      "duration_s": 11.07,
+      "resolution": "720x1280",
+      "setting": "Daytime bedroom, blue blanket with white stars, wooden wardrobe behind. Book on the blanket is the novel 'Book Lovers' by Emily Henry (yellow/pink/blue cover). Later shots are dark, close-ups of lit novel pages.",
+      "people": "Hands only, no face.",
+      "camera": "Handheld POV, close-ups, no tripod.",
+      "captions_on_screen": "0.0-5.5s 'If you read books...📚' / 5.5-11.07s 'Thank me later ✨📖'. White text, top-centre, native IG/TikTok font, no box.",
+      "audio": "Trending music: Taylor Swift - Cruel Summer (IG library sound). No voiceover.",
+      "product_look": "Black housing with display (02, 03, 09). Warm, neutral and cool white modes.",
+      "shots": [
+        {
+          "start": 0.0,
+          "end": 2.0,
+          "what": "Panel held over the novel; protective film peeled off."
+        },
+        {
+          "start": 2.0,
+          "end": 3.5,
+          "what": "Close-up of finger pressing the side-bar buttons; background soft."
+        },
+        {
+          "start": 3.5,
+          "end": 5.5,
+          "what": "Clear panel tilted above the closed novel."
+        },
+        {
+          "start": 5.5,
+          "end": 6.0,
+          "what": "Hard cut to a bright glowing page (the light turns on) - caption switches to 'Thank me later'."
+        },
+        {
+          "start": 6.0,
+          "end": 7.5,
+          "what": "Lit novel page, then a tilted close-up of the display counting brightness 02 → 03."
+        },
+        {
+          "start": 7.5,
+          "end": 9.0,
+          "what": "Colour modes: neutral → warm amber → neutral, display 09."
+        },
+        {
+          "start": 9.0,
+          "end": 11.07,
+          "what": "Extreme close-up of an evenly lit novel page."
+        }
+      ],
+      "why_it_works": "Two-beat caption: 'If you read books...' calls out the audience, then 'Thank me later' lands exactly when the light turns on. The satisfying film peel holds attention for the first 5s, and the light-on cut is the payoff. A trending song does the rest.",
+      "our_copy": "assets/body/body-panel-over-bible-then-lit-page-closeups-star-blanket-11s.mp4 is our recreation (novel swapped for a Bible in 0-6s; same lit-page shots after). assets/hooks/hook-light-panel-held-over-bible-star-blanket-5s.mp4 is the first 5s with no caption, ready for a new hook text.",
+      "music_file": "inspiration/readgloow-cruel-summer-music-from-reel-11s.m4a (audio pulled from the reel; beat drop at ~5.4s)"
+    }
+  ]
+}
