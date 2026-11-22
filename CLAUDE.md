@@ -1,5 +1,6 @@
 # Rules
 
+- **Root layout:** `products/` (per product), `editing/` (`capcut/`, `remotion/`), `workflow/` (plans + rules: `step-2-concepts.md`, `universal-prompt.md`, `hook-rules.md`), `CLAUDE.md`, `api-keys`. Tool folders (.playwright-mcp, .claude, .vscode, .mcp.json) stay in root but are hidden in VS Code.
 - **Folder layout (keep it this simple, don't add folders unasked):**
   ```
   products/<product>/
@@ -15,9 +16,9 @@
 - **Every new video (ours or competitor) gets processed right away:**
   1. Frame grid → `.frames/<video-name>--every-<N>s.jpg`. Interval: 0.5s for clips up to ~15s, then wider so the grid stays ~30 frames (`N = max(0.5, duration/30)` rounded to 0.5). One image per video, never loose frame files. Homebrew ffmpeg has no drawtext, so the interval goes in the file name instead of on the frames.
   2. Audio: check the level, and transcribe with `whisper-cli` + `~/.cache/whisper-models/ggml-large-v3-turbo-q5_0.bin`. Single words like "you" / "Oh" on quiet audio are Whisper hallucinations = no speech.
-  3. Add an entry to `library.json`: file, frames, role (hook/body/cta/inspiration), source, duration, resolution, setting, people, camera, on-screen captions (exact text + timing), audio, product look, shot-by-shot list with timestamps, edit notes (cut points, reusable bits). Competitor entries also get account, URL and plays.
+  3. Add an entry to `library.json`: file, frames, (generated clips: the exact `prompt` + `references` list of every image/video given to the model), role (hook/body/cta/inspiration), source, duration, resolution, setting, people, camera, on-screen captions (exact text + timing), audio, product look, shot-by-shot list with timestamps, edit notes (cut points, reusable bits). Competitor entries also get account, URL and plays.
 - **Competitor link given → pull it myself:** use Apify (`apify~instagram-scraper`, `directUrls`; key = FIRST `apify_api_…` in `api-keys`, second is a backup) to get plays, likes, comments, post date, caption, music, and the original video WITH audio (operator's own downloads are often trimmed/muted). Save to `inspiration/` named `<account>-<views>-<what-happens>-<length>.mp4`, then do the frame grid + library entry, including stats and `why_it_works`.
-- **CapCut drafts:** follow `capcut-editing/caption-style-rules.md` for every caption (TikTok look, 1–2 lines, never off-frame). Build drafts with `capcut-editing/build-capcut-drafts.py`.
+- **CapCut drafts:** follow `editing/capcut/caption-style-rules.md` for every caption (TikTok look, 1–2 lines, never off-frame). Build drafts with `editing/capcut/build-capcut-drafts.py`.
 - **Editing happens in CapCut, done by the operator.** I don't cut/assemble final videos with ffmpeg unless asked. ffmpeg is only for analysis (frame grids, audio checks) and the Topaz upscale.
 - **Descriptive file names, always.** Every file I save gets a name that tells what's inside without opening it (e.g. `holy-bible-with-white-light-bookstore.jpg`, not `photo-3.jpg`). Lowercase, words joined with dashes.
 
@@ -30,3 +31,8 @@
   `hub-new-product`, `hub-brief`, `hub-handpicked` (admin's Mac only).
 - `products/<product>/product.md` keeps the Hub product id so folder and Hub stay matched.
 - Big files (clips, finals) go to the Hub; this folder is for working files. Never commit videos to git.
+- **Image model, always:** Higgsfield GPT Image 2.6 Sunburst (`gpt_image_2_6`), `resolution: 2k`, `quality: high`. Every image (start frames, packaging, anything), no other model unless the operator says so.
+- **Generated images:** EVERY image I generate (start/end frames, packaging, references, anything) goes to the product's **Images** section in the Hub right away, without being asked
+  (`start_upload` / `finish_upload` with kind `image`): the ORIGINAL full-quality file, `video_id` = the #number it's for,
+  the exact prompt and model (no video number? leave `video_id` out). Skip rejected variants. File names start with the video number when there is one: `228-start-frame-<what>.png`.
+- Product photos: `get_product` returns the Details-page photos as full-quality links.

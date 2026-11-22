@@ -19,3 +19,8 @@ products/*/.frames/
 .playwright-mcp/
 .DS_Store
 __pycache__/
+
+# remotion
+editing/remotion/node_modules/
+editing/remotion/out/
+editing/remotion/public/

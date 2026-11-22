@@ -10,7 +10,7 @@ description: Use when someone asks to write or improve a brief in the Organic Hu
    - `## Shot plan`, `## Set & props`, `## Cast`, `## Captions` … as headings
    - `- …` bullets for steps
    - `> Hook: …` one line per hook to try
-   Follow `universal-prompt.md` and `capcut-editing/caption-style-rules.md` when relevant.
+   Follow `workflow/universal-prompt.md` and `editing/capcut/caption-style-rules.md` when relevant.
 3. `write_brief` with the right target:
    - a video: `video_id`
    - a product's concept: `product` + `concept_id` (Library) or `own_idea_id` (our idea)

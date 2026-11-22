@@ -1,0 +1,11 @@
+{
+  "git.ignoreLimitWarning": true,
+  "files.exclude": {
+    "**/.git": true,
+    "**/.DS_Store": true,
+    ".playwright-mcp": true,
+    ".vscode": true,
+    ".claude": true,
+    ".mcp.json": true
+  }
+}

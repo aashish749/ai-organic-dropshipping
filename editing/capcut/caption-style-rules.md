@@ -13,6 +13,7 @@ Reference images in this folder:
 
 ## The look
 - **Font:** bold, clean sans (TikTok "Classic" look). In CapCut: `CapCutSansText-Bold`, or `DouyinSans` (TikTok's own font, CapCut preset; the operator used it on the v1 body caption).
+- **Case:** normal sentence case like TikTok ("Every Christian wants this 😍"), NEVER ALL CAPS, even if the competitor used caps (operator, 2026-11-21).
 - **Colour:** pure white text, no box/background, no thick outline.
 - **Outline:** thin black stroke (CapCut stroke width ~0.06). NO drop shadow and NO dark background: the soft shadow looked like a dark box behind the text (operator removed it in v1).
 - **Lines:** ONE line, max TWO. Long caption → break into 2 balanced lines, never 3.

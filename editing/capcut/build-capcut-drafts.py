@@ -1,4 +1,10 @@
-import json, copy, uuid, shutil, os, time
+import json, copy, uuid, shutil, os, time, sys, subprocess
+
+# Two ways to run:
+#   python3 build-capcut-drafts.py              -> the original 3 bible-light hook variants (VARIANTS below)
+#   python3 build-capcut-drafts.py <job.json>   -> one draft from a job file:
+#     {"name": "...", "video": "<mp4>", "music": "<m4a or null>", "music_start_s": 0,
+#      "captions": [["TEXT", start_s, end_s], ...]}
 
 ROOT = os.path.expanduser("~/Movies/CapCut/User Data/Projects/com.lveditor.draft")
 TPL = os.path.join(ROOT, ".recycle_bin", "1117")
@@ -51,7 +57,7 @@ def video(mats, path, w, h, dur, src_start, tgt_start, seg_dur, has_audio):
     return s
 
 
-# Caption style = capcut-editing/caption-style-rules.md (TikTok look, matched to the competitor reel)
+# Caption style = editing/capcut/caption-style-rules.md (TikTok look, matched to the competitor reel)
 CAPTION_FONT = "/Applications/CapCut.app/Contents/Resources/Font/SystemFont/CapCutSansText-Bold.otf"
 CAPTION_SIZE = 9.0      # ~58% of frame width for a ~20-char line, like the competitor
 CAPTION_Y = 0.55        # text centre ~22% from the top (CapCut: +1 = top edge, 0 = middle)
@@ -106,37 +112,18 @@ def track(kind, segs):
     return {"id": U(), "type": kind, "segments": segs, "flag": 0, "attribute": 0, "name": "", "is_default_name": True}
 
 
-root = json.load(open(os.path.join(ROOT, "root_meta_info.json")))
-root_tpl = [e for e in root["all_draft_store"] if e["draft_name"].startswith("bible-light")][0]
-now_us = int(time.time() * 1e6)
 
-for name, hook_txt, body_txt in VARIANTS:
-    dst = os.path.join(ROOT, name)
-    if os.path.exists(dst):
-        shutil.rmtree(dst)
-    shutil.copytree(TPL, dst)
-    for f in ["draft_cover.jpg", "draft_info.json.bak", "template-2.tmp"]:
-        p = os.path.join(dst, f)
-        if os.path.exists(p): os.remove(p)
+def probe(path):
+    out = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "stream=codec_type,width,height:format=duration",
+                          "-of", "json", path], capture_output=True, text=True).stdout
+    j = json.loads(out)
+    v = [x for x in j["streams"] if x["codec_type"] == "video"]
+    has_a = any(x["codec_type"] == "audio" for x in j["streams"])
+    return (v[0]["width"] if v else 0), (v[0]["height"] if v else 0), int(float(j["format"]["duration"]) * 1e6), has_a
 
-    media_dir = os.path.join(dst, "Resources", "media")
-    os.makedirs(media_dir, exist_ok=True)
-    hook_p, body_p, music_p = [shutil.copy2(f, media_dir) for f in (HOOK, BODY, MUSIC)]
-    d = copy.deepcopy(base)
-    mats = d["materials"]
-    for k in mats:
-        if isinstance(mats[k], list): mats[k] = []
-    vtrack = track("video", [
-        video(mats, hook_p, 480, 854, 5_038_000, 0, 0, HOOK_DUR, True),
-        video(mats, body_p, 720, 1280, 11_041_667, BODY_START, HOOK_DUR, BODY_DUR, False),
-    ])
-    atrack = track("audio", [audio(mats, music_p, 10_958_367, MUSIC_START, TOTAL)])
-    ttrack = track("text", [text(mats, hook_txt, 0, HOOK_DUR), text(mats, body_txt, HOOK_DUR, BODY_DUR)])
-    d["tracks"] = [vtrack, atrack, ttrack]
-    d["duration"] = TOTAL
-    d["canvas_config"] = {"ratio": "9:16", "width": 1080, "height": 1920, "background": None}
-    d["config"]["video_mute"] = True
 
+def save_draft(name, d, total):
+    dst = d.pop("_dst")
     tl_id = d["id"]  # keep timeline id so Timelines/<id>/ and project.json still match
     s = json.dumps(d, ensure_ascii=False)
     for p in [os.path.join(dst, "draft_info.json"), os.path.join(dst, "Timelines", tl_id, "draft_info.json")]:
@@ -148,7 +135,7 @@ for name, hook_txt, body_txt in VARIANTS:
 
     meta = json.load(open(os.path.join(dst, "draft_meta_info.json")))
     draft_id = U()
-    meta.update(draft_fold_path=dst, draft_id=draft_id, draft_name=name, tm_duration=TOTAL,
+    meta.update(draft_fold_path=dst, draft_id=draft_id, draft_name=name, tm_duration=total,
                 tm_draft_create=now_us, tm_draft_modified=now_us, draft_materials=[
                     {"type": t, "value": []} for t in [0, 1, 2, 3, 6, 7, 8]])
     json.dump(meta, open(os.path.join(dst, "draft_meta_info.json"), "w"), ensure_ascii=False)
@@ -157,9 +144,69 @@ for name, hook_txt, body_txt in VARIANTS:
     e = copy.deepcopy(root_tpl)
     e.update(draft_cover=os.path.join(dst, "draft_cover.jpg"), draft_fold_path=dst, draft_id=draft_id,
              draft_json_file=os.path.join(dst, "draft_info.json"), draft_name=name,
-             tm_draft_create=now_us, tm_draft_modified=now_us, tm_duration=TOTAL,
+             tm_draft_create=now_us, tm_draft_modified=now_us, tm_duration=total,
              draft_timeline_materials_size=len(s))
     root["all_draft_store"].insert(0, e)
     print("built", name)
+
+
+def new_draft(name, files):
+    dst = os.path.join(ROOT, name)
+    if os.path.exists(dst):
+        shutil.rmtree(dst)
+    shutil.copytree(TPL, dst)
+    for f in ["draft_cover.jpg", "draft_info.json.bak", "template-2.tmp"]:
+        p = os.path.join(dst, f)
+        if os.path.exists(p): os.remove(p)
+    media_dir = os.path.join(dst, "Resources", "media")
+    os.makedirs(media_dir, exist_ok=True)
+    copied = [shutil.copy2(f, media_dir) for f in files]
+    d = copy.deepcopy(base)
+    for k in d["materials"]:
+        if isinstance(d["materials"][k], list): d["materials"][k] = []
+    d["_dst"] = dst
+    d["canvas_config"] = {"ratio": "9:16", "width": 1080, "height": 1920, "background": None}
+    d["config"]["video_mute"] = True
+    return d, copied
+
+
+def build_job(job):
+    us = lambda sec: int(round(sec * 1e6))
+    files = [job["video"]] + ([job["music"]] if job.get("music") else [])
+    d, copied = new_draft(job["name"], files)
+    mats = d["materials"]
+    w, h, vdur, has_a = probe(job["video"])
+    tracks = [track("video", [video(mats, copied[0], w, h, vdur, 0, 0, vdur, has_a)])]
+    if job.get("music"):
+        _, _, adur, _ = probe(job["music"])
+        start = us(job.get("music_start_s", 0))
+        tracks.append(track("audio", [audio(mats, copied[1], adur, start, min(vdur, adur - start))]))
+    tracks.append(track("text", [text(mats, t, us(a), us(b) - us(a)) for t, a, b in job["captions"]]))
+    d["tracks"] = tracks
+    d["duration"] = vdur
+    save_draft(job["name"], d, vdur)
+
+
+root = json.load(open(os.path.join(ROOT, "root_meta_info.json")))
+root_tpl = [e for e in root["all_draft_store"] if e["draft_name"].startswith("bible-light")][0]
+now_us = int(time.time() * 1e6)
+
+if len(sys.argv) > 1:
+    build_job(json.load(open(sys.argv[1])))
+    json.dump(root, open(os.path.join(ROOT, "root_meta_info.json"), "w"), ensure_ascii=False)
+    sys.exit(0)
+
+for name, hook_txt, body_txt in VARIANTS:
+    d, (hook_p, body_p, music_p) = new_draft(name, (HOOK, BODY, MUSIC))
+    mats = d["materials"]
+    vtrack = track("video", [
+        video(mats, hook_p, 480, 854, 5_038_000, 0, 0, HOOK_DUR, True),
+        video(mats, body_p, 720, 1280, 11_041_667, BODY_START, HOOK_DUR, BODY_DUR, False),
+    ])
+    atrack = track("audio", [audio(mats, music_p, 10_958_367, MUSIC_START, TOTAL)])
+    ttrack = track("text", [text(mats, hook_txt, 0, HOOK_DUR), text(mats, body_txt, HOOK_DUR, BODY_DUR)])
+    d["tracks"] = [vtrack, atrack, ttrack]
+    d["duration"] = TOTAL
+    save_draft(name, d, TOTAL)
 
 json.dump(root, open(os.path.join(ROOT, "root_meta_info.json"), "w"), ensure_ascii=False)
