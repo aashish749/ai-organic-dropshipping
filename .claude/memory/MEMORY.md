@@ -1,0 +1,44 @@
+- [Project setup](project-setup.md) — testing rules (3 products, 3 days, 10–12 vids), Seedance-only budget, workflow split
+- [Operator style](operator-style.md) — casual, wants automation, direct recommendations
+- [Higgsfield gen rules](higgsfield-gen-rules.md) — Wan 3.0 clips, 480p default (720p only for book text), shortest duration, NO background music (voice only), never generate unasked
+- [Video export preview copies](video-export-preview.md) — always add an Opus-audio (preview) copy so sound plays in VS Code
+- [Topaz CLI upscale](topaz-cli-upscale.md) — tested command: Proteus 480p→1080x1920 via Topaz bundled ffmpeg
+- [Visual notes MCP](visual-notes-mcp.md) — operator notes in Brave extension, read via visual-notes MCP
+- [No heavy workarounds](no-heavy-workarounds.md) — ask before downloading models/tools; whisper model already in ~/.cache/whisper-models
+- [Playwright browser](playwright-browser.md) — Playwright MCP in .mcp.json, own Chrome profile ~/.playwright-profile
+- [Hook rules file pending](hook-rules-file-pending.md) — hook-rules.md is empty on purpose; remind operator to fill it, never write it alone
+- [Remotion editing trial](remotion-editing-trial.md) — Remotion in editing/remotion/, Chrome in ~/.cache, render unsandboxed; CapCut still official
+- [Hub deploy via Vercel CLI](hub-deploy-vercel-cli.md) — Hub repo now ~/Developer/organic-hub (Desktop moved to iCloud, files evicted); git push does not deploy, run `vercel deploy --prod`
+- [Concept picking rules](concept-picking-rules.md) — step 2: Claude reads all concepts itself, no vector search, no AI-feasibility filter
+- [Hub chat: no tables](hub-chat-no-tables.md) — Hub chat shows markdown tables as raw pipes; use lists
+- [Examples, not rules](operator-examples-not-rules.md) — operator percentages/categories are thinking aids, not fixed rules
+- [Approved concepts → Hub](approved-concepts-to-hub.md) — I pitch concepts; approved ones → add_concept + video slot (update_video) + full how-to brief (write_brief)
+- [Hub clips = truth](hub-clips-source-of-truth.md) — detailed library.json entry per generated clip; deleted in Hub = gone, never reuse
+- [Shot breakdown from frames](shot-breakdown-from-frames.md) — split clips only at real cuts in the frame grid; one continuous shot = one gen
+- [Upscale before Hub upload](upscale-before-hub-upload.md) — Topaz-upscale then upload EVERY finished clip right away, never ask; operator deletes what they dislike
+- [Editing = CapCut desktop + Drive](editing-capcut-web-drive.md) — CapCut desktop via Drive; Hub has only a basic clip editor (trim/split/delete, v4.3.0), nothing more
+- [Concept pitch sources](concept-pitch-sources.md) — concepts: text-shortlist ~15, then LOOK at frame grids of all of them before picking; each pitch = video link + Hub link + seconds from frames, or "own idea"; links as [text](url)
+- [Concept plan format](concept-plan-format.md) — competitor breakdown first, then our clip-by-clip plan (seconds, how to make, source tag per clip); mix hook/body/CTA from different videos
+- [Clip generation method](clip-generation-method.md) — start image = competitor first-frame state; per clip: 1 image / start+end / Genjutsu; always flag Genjutsu options
+- [Credit tracking](credit-tracking.md) — shared Higgsfield account; log_credits every job (+rejected), sync_higgsfield; Hub /credits page
+- [No asking for routine steps](no-ask-routine-actions.md) — deploy Hub, commit/push, checks: just do them, never ask first
+- [Hub clip numbers](hub-clip-numbers.md) — clips "clip N", images "img N", finished "final N" in the Hub; save hub_clip in library.json
+- [Mac control permissions](mac-control-permissions.md) — node has Accessibility/Screen/Full Disk; I can drive CapCut export via osascript+screencapture, export into Drive folder
+- [Bible light: faith first](bible-light-faith-first.md) — faith/Scripture must BE the hook for devout Christians, not a viral gag with the Bible as prop
+- [No audio stem splitting](audio-no-stem-splitting.md) — never split voice/music; mute reference video + dialogue as text in prompt + "no music"
+- [Bible visible every shot](bible-visible-every-shot.md) — light always ON a clearly visible Bible (cover/verse), never the light alone
+- [Genjutsu test results](genjutsu-test-results.md) — normal vs Lite; Wan 3.0 video-ref beat Genjutsu swap (#247); mute + trim source, captions via prompt only
+- [Bible light product usage](bible-light-product-usage.md) — sheet on RIGHT page, bar VERTICAL on the outer right edge, buttons top, display below (Details photo 3); mistakes list
+- [Hub media references](hub-media-references.md) — every clip/image upload: prompt + model + references (img N / clip N / link+seconds); deleted refs stay hidden
+- [Product photo references](product-photo-references.md) — product in shot → attach Hub Details photos as refs, never text-only; missing photos = stop and ask
+- [One image at a time](one-image-at-a-time.md) — generate 1, check (even book halves, product height), upload, then next; no 10-at-once batches
+- [Hub Redo requests](hub-redo-requests.md) — 'REDO img N' chat messages from the 👎 button: run the operator's prompt + refs word for word, 1 image
+- [Never remove captions myself](never-remove-captions-from-source.md) — send competitor clips/images as is, prompt says "remove the captions"; no blur/delogo/crop ever
+- [Bible light: grandma audience](bible-light-grandma-audience.md) — target older women/grandmas; concepts from grandma videos preferred, any source OK; reuse clips; pitch own ideas
+- [Competitor hook used as-is](competitor-hook-used-as-is.md) — fitting competitor hook: cut at its pause, use 1:1, our clips after, continue their caption
+- [Clip 59 swap pending](clip59-swap-pending.md) — headlamp-plane video uses defective clip 59; swap in the remade clip + rebuild draft
+- [Dashboard calendar stays](dashboard-calendar-keep.md) — never drop the goal calendar; remove only what operator names
+- [Production system plan](production-system-plan.md) — 20 videos/day plan: videos list (v5.0), kit+tags (v5.1); Video Studio built then REMOVED (v5.6.0), don't rebuild unasked
+- [Research = Meta only](research-meta-only.md) — product/seller research on Instagram + Facebook (Ad Library) only, skip TikTok Shop
+- [Voice model names](voice-model-names.md) — Gemini dictation: "Alibaba 3.0"=Wan 3.0, "Claude 3.5"/"Sedans 2.5"=Seedance 2.5
+- [Hub login for testing](hub-login-for-testing.md) — operator login in organic-hub/.env.local (HUB_LOGIN_*); sign in at organichub.agency ONLY (organichub.us = other site), never ask again

@@ -63,26 +63,29 @@ CAPTION_SIZE = 9.0      # ~58% of frame width for a ~20-char line, like the comp
 CAPTION_Y = 0.55        # text centre ~22% from the top (CapCut: +1 = top edge, 0 = middle)
 
 
-def text(mats, txt, start, dur):
+def text(mats, txt, start, dur, opts=None):
+    # opts (optional 4th item of a job caption): {"x": -1..1, "y": -1..1, "size": n}, to match a competitor's caption spot
+    opts = opts or {}
+    size = opts.get("size", CAPTION_SIZE)
     m = copy.deepcopy(tmat_t)
     content = json.loads(m["content"])
     st = content["styles"][0]
     st["range"] = [0, len(txt.encode("utf-16-le")) // 2]
-    st["size"] = CAPTION_SIZE
+    st["size"] = size
     st["bold"] = True
     st["font"] = {"id": "", "path": CAPTION_FONT}
     st["strokes"] = [{"alpha": 1.0, "content": {"render_type": "solid", "solid": {"alpha": 1.0, "color": [0.0, 0.0, 0.0]}},
                       "mode": 0, "width": 0.06}]   # thin black outline, NO shadow/background (operator's v1 edit)
     st["useLetterColor"] = True
     content["text"] = txt
-    m.update(id=U(), content=json.dumps(content, ensure_ascii=False), font_size=CAPTION_SIZE, font_path=CAPTION_FONT,
+    m.update(id=U(), content=json.dumps(content, ensure_ascii=False), font_size=size, font_path=CAPTION_FONT,
              bold_width=0.008, alignment=1, line_spacing=0.08,
              has_shadow=False, border_color="#000000", border_width=0.06, use_effect_default_color=False)
     mats["texts"].append(m)
     s = copy.deepcopy(tseg_t)
     s.update(id=U(), material_id=m["id"], target_timerange={"start": start, "duration": dur},
              extra_material_refs=extras(mats, ["material_animations"]))
-    s["clip"]["transform"] = {"x": 0.0, "y": CAPTION_Y}
+    s["clip"]["transform"] = {"x": opts.get("x", 0.0), "y": opts.get("y", CAPTION_Y)}
     s["clip"]["scale"] = {"x": 1.0, "y": 1.0}
     return s
 
@@ -170,7 +173,39 @@ def new_draft(name, files):
     return d, copied
 
 
+def build_multi_job(job):
+    # Several clips cut back to back: "clips": [{"file": "<mp4>", "start": s, "end": s, "volume": 0|1}, ...]
+    us = lambda sec: int(round(sec * 1e6))
+    clips = job["clips"]
+    files = list(dict.fromkeys(c["file"] for c in clips)) + ([job["music"]] if job.get("music") else [])
+    d, copied = new_draft(job["name"], files)
+    where = dict(zip(files, copied))
+    mats = d["materials"]
+    segs, t = [], 0
+    for c in clips:
+        w, h, fdur, has_a = probe(c["file"])
+        seg_dur = us(c["end"]) - us(c["start"])
+        s = video(mats, where[c["file"]], w, h, fdur, us(c["start"]), t, seg_dur, has_a)
+        if c.get("volume", 0) > 0 and has_a:
+            s["volume"] = float(c["volume"])
+        segs.append(s)
+        t += seg_dur
+    tracks = [track("video", segs)]
+    if job.get("music"):
+        _, _, adur, _ = probe(job["music"])
+        start = us(job.get("music_start_s", 0))
+        tracks.append(track("audio", [audio(mats, where[job["music"]], adur, start, min(t, adur - start))]))
+    tracks.append(track("text", [text(mats, c[0], us(c[1]), us(c[2]) - us(c[1]), c[3] if len(c) > 3 else None)
+                                  for c in job["captions"]]))
+    d["tracks"] = tracks
+    d["duration"] = t
+    d["config"]["video_mute"] = not any(c.get("volume", 0) > 0 for c in clips)
+    save_draft(job["name"], d, t)
+
+
 def build_job(job):
+    if "clips" in job:
+        return build_multi_job(job)
     us = lambda sec: int(round(sec * 1e6))
     files = [job["video"]] + ([job["music"]] if job.get("music") else [])
     d, copied = new_draft(job["name"], files)
