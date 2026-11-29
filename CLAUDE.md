@@ -41,12 +41,6 @@
 - **Credits, always:** right after submitting ANY Higgsfield job (image, clip, audio, Genjutsu), call `log_credits` (job_id, model, kind, credits, seconds, resolution, product, video_id). When a result gets thrown away or redone, re-log it with status `rejected`. After a round of generations, run `sync_higgsfield` with Higgsfield's `transactions` (new rows) + `balance`. The team sees it all on the Hub's Credits page.
 - **Exports folder:** `~/Movies/CapCut/` (CapCut default; a re-export of the same name gets `(1)` added)
 
-# First time on a new computer (teammate setup)
+# First time on a new computer
 
-This repo is a one-time snapshot of the admin's setup. After cloning, each person runs their own copy; nothing is synced back.
-
-1. **Memory:** `.claude/memory/` holds the admin's Claude memory (team rules, product lessons, ways of working). On the first chat in a fresh clone, copy every file from it into your own memory folder (`~/.claude/projects/<this-folder's-path-with-dashes>/memory/`), keeping `MEMORY.md` as the index. A few are about the admin's Mac only (Hub login in `.env.local`, Mac control permissions, Topaz, Drive/CapCut paths, the Hub repo at `~/Developer/organic-hub`); keep them as background but check the paths before using them.
-2. **API keys:** `api-keys` is not in git. Get it from the admin privately and put it in the root.
-3. **Hub:** Hub → avatar menu → **Connect Claude Code** → paste the command → restart Claude Code.
-4. **MCP:** `.mcp.json` has admin-Mac paths (node at `/usr/local/bin`, the `visual-notes` server on the admin's Desktop, Playwright profile in the admin's home). Fix them for this computer or drop `visual-notes`.
-5. **Tools:** ffmpeg (Homebrew), `whisper-cli` + `~/.cache/whisper-models/ggml-large-v3-turbo-q5_0.bin`, CapCut desktop. Videos/clips are not in git: they live in the Hub.
+On the first chat in a fresh clone, copy every file from `.claude/memory/` into your own Claude memory folder (keep `MEMORY.md` as the index). After that, each computer keeps its own memory; nothing is synced back.
