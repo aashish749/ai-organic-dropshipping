@@ -33,7 +33,7 @@
   `hub-new-product`, `hub-brief`, `hub-handpicked` (admin's Mac only), `hub-upscale-clips` (admin's Mac only: Topaz-upscales the clips tagged "Not upscaled" and swaps the file in place, same clip number).
 - `products/<product>/product.md` keeps the Hub product id so folder and Hub stay matched.
 - Big files (clips, finals) go to the Hub; this folder is for working files. Never commit videos to git.
-- **Image model, always:** Higgsfield GPT Image 2.6 Sunburst (`gpt_image_2_6`), `resolution: 2k`, `quality: high`. Every image (start frames, packaging, anything), no other model unless the operator says so.
+- **Image model, always:** Codex first: `workflow/codex-image.sh <out.png> "<prompt>" [ref images...]` (Codex CLI on the ChatGPT Plus login, built-in GPT Image, ~940x1670 portrait, ~45s, free = Plus quota). Several images → run several at once in the background, then `wait`. If Codex fails (not installed, not logged in, usage limit, error) → fall back to Higgsfield GPT Image 2.6 Sunburst (`gpt_image_2_6`), `resolution: 2k`, `quality: high`. No other model unless the operator says so. Hub upload `model` = `codex gpt-image (chatgpt plus)` or `gpt_image_2_6`. Codex images use no Higgsfield credits → no `log_credits` for them.
 - **Generated images:** EVERY image I generate (start/end frames, packaging, references, anything) goes to the product's **Images** section in the Hub right away, without being asked
   (`start_upload` / `finish_upload` with kind `image`): the ORIGINAL full-quality file, `video_id` = the #number it's for,
   the exact prompt and model (no video number? leave `video_id` out). Skip rejected variants. File names start with the video number when there is one: `228-start-frame-<what>.png`.

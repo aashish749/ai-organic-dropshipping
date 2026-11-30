@@ -42,3 +42,4 @@
 - [Research = Meta only](research-meta-only.md) — product/seller research on Instagram + Facebook (Ad Library) only, skip TikTok Shop
 - [Voice model names](voice-model-names.md) — Gemini dictation: "Alibaba 3.0"=Wan 3.0, "Claude 3.5"/"Sedans 2.5"=Seedance 2.5
 - [Hub login for testing](hub-login-for-testing.md) — operator login in organic-hub/.env.local (HUB_LOGIN_*); sign in at organichub.agency ONLY (organichub.us = other site), never ask again
+- [Codex image generation](codex-image-generation.md) — images via workflow/codex-image.sh (ChatGPT Plus) first, parallel OK; Higgsfield gpt_image_2_6 only if Codex fails
