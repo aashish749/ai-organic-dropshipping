@@ -503,6 +503,561 @@
         "Details photo 1"
       ],
       "result": "Same as Seedance, cut at ~3.0s; iPad screen with notes visible, textbook beside. Whisper flagged '*sad music*' -> check audio."
+    },
+    {
+      "role": "hook",
+      "duration": 5.04,
+      "resolution": "480x854 (upscaled 1080x1920)",
+      "hub_video": 338,
+      "on_screen_captions": [],
+      "setting": "Same dusk bedroom as #288 start frames (corner windows, flowers, lamp, cream bedding)",
+      "people": "Our avatar (Details photo 3) + big golden retriever",
+      "camera": "Static, slightly high front angle",
+      "prompt": "Static camera, same framing as the image. The woman lies on her stomach with her chest and arms resting on the big sleeping golden retriever like a pillow, smiling and reading the open book. After a second the dog wakes up, lifts its head, stands up from under her and calmly walks away out of frame to the left. With nothing under her chest, she drops forward and her face lands flat on the open book on the bed. She slowly lifts her head, glasses crooked, and stares after the dog with an annoyed, unimpressed expression. Sound: only natural sounds (dog paws on the bed, soft thump, an annoyed sigh). No background music, no speech, no captions, no text.",
+      "references": [
+        "Hub img 110 (start frame: avatar chest on sleeping golden retriever, Codex GPT image; refs Details photo 3 + img 78)"
+      ],
+      "edit_notes": "Problem beat 2 of #338: after clip 71 (textbook stack slides out, 0-2.5s). Then puff-up + use from clip 60/61 (from 2.83s) or study body clip 74/75.",
+      "file": "assets/hooks/338-hook-chest-on-dog-dog-walks-off-face-plant-seedance25-5s.mp4",
+      "upscaled": "assets/hooks/338-hook-chest-on-dog-dog-walks-off-face-plant-seedance25-5s-1080p.mp4",
+      "frames": ".frames/338-hook-chest-on-dog-dog-walks-off-face-plant-seedance25-5s--every-0.25s.jpg",
+      "hub_clip": 121,
+      "job_id": "a7466293-640b-4269-b208-4bca9c3444f2",
+      "source": "seedance_2_5 omni_reference 480p 5s, 15 cr",
+      "audio": "natural sounds, mean -27.4 dB, no speech",
+      "shots": [
+        {
+          "t": "0-1s",
+          "what": "chest on sleeping dog, smiling at book"
+        },
+        {
+          "t": "1-2.25s",
+          "what": "dog wakes, lifts head, starts to get up"
+        },
+        {
+          "t": "2.25-3s",
+          "what": "dog walks off left, she drops; slight camera push-in"
+        },
+        {
+          "t": "3-4s",
+          "what": "face down flat on the book"
+        },
+        {
+          "t": "4-5s",
+          "what": "lifts head, annoyed open-mouth look"
+        }
+      ],
+      "result": "Works. Full gag reads. Reaction a bit short (only last ~0.5s).",
+      "upscaled_iris": "assets/hooks/338-hook-chest-on-dog-dog-walks-off-face-plant-seedance25-5s-1080p-iris.mp4",
+      "upscale_notes": "Default Proteus (prob-4, noise 0) made the first ~1s grainy/blotchy skin. Iris (iris-3, noise 0.4, compression 0.4) is clean and still sharp. Strong Proteus denoise (noise 0.7) = too blurry.",
+      "hub_clip_iris": 127
+    },
+    {
+      "role": "hook",
+      "duration": 5.04,
+      "resolution": "480x854 (upscaled 1080x1920)",
+      "hub_video": 338,
+      "on_screen_captions": [],
+      "setting": "Same dusk bedroom as img 110 (corner windows, flowers, lamp, cream bedding); slightly wider framing, feet in socks visible",
+      "people": "Our avatar + big golden retriever",
+      "camera": "Static, slightly high front angle",
+      "prompt": "Same woman, same golden retriever, same bedroom, same dusk light and same camera framing as the reference image. Static camera. The woman lies on her stomach with her chest and arms resting on the big sleeping golden retriever like a pillow, smiling and reading the open book. After a second the dog wakes up, lifts its head, stands up from under her and calmly walks away out of frame to the left. With nothing under her chest, she drops forward and her face lands flat on the open book on the bed. She slowly lifts her head, glasses crooked, and stares after the dog with an annoyed, unimpressed expression. Sound: only natural sounds (dog paws on the bed, soft thump, an annoyed sigh). No background music, no speech, no captions, no text.",
+      "references": [
+        "Hub img 110 as REFERENCE IMAGE (image_references), not start frame"
+      ],
+      "edit_notes": "Remake of clip 121 to test grain: clip 121's first ~1s was grainy because Seedance copied the Codex start frame pixel-for-pixel at 480p and Topaz sharpened the noise. Same slot in #338 as clip 121.",
+      "file": "assets/hooks/338-hook-chest-on-dog-dog-walks-off-face-plant-seedance25-refimage-5s.mp4",
+      "upscaled": "assets/hooks/338-hook-chest-on-dog-dog-walks-off-face-plant-seedance25-refimage-5s-1080p.mp4",
+      "frames": ".frames/338-hook-chest-on-dog-dog-walks-off-face-plant-seedance25-refimage-5s--every-0.25s.jpg",
+      "hub_clip": 125,
+      "job_id": "ebae8755-bec7-41d7-8473-d53de28abe59",
+      "source": "seedance_2_5 omni_reference (image_references) 480p 5s, 15 cr",
+      "audio": "natural sounds, no speech",
+      "shots": [
+        {
+          "t": "0-1s",
+          "what": "chest on sleeping dog, smiling at book"
+        },
+        {
+          "t": "1-2s",
+          "what": "dog wakes, stands up under her"
+        },
+        {
+          "t": "2-3s",
+          "what": "dog walks off, she drops"
+        },
+        {
+          "t": "3-4s",
+          "what": "face down flat on the book"
+        },
+        {
+          "t": "4-5s",
+          "what": "lifts head, annoyed open-mouth look"
+        }
+      ],
+      "result": "No grain at the start (first frames clean). Scene matches img 110 closely. Dog exits forward/right rather than left."
+    },
+    {
+      "role": "hook",
+      "duration": 5.04,
+      "resolution": "480x854 (upscaled 1080x1920)",
+      "hub_video": 338,
+      "on_screen_captions": [],
+      "setting": "Same dusk bedroom as #288 start frames (corner windows, flowers, lamp, cream bedding)",
+      "people": "Our avatar (Details photo 3) + big golden retriever",
+      "camera": "Static, slightly high front angle",
+      "prompt": "Static camera, same framing as the image. The woman lies on her stomach with her chest and arms resting on the big sleeping golden retriever like a pillow, smiling and reading the open book. After a second the dog wakes up, lifts its head, stands up from under her and calmly walks away out of frame to the left. With nothing under her chest, she drops forward and her face lands flat on the open book on the bed. She slowly lifts her head, glasses crooked, and stares after the dog with an annoyed, unimpressed expression. Sound: only natural sounds (dog paws on the bed, soft thump, an annoyed sigh). No background music, no speech, no captions, no text.",
+      "references": [
+        "Hub img 110 (start frame: avatar chest on sleeping golden retriever, Codex GPT image; refs Details photo 3 + img 78)"
+      ],
+      "edit_notes": "Problem beat 2 of #338: after clip 71 (textbook stack slides out, 0-2.5s). Then puff-up + use from clip 60/61 (from 2.83s) or study body clip 74/75.",
+      "file": "assets/hooks/338-hook-chest-on-dog-dog-walks-off-face-plant-wan3-5s.mp4",
+      "upscaled": "assets/hooks/338-hook-chest-on-dog-dog-walks-off-face-plant-wan3-5s-1080p.mp4",
+      "frames": ".frames/338-hook-chest-on-dog-dog-walks-off-face-plant-wan3-5s--every-0.25s.jpg",
+      "hub_clip": 122,
+      "job_id": "d735b676-210f-4108-bc5f-b944f97f4956",
+      "source": "wan3_0 start image 480p 5s, 3.75 cr",
+      "audio": "mean -25.6 dB; Whisper tagged '*sad*' -> check for music bed",
+      "shots": [
+        {
+          "t": "0-1.25s",
+          "what": "chest on sleeping dog, smiling"
+        },
+        {
+          "t": "1.25-2.25s",
+          "what": "dog wakes, looks up, stands"
+        },
+        {
+          "t": "2.25-3s",
+          "what": "dog walks off left, she drops"
+        },
+        {
+          "t": "3-3.5s",
+          "what": "face on the book"
+        },
+        {
+          "t": "3.5-5s",
+          "what": "lifts head, crooked glasses, annoyed glare toward where the dog went"
+        }
+      ],
+      "result": "Works, best reaction (1.5s annoyed glare, crooked glasses). Check audio for music."
+    },
+    {
+      "role": "hook",
+      "duration": 5.04,
+      "resolution": "480x854 (upscaled 1080x1920)",
+      "hub_video": 338,
+      "on_screen_captions": [],
+      "source": "wan3_0 start image 480p 5s, 3.75 cr",
+      "people": "Our avatar + golden retriever",
+      "setting": "Same dusk bedroom",
+      "edit_notes": "Dog beat of #338: after clip 71 (stack slides out), before clip 60/61 puff-up.",
+      "file": "assets/hooks/338-hook-from-feet-stomach-on-dog-dog-walks-off-face-plant-wan3-5s.mp4",
+      "upscaled": "assets/hooks/338-hook-from-feet-stomach-on-dog-dog-walks-off-face-plant-wan3-5s-1080p.mp4",
+      "frames": ".frames/338-hook-from-feet-stomach-on-dog-dog-walks-off-face-plant-wan3-5s--every-0.25s.jpg",
+      "hub_clip": 123,
+      "job_id": "669b687a-b320-43cc-bd16-c7e2f49605a2",
+      "references": [
+        "Hub img 112 (start frame)"
+      ],
+      "camera": "Static, low, from the foot of the bed",
+      "audio": "natural sounds, mean -28.4 dB, no speech",
+      "prompt": "Static camera at the foot of the bed ... (see Hub clip 123)",
+      "shots": [
+        {
+          "t": "0-1.5s",
+          "what": "on stomach on top of the sleeping dog, socks up, reading"
+        },
+        {
+          "t": "1.5-2.25s",
+          "what": "dog wakes, looks at camera"
+        },
+        {
+          "t": "2.25-3.5s",
+          "what": "dog gets up from under her, walks off left; she rolls onto her side"
+        },
+        {
+          "t": "3.5-4s",
+          "what": "head down on the book"
+        },
+        {
+          "t": "4.25-5s",
+          "what": "annoyed look at the camera"
+        }
+      ],
+      "result": "Works. Gag reads; her legs come down and she ends on her side instead of flat on her stomach."
+    },
+    {
+      "role": "hook",
+      "duration": 5.04,
+      "resolution": "480x854 (upscaled 1080x1920)",
+      "hub_video": 338,
+      "on_screen_captions": [],
+      "file": "assets/hooks/338-hook-head-on-dog-on-back-dog-walks-to-window-head-drops-wan3-v2-5s.mp4",
+      "upscaled": "assets/hooks/338-hook-head-on-dog-on-back-dog-walks-to-window-head-drops-wan3-v2-5s-1080p.mp4",
+      "frames": ".frames/338-hook-head-on-dog-on-back-dog-walks-to-window-head-drops-wan3-v2-5s--every-0.25s.jpg",
+      "hub_clip": 126,
+      "job_id": "a67ed9e5-bfc3-4c47-bb28-758ac28cd90a",
+      "source": "wan3_0 start image 480p 5s, 3.75 cr",
+      "references": [
+        "Hub img 113 (start frame)"
+      ],
+      "prompt": "Redo of clip 124 without book fall; dog walks to the window (full prompt in Hub clip 126)",
+      "people": "Our avatar + golden retriever",
+      "setting": "Same dusk bedroom (operator reference img 111 layout)",
+      "camera": "Static",
+      "audio": "quiet natural sounds, mean -29.8 dB",
+      "shots": [
+        {
+          "t": "0-2s",
+          "what": "head on sleeping dog, peacefully reading"
+        },
+        {
+          "t": "2.25-3.25s",
+          "what": "dog wakes, gets up"
+        },
+        {
+          "t": "3.25-3.75s",
+          "what": "her head drops back onto the bed"
+        },
+        {
+          "t": "3.5-5s",
+          "what": "dog walks to the window and looks out; she lifts her head and stares, annoyed"
+        }
+      ],
+      "result": "Works. Book stays in her hands; clean gag.",
+      "edit_notes": "Alternative dog beat to clip 123 for #338."
+    },
+    {
+      "role": "hook",
+      "duration": 5.04,
+      "resolution": "480x854 (upscaled 1080x1920)",
+      "hub_video": 338,
+      "on_screen_captions": [],
+      "file": "assets/hooks/338-hook-head-on-dog-on-back-dog-leaves-frame-head-drops-wan3-v3-5s.mp4",
+      "upscaled": "assets/hooks/338-hook-head-on-dog-on-back-dog-leaves-frame-head-drops-wan3-v3-5s-1080p.mp4",
+      "frames": ".frames/338-hook-head-on-dog-on-back-dog-leaves-frame-head-drops-wan3-v3-5s--every-0.25s.jpg",
+      "hub_clip": 128,
+      "job_id": "f7bd63dd-1cb1-4a49-a7f2-576f7097b75b",
+      "source": "wan3_0 start image 480p 5s, 3.75 cr",
+      "references": [
+        "Hub img 113 (start frame)"
+      ],
+      "prompt": "Like clip 126 but the dog walks out of frame to the right (full prompt in Hub)",
+      "people": "Our avatar + golden retriever",
+      "setting": "Same dusk bedroom (img 111 layout)",
+      "camera": "Static",
+      "audio": "quiet natural sounds, mean -31.1 dB",
+      "shots": [
+        {
+          "t": "0-1.5s",
+          "what": "head on sleeping dog, peacefully reading"
+        },
+        {
+          "t": "1.5-2.5s",
+          "what": "dog wakes, looks at camera"
+        },
+        {
+          "t": "2.5-3.25s",
+          "what": "dog gets up over her"
+        },
+        {
+          "t": "3.25-4s",
+          "what": "her head drops onto the bed, dog walks out of frame right"
+        },
+        {
+          "t": "4-5s",
+          "what": "she lifts her head, stares right after the dog, annoyed"
+        }
+      ],
+      "result": "Works. Operator's preferred direction (dog leaves frame). Book stays in hands.",
+      "edit_notes": "Dog beat for #338 (operator's pick over clip 126)."
+    },
+    {
+      "role": "hook",
+      "duration": 5.04,
+      "resolution": "480x854 (upscaled 1080x1920)",
+      "hub_video": 338,
+      "on_screen_captions": [],
+      "setting": "Lived-in bedroom at night (dark corner windows, ceiling light + bedside lamp, nightstand with mugs/water bottle/phone in foreground)",
+      "people": "Our avatar (Details photo 3) + big golden retriever",
+      "camera": "Static, low angle, phone propped on nightstand",
+      "prompt": "see Hub clip 129 (Wan 3.0 timeline prompt + universal STYLE/LOCK/NEGATIVES)",
+      "references": [
+        "Hub img 117 (start frame: chest sunk in golden retriever, holding book, iPhone look; Codex)"
+      ],
+      "edit_notes": "Remake of clip 122: img 110 had her only touching the dog, chest not on it. Same #338 slot (after clip 71).",
+      "file": "assets/hooks/338-hook-chest-sunk-in-dog-dog-walks-off-face-plant-wan3-img117-5s.mp4",
+      "upscaled": "assets/hooks/338-hook-chest-sunk-in-dog-dog-walks-off-face-plant-wan3-img117-5s-1080p.mp4",
+      "frames": ".frames/338-hook-chest-sunk-in-dog-dog-walks-off-face-plant-wan3-img117-5s--every-0.5s.jpg",
+      "hub_clip": 129,
+      "job_id": "4c899acd-aaa6-424a-aff4-caaa3f8489da",
+      "source": "wan3_0 480p 5s, 3.75 cr",
+      "audio": "natural sounds, mean -28.7 dB, no speech",
+      "shots": [
+        {
+          "t": "0-1s",
+          "what": "chest sunk in sleeping dog, holding book, smiling"
+        },
+        {
+          "t": "1-2s",
+          "what": "dog wakes, stands up under her"
+        },
+        {
+          "t": "2-3s",
+          "what": "dog walks off left, she drops face-first into book"
+        },
+        {
+          "t": "3-4s",
+          "what": "face down in book, lifts head"
+        },
+        {
+          "t": "4-5s",
+          "what": "annoyed glare to the left"
+        }
+      ],
+      "result": "Works: chest clearly on dog, full gag reads, iPhone-ish room."
+    },
+    {
+      "role": "hook",
+      "duration": 4.04,
+      "resolution": "480x854 (upscaled 1080x1920)",
+      "hub_video": 288,
+      "on_screen_captions": [],
+      "setting": "Lived-in bedroom, overcast daytime through corner windows, rumpled white duvet, laptop/notes/hoodie on bed",
+      "people": "Our avatar (Details photo 3)",
+      "camera": "Static, phone propped on bed in front of her, eye level",
+      "prompt": "see Hub clip 130 (clip 70 action + universal STYLE/LOCK/NEGATIVES)",
+      "references": [
+        "Hub img 126 (start frame: iPhone daytime, biology stack under chest, open biology book heart + DNA; Codex)"
+      ],
+      "edit_notes": "Clip 70 remake with iPhone look + biology book (operator request). Stack slides out ~1.5s, faceplant 2.0-2.5s, groan 3-4s. Clean cut at 4.0s.",
+      "file": "assets/hooks/288-hook-img126-biology-stack-slides-faceplant-wan3-480p.mp4",
+      "upscaled": "assets/hooks/288-hook-img126-biology-stack-slides-faceplant-wan3-1080p.mp4",
+      "frames": ".frames/288-hook-img126-biology-stack-slides-faceplant-wan3-480p--every-0.5s.jpg",
+      "hub_clip": 130,
+      "job_id": "a9eddb14-57ae-4a38-8786-76b5cc55e315",
+      "source": "wan3_0 480p 4s, 3 cr",
+      "audio": "natural sounds + groan ('Ugh.'), mean -24.8 dB, no music",
+      "shots": [
+        {
+          "t": "0-1.5s",
+          "what": "reads open biology book, chest on 4-book biology stack"
+        },
+        {
+          "t": "1.5-2s",
+          "what": "stack slides out to the left, chest drops"
+        },
+        {
+          "t": "2-2.5s",
+          "what": "face lands on open book"
+        },
+        {
+          "t": "3-4s",
+          "what": "lifts head, annoyed groan"
+        }
+      ]
+    },
+    {
+      "role": "hook",
+      "duration": 5.04,
+      "resolution": "480x854 (upscaled 1080x1920)",
+      "hub_video": 338,
+      "on_screen_captions": [],
+      "source": "wan3_0 480p 5s, 3.75 cr",
+      "setting": "Same night bedroom as img 117 (low angle from nightstand)",
+      "people": "Our avatar + Siberian Husky",
+      "camera": "Static, low angle, propped on nightstand",
+      "prompt": "see Hub clip 131 (clip 129 prompt with husky)",
+      "references": [
+        "Hub img 119 (start frame, husky version of img 117)"
+      ],
+      "edit_notes": "Husky variant of clip 129 (other demographic: Gen Z / husky owners). Same #338 slot.",
+      "file": "assets/hooks/338-hook-chest-sunk-in-husky-husky-walks-off-face-plant-wan3-img119-5s.mp4",
+      "upscaled": "assets/hooks/338-hook-chest-sunk-in-husky-husky-walks-off-face-plant-wan3-img119-5s-1080p.mp4",
+      "frames": ".frames/338-hook-chest-sunk-in-husky-husky-walks-off-face-plant-wan3-img119-5s--every-0.5s.jpg",
+      "hub_clip": 131,
+      "job_id": "523b9a79-f9c2-421e-a89d-ff7535e227df",
+      "audio": "natural sounds, mean -30.6 dB, no speech",
+      "shots": [
+        {
+          "t": "0-1s",
+          "what": "chest sunk in sleeping husky, holding book"
+        },
+        {
+          "t": "1-2s",
+          "what": "husky wakes, looks at camera, stands"
+        },
+        {
+          "t": "2-3s",
+          "what": "husky walks off left, she face-plants into book"
+        },
+        {
+          "t": "3-5s",
+          "what": "lifts head, annoyed glare"
+        }
+      ],
+      "result": "Works, same as clip 129; husky looks into camera at 1.5s (nice beat)."
+    },
+    {
+      "role": "hook",
+      "duration": 5.04,
+      "resolution": "480x854 (upscaled 1080x1920)",
+      "hub_video": 338,
+      "on_screen_captions": [],
+      "source": "wan3_0 480p 5s, 3.75 cr",
+      "setting": "Night student bedroom (iPhone-look remake of img 113)",
+      "people": "Our avatar + apricot Goldendoodle",
+      "camera": "Static, slightly high front angle",
+      "prompt": "see Hub clip 132 (clip 128 prompt with goldendoodle + iPhone style block)",
+      "references": [
+        "Hub img 123 (start frame, goldendoodle version of img 113)"
+      ],
+      "edit_notes": "Goldendoodle variant of clip 128 (young women / doodle owners). Same #338 slot.",
+      "file": "assets/hooks/338-hook-head-on-goldendoodle-dog-walks-off-head-drops-wan3-img123-5s.mp4",
+      "upscaled": "assets/hooks/338-hook-head-on-goldendoodle-dog-walks-off-head-drops-wan3-img123-5s-1080p.mp4",
+      "frames": ".frames/338-hook-head-on-goldendoodle-dog-walks-off-head-drops-wan3-img123-5s--every-0.5s.jpg",
+      "hub_clip": 132,
+      "job_id": "21b1fa59-13bb-42a1-9891-0d43cf123df2",
+      "audio": "natural sounds, mean -36.2 dB (quiet), no speech",
+      "shots": [
+        {
+          "t": "0-1.5s",
+          "what": "head on sleeping doodle, reading"
+        },
+        {
+          "t": "1.5-2.5s",
+          "what": "doodle wakes, stands up behind her"
+        },
+        {
+          "t": "2.5-3.5s",
+          "what": "doodle walks off right, her head drops onto bed, book to chest"
+        },
+        {
+          "t": "3.5-5s",
+          "what": "lies there staring right, unimpressed"
+        }
+      ],
+      "result": "Works; reaction is subtle (blank stare, head not lifted) compared to the face-plant clips."
+    },
+    {
+      "role": "hook",
+      "duration": 5.04,
+      "resolution": "480x854 (upscaled 1080x1920)",
+      "hub_video": 338,
+      "on_screen_captions": [],
+      "setting": "Night student bedroom (iPhone-look remake of img 113)",
+      "people": "Our avatar + golden retriever",
+      "camera": "Static, slightly high front angle",
+      "prompt": "see Hub clip 133 (clip 128 prompt + iPhone STYLE block, same as clip 132)",
+      "references": [
+        "Hub img 121 (start frame, iPhone-look golden retriever)"
+      ],
+      "edit_notes": "Redo of clip 128 (img 113 start frame was too polished). Same #338 slot.",
+      "file": "assets/hooks/338-hook-head-on-golden-retriever-dog-walks-off-head-drops-wan3-img121-5s.mp4",
+      "upscaled": "assets/hooks/338-hook-head-on-golden-retriever-dog-walks-off-head-drops-wan3-img121-5s-1080p.mp4",
+      "frames": ".frames/338-hook-head-on-golden-retriever-dog-walks-off-head-drops-wan3-img121-5s--every-0.5s.jpg",
+      "hub_clip": 133,
+      "job_id": "da559144-821f-44b1-a665-29061b75954e",
+      "source": "wan3_0 480p 5s, 3.75 cr",
+      "audio": "natural sounds, mean -35.5 dB (quiet), no speech",
+      "shots": [
+        {
+          "t": "0-1.5s",
+          "what": "head on sleeping golden, reading"
+        },
+        {
+          "t": "1.5-2.5s",
+          "what": "dog wakes, stands behind her"
+        },
+        {
+          "t": "2.5-3.5s",
+          "what": "dog walks off right, head drops, book to chest"
+        },
+        {
+          "t": "3.5-5s",
+          "what": "lifts head, annoyed look right"
+        }
+      ],
+      "result": "Works; clearer annoyed reaction than clip 132."
+    },
+    {
+      "role": "hook",
+      "duration": 5.04,
+      "resolution": "480x854 (upscaled 1080x1920)",
+      "hub_video": 288,
+      "on_screen_captions": [],
+      "setting": "Overcast daytime bedroom, iPhone look (img 129)",
+      "people": "Our avatar (messy bun, grey hoodie)",
+      "camera": "Static, phone propped on bed in front",
+      "prompt": "see Hub clip 134",
+      "references": [
+        "Hub img 129 (start frame: chin on biology textbook stack, cell + mitosis pages)"
+      ],
+      "edit_notes": "#288 hook, model comparison Wan 3.0 vs Seedance 2.5 (same image + prompt).",
+      "file": "assets/hooks/288-hook-chin-on-biology-stack-stack-topples-faceplant-wan3-img129-5s.mp4",
+      "upscaled": "assets/hooks/288-hook-chin-on-biology-stack-stack-topples-faceplant-wan3-img129-5s-1080p.mp4",
+      "frames": ".frames/288-hook-chin-on-biology-stack-stack-topples-faceplant-wan3-img129-5s--every-0.5s.jpg",
+      "hub_clip": 134,
+      "job_id": "47480727-bb98-4fa2-acbf-e41366690034",
+      "source": "wan3_0 480p 5s, 3.75 cr",
+      "audio": "natural sounds (books, thump), mean ~-24 dB, no music",
+      "shots": [
+        {
+          "t": "0-1.5s",
+          "what": "chin resting on 7-book stack, tired"
+        },
+        {
+          "t": "1.5-2s",
+          "what": "stack slides out left, books fall"
+        },
+        {
+          "t": "2-3.5s",
+          "what": "face down on a (new) open book"
+        },
+        {
+          "t": "3.5-5s",
+          "what": "lifts head, groans"
+        }
+      ],
+      "result": "Stack slides out OK and groan reaction good, BUT a second open book appears mid-frame and she faceplants into it instead of the biology book (continuity error)."
+    },
+    {
+      "role": "hook",
+      "duration": 5.04,
+      "resolution": "480x854 (upscaled 1080x1920)",
+      "hub_video": 288,
+      "on_screen_captions": [],
+      "setting": "Overcast daytime bedroom, iPhone look (img 129)",
+      "people": "Our avatar (messy bun, grey hoodie)",
+      "camera": "Static, phone propped on bed in front",
+      "prompt": "see Hub clip 135",
+      "references": [
+        "Hub img 129 (start frame: chin on biology textbook stack, cell + mitosis pages)"
+      ],
+      "edit_notes": "#288 hook, model comparison Wan 3.0 vs Seedance 2.5 (same image + prompt).",
+      "file": "assets/hooks/288-hook-chin-on-biology-stack-stack-topples-faceplant-seedance25-img129-5s.mp4",
+      "upscaled": "assets/hooks/288-hook-chin-on-biology-stack-stack-topples-faceplant-seedance25-img129-5s-1080p.mp4",
+      "frames": ".frames/288-hook-chin-on-biology-stack-stack-topples-faceplant-seedance25-img129-5s--every-0.5s.jpg",
+      "hub_clip": 135,
+      "job_id": "a4cea2b9-e856-48c8-abba-cafb7a8b8a41",
+      "source": "seedance_2_5 omni_reference 480p 5s, 15 cr",
+      "audio": "natural sounds (books, thump), mean ~-24 dB, no music",
+      "shots": [
+        {
+          "t": "0-3s",
+          "what": "chin resting on stack, tired"
+        },
+        {
+          "t": "3-3.5s",
+          "what": "stack topples left, she drops"
+        },
+        {
+          "t": "3.5-5s",
+          "what": "face down on biology book, starts to lift"
+        }
+      ],
+      "result": "Correct action: stack topples left, faceplant onto the biology book; slight motion blur during the fall, reaction short (head barely lifts at the end)."
     }
   ],
   "rejected_generations": [
@@ -517,6 +1072,13 @@
       "model": "wan3_0 480p 4s",
       "file": "assets/hooks/288-hook-pillow-stack-collapses-wan3-4s.mp4",
       "why": "pillows behind/on her back"
+    },
+    {
+      "job_id": "fadefa3d-4766-44f9-9827-fe326e690e48",
+      "model": "wan3_0 480p 5s",
+      "file": "assets/hooks/338-hook-head-on-dog-on-back-dog-walks-off-book-falls-wan3-5s.mp4",
+      "hub_clip": 124,
+      "why": "operator: book falling on her face distracts from the dog gag; redone as clip 126"
     }
   ]
 }

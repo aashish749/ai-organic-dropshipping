@@ -1,0 +1,187 @@
+{
+ "product": "Crystal ball photo",
+ "updated": "2026-11-30",
+ "videos": [
+  {
+   "file": "inspiration/competitor-couple-photo-cut-with-scissors-into-crystal-ball-6s.mp4",
+   "frames": ".frames/competitor-couple-photo-cut-with-scissors-into-crystal-ball-6s--every-0.5s.jpg",
+   "role": "inspiration",
+   "source": "operator, Hub chat 2026-11-30 (no link/stats given)",
+   "duration_s": 5.87,
+   "resolution": "720x1280",
+   "setting": "white shelf, white geometric 3D wall panels, bonsai plant, candle, framed couple photo, purple LED strip",
+   "people": "hands only (white knit sleeve)",
+   "camera": "handheld POV close-up, one continuous take",
+   "on_screen_captions": [
+    {
+     "text": "It's just a stupid crystal ball... 😒",
+     "from_s": 0,
+     "to_s": 5.9,
+     "where": "top"
+    }
+   ],
+   "audio": "music with sung vocals (Whisper: 'for the time...' repeated), mean -17 dB; no speech",
+   "product_look": "small clear crystal ball with the couple photo inside, held in palm",
+   "shots": [
+    {
+     "from_s": 0,
+     "to_s": 3,
+     "what": "scissors cut the printed couple photo into a square/circle"
+    },
+    {
+     "from_s": 3,
+     "to_s": 3.5,
+     "what": "small bottle/tube held up"
+    },
+    {
+     "from_s": 3.5,
+     "to_s": 5.9,
+     "what": "crystal ball in palm with the couple photo inside, finger taps it"
+    }
+   ],
+   "edit_notes": "one shot; 'It's just a stupid ___' dismissive caption, same family as the 'Solo es una estupida lampara' reel (clip 89)"
+  },
+  {
+   "file": "assets/hooks/cat-photo-cut-with-scissors-into-crystal-ball-1080x1920.mp4",
+   "raw_file": "assets/hooks/cat-photo-cut-with-scissors-into-crystal-ball-wan-480p.mp4",
+   "frames": ".frames/cat-photo-cut-with-scissors-into-crystal-ball-wan-480p--every-0.5s.jpg",
+   "hub_clip": 97,
+   "role": "hook",
+   "source": "Higgsfield wan3_0 480p 6s, job 6986a93e-fff6-4bbc-9d0f-4d1372782881, 9 credits; Topaz prob-4 to 1080x1920",
+   "prompt": "Recreate the reference video exactly: same shots, same cuts, same timing, same hands, same scissors, same motion, same camera, same white shelf, same bonsai plant, same white geometric wall, same crystal ball. Only these changes:\n- The printed photo that gets cut with the scissors (0-3s) is exactly image 1 (orange ginger cat held in arms in a cream knit sweater, with the IV line), printed on white paper, not the couple.\n- The framed photo standing on the shelf in the background is exactly image 2 (young woman with dark hair and the orange cat lying on her arm), upright, in every shot. No couple anywhere in the video.\n- From the moment the crystal ball is shown in the hand until the end, the photo inside the crystal ball is image 1 (the orange cat in arms), clearly visible inside the glass.\nRemove every on-screen caption, text overlay, emoji and watermark from the reference. The output has no captions, no text, no emojis, no watermark. Audio: only natural action sounds (scissors cutting paper, small glass ball handled), no background music, no soundtrack, no voice.",
+   "references": [
+    "video ref: inspiration/competitor-couple-photo-cut-with-scissors-into-crystal-ball-6s.mp4 (muted, 0-5.9s)",
+    "image 1: Hub img 87 assets/images/orange-cat-held-in-arms-with-iv-line-customer-photo.png",
+    "image 2: Hub img 93 assets/images/woman-selfie-with-orange-cat-on-shoulder-upright.png (operator photo rotated upright)"
+   ],
+   "duration_s": 6.04,
+   "resolution": "1080x1920 (gen 480x854)",
+   "on_screen_captions": [],
+   "audio": "natural action sounds only, mean -27.5 dB",
+   "shots": [
+    {
+     "from_s": 0,
+     "to_s": 3,
+     "what": "scissors cut the cat photo (img 87); wall frame shows woman + cat (img 93)"
+    },
+    {
+     "from_s": 3,
+     "to_s": 3.5,
+     "what": "small bottle held up"
+    },
+    {
+     "from_s": 3.5,
+     "to_s": 6,
+     "what": "crystal ball in palm with the cat inside, finger taps it"
+    }
+   ],
+   "edit_notes": "matches the competitor 1:1; wall frame crop is tighter than img 93 (woman's face + part of the cat). No captions: add 'It's just a stupid crystal ball...' style text in the editor",
+   "status": "rejected by operator 2026-11-30: cut went through the cat's face/eyes, looked wrong (Wan 3.0)"
+  },
+  {
+   "file": "assets/hooks/cat-photo-cut-around-face-into-crystal-ball-seedance-1080x1920.mp4",
+   "raw_file": "assets/hooks/cat-photo-cut-around-face-into-crystal-ball-seedance-480p.mp4",
+   "frames": ".frames/cat-photo-cut-around-face-into-crystal-ball-seedance-480p--every-0.5s.jpg",
+   "hub_clip": 98,
+   "role": "hook",
+   "source": "Higgsfield seedance_2_5 omni_reference 480p 6s, job b3d6aed8-ab36-47ee-8000-f70c813ebf68, 18 credits; Topaz prob-4 to 1080x1920",
+   "prompt": "see Hub clip 98 (same as clip 97 prompt + 'cut a neat circle AROUND the cat, never through the face or eyes', 'realistic hands')",
+   "references": [
+    "video ref: inspiration/competitor-couple-photo-cut-with-scissors-into-crystal-ball-6s.mp4 (muted)",
+    "image 1: Hub img 87",
+    "image 2: Hub img 93 (IGNORED)"
+   ],
+   "duration_s": 6.04,
+   "on_screen_captions": [],
+   "audio": "natural action sounds, mean -30.9 dB",
+   "shots": [
+    {
+     "from_s": 0,
+     "to_s": 3,
+     "what": "scissors cut a circle around a close-up orange cat face"
+    },
+    {
+     "from_s": 3,
+     "to_s": 3.5,
+     "what": "small bottle held up"
+    },
+    {
+     "from_s": 3.5,
+     "to_s": 6,
+     "what": "crystal ball in palm with the cat face inside, finger taps it"
+    }
+   ],
+   "edit_notes": "cut is clean and cat face whole (fixes clip 97). Flaws: wall frame still shows the competitor's couple on a beach (img 93 ignored); the cat is a close-up face, not img 87's in-arms composition."
+  },
+  {
+   "file": "assets/hooks/cat-in-arms-photo-cut-into-glass-dome-start-end-frames-seedance-1080x1920.mp4",
+   "raw_file": "assets/hooks/cat-in-arms-photo-cut-into-glass-dome-start-end-frames-seedance-480p.mp4",
+   "frames": ".frames/cat-in-arms-photo-cut-into-glass-dome-start-end-frames-seedance-480p--every-0.5s.jpg",
+   "hub_clip": 99,
+   "role": "hook",
+   "source": "Higgsfield seedance_2_5 omni_reference 480p 6s, job 8084a20b-b83c-4a7c-860b-63a4155761cc, 18 credits; Topaz prob-4 to 1080x1920",
+   "prompt": "see Hub clip 99 (start exactly on start image, end on end image, copy reference motion 1:1, cut around the cat and arms, keep wall photo, no captions/music)",
+   "references": [
+    "start_image: Hub img 94 assets/images/cat-hook-start-frame-cat-in-arms-photo-and-scissors.png (Codex)",
+    "end_image: Hub img 95 assets/images/cat-hook-end-frame-cat-in-arms-inside-glass-dome.png (Codex)",
+    "video ref: inspiration/competitor-couple-photo-cut-with-scissors-into-crystal-ball-6s.mp4 (muted)"
+   ],
+   "duration_s": 6.04,
+   "on_screen_captions": [],
+   "audio": "natural action sounds, mean -31.2 dB",
+   "shots": [
+    {
+     "from_s": 0,
+     "to_s": 3,
+     "what": "scissors cut a circle around the cat-in-arms photo (img 87); wall frame = woman with cat (img 93)"
+    },
+    {
+     "from_s": 3,
+     "to_s": 3.5,
+     "what": "small bottle held up"
+    },
+    {
+     "from_s": 3.5,
+     "to_s": 6,
+     "what": "glass dome in palm with the cat-in-arms photo inside, finger taps it"
+    }
+   ],
+   "edit_notes": "WORKS: both photos right in every frame + clip 98 motion. Method that fixed it: Codex start/end frames from the competitor's own frames + Seedance 2.5 start_image/end_image + video ref."
+  },
+  {
+   "file": "assets/hooks/dog-nebulizer-photo-cut-into-glass-dome-start-end-frames-seedance-1080x1920.mp4",
+   "raw_file": "assets/hooks/dog-nebulizer-photo-cut-into-glass-dome-start-end-frames-seedance-480p.mp4",
+   "frames": ".frames/dog-nebulizer-photo-cut-into-glass-dome-start-end-frames-seedance-480p--every-0.5s.jpg",
+   "hub_clip": 100,
+   "role": "hook",
+   "source": "Higgsfield seedance_2_5 omni_reference 480p 6s, job 37473516-caba-4993-9357-263305178660, 18 credits; Topaz prob-4 to 1080x1920",
+   "prompt": "see Hub clip 100 (clip 99 prompt with the golden retriever + curly-haired girl)",
+   "references": [
+    "start_image: Hub img 98 (Codex, from competitor first frame + img 96 + img 97)",
+    "end_image: Hub img 99 (Codex, from competitor last frame + img 96 + img 97)",
+    "video ref: inspiration/competitor-couple-photo-cut-with-scissors-into-crystal-ball-6s.mp4 (muted)"
+   ],
+   "duration_s": 6.04,
+   "on_screen_captions": [],
+   "audio": "natural action sounds, mean -30.4 dB",
+   "shots": [
+    {
+     "from_s": 0,
+     "to_s": 3,
+     "what": "scissors cut a circle around the golden retriever with nebulizer mask photo (img 96); wall frame = curly-haired girl hugging the dog (img 97)"
+    },
+    {
+     "from_s": 3,
+     "to_s": 3.5,
+     "what": "small bottle held up"
+    },
+    {
+     "from_s": 3.5,
+     "to_s": 6,
+     "what": "glass dome in palm with the nebulizer dog inside, finger taps it"
+    }
+   ],
+   "edit_notes": "dog twin of clip 99; both photos right in every frame"
+  }
+ ]
+}

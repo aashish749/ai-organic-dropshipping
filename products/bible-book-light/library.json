@@ -1,0 +1,30 @@
+{
+  "videos": [
+    {
+      "file": "assets/hooks/nun-321-bible-before-bed-countdown-box-reveal-1080p.mp4",
+      "raw_480p": "assets/hooks/nun-321-bible-before-bed-countdown-box-reveal-480p.mp4",
+      "frames": ".frames/nun-321-bible-before-bed-countdown-box-reveal-480p--every-0.5s.jpg",
+      "hub_clip": 120,
+      "role": "hook",
+      "source": "generated: Higgsfield wan3_0, 480p, 8s, native audio, job 247b3ab9-3838-4dac-a3d8-ba9fe620fd59 (6 credits); Topaz Proteus to 1080x1920",
+      "prompt": "Static vertical phone shot, camera does not move. An elderly nun in a grey habit with white collar and black veil stands in a cozy living room holding a closed dark wooden box with a gold cross on the lid. She smiles warmly and looks straight into the camera and says in a soft, kind, older American woman's voice: \"If you read your Bible before bed... you need to see this.\" Then she counts slowly: \"Three... two... one...\", lifting the lid slightly with her right hand on each number. On \"one\" she opens the lid fully, revealing a warm golden glowing light panel on red velvet inside the box. She beams with joy at the camera. Natural lip-sync, natural small hand movements, the box and the glowing light keep exactly their shape. Audio: only her voice and quiet room tone. No music, no background music, no captions, no on-screen text.",
+      "references": ["img 108 (start frame: assets/images/nun-321-start-closed-cross-box-warm-smile.png)", "img 109 (end frame: assets/images/nun-321-end-open-box-glowing-light-delighted-smile.png)"],
+      "concept": "3-2-1 countdown reveal (Library: 'Poised Under Cover', 4.1M views, dome lifted over faith decor)",
+      "duration": 8.08,
+      "resolution": "1080x1920 (raw 480x854)",
+      "setting": "cozy living room, tan leather sofa, small topiary on black side table, woven rug, warm daylight",
+      "people": "elderly nun (grey habit, white collar, black veil, wooden cross necklace, ring)",
+      "camera": "static, full body, slightly high angle",
+      "on_screen_captions": "none",
+      "audio": "her voice only, no music. 0.0-3.6s 'If you read your Bible before bed, you need to see this.' 4.1-7.0s 'Three, two, one.'",
+      "product_look": "closed wooden box with gold cross on lid; opens to the light panel glowing warm gold on red velvet, white control bar at bottom",
+      "shots": [
+        "0.0-3.6s: smiling to camera, says the line, holding the closed box",
+        "3.6-5.5s: counts, hand on lid, small lid lifts",
+        "5.5-6.5s: on 'one' lid opens, golden glow",
+        "6.5-8.0s: lid fully open, light glowing, she beams"
+      ],
+      "edit_notes": "One continuous shot. Body clips can start right after 8.0s (or cut at ~7.0s once the glow is visible)."
+    }
+  ]
+}
