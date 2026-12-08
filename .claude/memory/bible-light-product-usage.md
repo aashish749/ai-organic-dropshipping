@@ -18,3 +18,7 @@ SOURCE OF TRUTH = Hub product Details photos + their notes (get_product). Photo 
 - 2026-11-26 round 3 (img 55/57/60): open book UNEVEN, left half narrow and right half huge; the sheet taller/shorter than the page. An open book's two halves must be the same size, and the sheet = exactly the page height.
 
 **How to apply:** attach Details photo 3 (+ photo 2/4) as refs on every product shot, describe the placement above, and compare each result against photo 3 before showing it. Over-the-shoulder camera so text faces the reader. Related: [[bible-visible-every-shot]], [[product-photo-references]]
+
+- 2026-12-02 (img 150–153, boardwalk nun): light shown standing upright on its own. Operator: "what is it standing on?" It has NO stand/base. Display it lying ON an open Bible (right page) or held, never free-standing. Also no price signs in shots unless asked.
+
+- 2026-12-02 (clip 152 → 153, cloche reveal): prompt said "glowing bright" → Wan blew the page out to white ("way too bright"). Toning the IMAGE down (img 170) made the light look off. Fix: keep the moderate end frame (img 168) and write in the clip prompt "moderate, soft warm reading glow, exactly as bright as the end frame, never brighter, no bloom/halo, text stays readable". Never write "bright" for this light.

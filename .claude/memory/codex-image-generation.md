@@ -14,4 +14,4 @@ Tested: ~45s per image, 3 in parallel also ~45s total, output 941x1672, referenc
 Built-in tool has no size/quality control (that needs an OpenAI API key = paid, not set up).
 
 **Why:** operator has ChatGPT Plus ($20) and wants to save Higgsfield credits and skip the browser.
-**How to apply:** use the script; on failure (usage limit / logged out) fall back to Higgsfield gpt_image_2_6 2k high and tell the operator. Codex images: no log_credits, Hub model = "codex gpt-image (chatgpt plus)". Plus quota is unpublished (~few dozen/day for Codex), so if limit errors show up, report the reset time. Still follow [[one-image-at-a-time]] checking and [[product-photo-references]].
+**How to apply:** use the script; on failure (usage limit / logged out) fall back to Higgsfield gpt_image_2_6 2k high and tell the operator. Codex images: no log_credits, Hub model = "codex gpt-image (chatgpt plus)". Plus quota is unpublished (~few dozen/day for Codex), so if limit errors show up, report the reset time. ALWAYS run all images at once in the background (operator 2026-12-04); see [[one-image-at-a-time]] for checking and [[product-photo-references]].

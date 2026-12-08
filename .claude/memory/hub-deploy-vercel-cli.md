@@ -12,3 +12,5 @@ The Organic Hub repo: work in `~/Developer/organic-hub` (clone of GitHub aashish
 
 **Why:** On 2026-11-21 I pushed v3.11.0 and said it would auto-deploy; it didn't, and the operator reloaded and saw nothing new.
 **How to apply:** Every Hub release = commit, push, then `vercel deploy --prod`. Connector changes need CONNECTOR_VERSION in src/lib/claude-chat.ts and VERSION in public/organic-hub-connector.mjs bumped together.
+
+**Pipeline data (2026-12-01):** the gitignored pipeline folders live only in the Desktop copy, so ~/Developer/organic-hub has symlinks to them: `data`, `Api_keys`, `public/media`, `.venv`, `models` → `~/Desktop/Organic Hub/...` (listed in .git/info/exclude). Run hub-handpicked / pipeline scripts from ~/Developer/organic-hub. If a symlink is missing (fresh clone), recreate it before running anything.

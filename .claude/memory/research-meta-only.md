@@ -1,15 +1,13 @@
 ---
 name: research-meta-only
-description: "Product/competitor research = Meta only (Instagram + Facebook, Ad Library); skip TikTok Shop / TikTok"
+description: "Competitor research = ORGANIC Instagram (+FB reels) only; NEVER the Facebook Ad Library; skip TikTok Shop"
 metadata:
-  node_type: memory
   type: feedback
-  originSessionId: c422e67c-dba6-4971-a167-acb322db5eb7
-  modified: 2026-11-28T19:18:45.221Z
 ---
 
-When researching a product (sellers, niches, what works), look ONLY at Meta: Instagram reels/accounts and Facebook (Ad Library, pages). Don't research TikTok / TikTok Shop / Amazon-style marketplaces unless asked.
+Product/competitor research looks ONLY at organic Meta content: Instagram reels and accounts (Facebook reels if needed). **Never use the Facebook/Meta Ad Library**: no ad counts, no advertisers, no "ads per country".
+Don't research TikTok / TikTok Shop / Amazon / Etsy unless asked. AliExpress supplier checks are fine.
 
-**Why:** operator said (2026-11-28) "let me look only at Meta; let's not look at TikTok Shop... keep that in mind for next time" — the team sells via Instagram/Facebook organic, so other platforms are noise.
+**Why:** 2026-11-28 operator said Meta only, no TikTok Shop. On 2026-12-04 I built the crystal-ball report from Ad Library data and the operator called it trash: irrelevant sellers, wrong competition levels ("USA high" from ad counts), angle % based on ads. They want organic sellers ranked by reel VIEWS.
 
-**How to apply:** seller lists = IG accounts + FB Ad Library advertisers with stats (plays, ad start dates, active ad counts, store domain, price, niche/avatar). Supplier cost checks on AliExpress are still fine. Related: [[concept-pitch-sources]]
+**How to apply:** follow workflow/competitor-research-prompt.md: hashtag reels, then each seller's reels, then verify the product on thumbnails/frames. Rank by views, Instagram @handle first. Unrelated products/countries (random India/Africa stuff) get dropped unless the product matches exactly. Related: [[competitor-research-report-format]], [[concept-pitch-sources]]

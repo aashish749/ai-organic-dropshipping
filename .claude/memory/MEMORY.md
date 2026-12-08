@@ -1,8 +1,8 @@
 - [Project setup](project-setup.md) — testing rules (3 products, 3 days, 10–12 vids), Seedance-only budget, workflow split
 - [Operator style](operator-style.md) — casual, wants automation, direct recommendations
-- [Higgsfield gen rules](higgsfield-gen-rules.md) — Wan 3.0 clips, 480p default (720p only for book text), shortest duration, NO background music (voice only), never generate unasked
+- [Higgsfield gen rules](higgsfield-gen-rules.md) — Wan 3.0 480p default, NEVER Seedance without asking (too expensive), shortest duration, no music, never generate unasked
 - [Video export preview copies](video-export-preview.md) — always add an Opus-audio (preview) copy so sound plays in VS Code
-- [Topaz CLI upscale](topaz-cli-upscale.md) — tested command: Proteus 480p→1080x1920 via Topaz bundled ffmpeg
+- [Topaz CLI upscale](topaz-cli-upscale.md) — default Proteus 480p→1080x1920; saved "Iris setting" (denoise) only on request
 - [Visual notes MCP](visual-notes-mcp.md) — operator notes in Brave extension, read via visual-notes MCP
 - [No heavy workarounds](no-heavy-workarounds.md) — ask before downloading models/tools; whisper model already in ~/.cache/whisper-models
 - [Playwright browser](playwright-browser.md) — Playwright MCP in .mcp.json, own Chrome profile ~/.playwright-profile
@@ -16,7 +16,7 @@
 - [Hub clips = truth](hub-clips-source-of-truth.md) — detailed library.json entry per generated clip; deleted in Hub = gone, never reuse
 - [Shot breakdown from frames](shot-breakdown-from-frames.md) — split clips only at real cuts in the frame grid; one continuous shot = one gen
 - [Upscale before Hub upload](upscale-before-hub-upload.md) — Topaz-upscale then upload EVERY finished clip right away, never ask; operator deletes what they dislike
-- [Editing = CapCut desktop + Drive](editing-capcut-web-drive.md) — CapCut desktop via Drive; Hub has only a basic clip editor (trim/split/delete, v4.3.0), nothing more
+- [Editing = CapCut desktop + Drive](editing-capcut-web-drive.md) — CapCut desktop via Drive (history); Hub now has a full OpenCut editor
 - [Concept pitch sources](concept-pitch-sources.md) — concepts: text-shortlist ~15, then LOOK at frame grids of all of them before picking; each pitch = video link + Hub link + seconds from frames, or "own idea"; links as [text](url)
 - [Concept plan format](concept-plan-format.md) — competitor breakdown first, then our clip-by-clip plan (seconds, how to make, source tag per clip); mix hook/body/CTA from different videos
 - [Clip generation method](clip-generation-method.md) — start image = competitor first-frame state; per clip: 1 image / start+end / Genjutsu; always flag Genjutsu options
@@ -31,7 +31,7 @@
 - [Bible light product usage](bible-light-product-usage.md) — sheet on RIGHT page, bar VERTICAL on the outer right edge, buttons top, display below (Details photo 3); mistakes list
 - [Hub media references](hub-media-references.md) — every clip/image upload: prompt + model + references (img N / clip N / link+seconds); deleted refs stay hidden
 - [Product photo references](product-photo-references.md) — product in shot → attach Hub Details photos as refs, never text-only; missing photos = stop and ask
-- [One image at a time](one-image-at-a-time.md) — generate 1, check (even book halves, product height), upload, then next; no 10-at-once batches
+- [Codex = all at once](one-image-at-a-time.md) — Codex images: ALWAYS launch all variations simultaneously + wait; one-by-one only for paid Higgsfield gens
 - [Hub Redo requests](hub-redo-requests.md) — 'REDO img N' chat messages from the 👎 button: run the operator's prompt + refs word for word, 1 image
 - [Never remove captions myself](never-remove-captions-from-source.md) — send competitor clips/images as is, prompt says "remove the captions"; no blur/delogo/crop ever
 - [Bible light: grandma audience](bible-light-grandma-audience.md) — target older women/grandmas; concepts from grandma videos preferred, any source OK; reuse clips; pitch own ideas
@@ -39,7 +39,57 @@
 - [Clip 59 swap pending](clip59-swap-pending.md) — headlamp-plane video uses defective clip 59; swap in the remade clip + rebuild draft
 - [Dashboard calendar stays](dashboard-calendar-keep.md) — never drop the goal calendar; remove only what operator names
 - [Production system plan](production-system-plan.md) — 20 videos/day plan: videos list (v5.0), kit+tags (v5.1); Video Studio built then REMOVED (v5.6.0), don't rebuild unasked
-- [Research = Meta only](research-meta-only.md) — product/seller research on Instagram + Facebook (Ad Library) only, skip TikTok Shop
+- [Research = organic only](research-meta-only.md) — organic Instagram reels only, NEVER the FB Ad Library, no TikTok Shop
 - [Voice model names](voice-model-names.md) — Gemini dictation: "Alibaba 3.0"=Wan 3.0, "Claude 3.5"/"Sedans 2.5"=Seedance 2.5
 - [Hub login for testing](hub-login-for-testing.md) — operator login in organic-hub/.env.local (HUB_LOGIN_*); sign in at organichub.agency ONLY (organichub.us = other site), never ask again
+- [Drafts hold anything](drafts-viral-reels.md) — Drafts = whatever operator asks me to find (products, videos, ideas) via add_drafts; viral reels via Apify, no transcripts
+- [Keyframes = one clip](keyframes-one-clip.md) — several keyframes → ONE Wan 3.0 gen, all as image_references, real shot length; never chain 2s segments
+- [Hub editor timeline tools](hub-editor-timeline-tools.md) — I edit videos via get_timeline/edit_timeline (captions, clips, music); OpenCut fork at /editor
 - [Codex image generation](codex-image-generation.md) — images via workflow/codex-image.sh (ChatGPT Plus) first, parallel OK; Higgsfield gpt_image_2_6 only if Codex fails
+- [Captions in description](captions-in-description.md) — always write a video's exact captions (with emojis) in its Hub description; ~2 emojis per caption; pitch before adding
+- [No transitions by default](no-transitions-by-default.md) — timelines get hard cuts; add a transition only when strictly necessary
+- [No captions in hooks](no-captions-in-hooks.md) — never add/suggest captions for generated frames/clips/hook plans unless asked for a specific video
+- [Image review before video](image-review-before-video.md) — show each generated image, wait for operator OK before any clip gen (until told otherwise)
+- [iPhone look always](iphone-look-always.md) — images + clips must look like amateur iPhone footage, never studio; paste universal-prompt.md STYLE/LOCK/NEGATIVES; fix the start image first
+- [Show images in chat](show-images-in-chat.md) — every generated image inline in Hub chat: own line `![img N](/media/images/...)` short path, never full blob URL
+- [EU caption research](eu-expansion-caption-research.md) — DE/FR/IT: translate captions (local ~90% at all ages), keep English music; report in ~/Desktop/eu-caption-research
+- [Never link IG to FB](never-link-instagram-to-facebook.md) — linking hurts reach; IG connects to Hub via its own Instagram Login
+- [Seedance 480p = low bitrate](seedance-480p-low-bitrate.md) — Higgsfield Seedance: ALWAYS bitrate_mode "high" (same price, 0.87→3 Mbps); Dreamina Seedance 480p sharper (7 Mbps) but 85 cr; misspeaks grandma→grandpa
+- [Crystal ball base hole + text](crystal-ball-base-light-hole.md) — base = wooden ring with center hole + LED (img 197); base text "Miss you baby" serif + solid heart like img 88/91
+- [Start/end frames same outline](start-end-frame-same-outline.md) — Wan start+end ghosting when shapes differ; build end frame FROM the start frame, check 8fps
+- [Language versions](language-versions-feature.md) — v5.31.0 EN/DE/FR per-video timelines + translate; posting shipped v5.34.0 (see schedule-posting-feature)
+- [Schedule / posting](schedule-posting-feature.md) — v5.34.0 Schedule page: in-browser render frame + pg_cron posting; Meta app keys still missing
+- [Shopify: store per product](shopify-store-per-product.md) — one branded store per product; /de /fr subfolders; we translate once ourselves via API, no apps
+- [Store design rules](store-design-rules.md) — minimalist Shrine-like stores: countdown bar, default buttons, no badges, 1-row thumbs, Loox reviews, QA screenshots
+- [Shopify: one auth link](shopify-one-auth-link.md) — ask access ONCE with full scope list (skill §1); trigger "New store: xxxx.myshopify.com, connect with full access"
+- [Store build defaults](store-build-defaults.md) — next store: operator only opens store+domain+Payments, I do the rest; send operator-checklist.md; reused Holy Glow decisions
+- [Translate sentence by sentence](translate-sentence-by-sentence.md) — ALL translations: whole paragraph in view, sentence by sentence, never line by line; verify EN vs translation side by side
+- [No Zendrop / no Meta Ads](store-no-zendrop-no-meta-ads.md) — never mention either; do store setup myself via API, list only what I truly can't
+- [Competitor research format](competitor-research-report-format.md) — 2-page PDF: top 10 by reel views + IG links, countries, angles, AliExpress Choice; template + prompt in workflow/
+- [Codex blocks low neckline](codex-blocks-low-neckline.md) — deep-cleavage images get moderation_blocked in Codex; use operator images / existing frames as refs instead
+- [Wan gaze-to-camera fix](wan-gaze-to-camera-fix.md) — people turn to face camera mid-clip; fix via head-angle LOCK block in prompt, keep start frame
+- [Editor clip sort default](editor-clip-sort-default.md) — editor Assets always opens clip number high→low; sort never persisted
+- [Dreamina CLI](dreamina-cli.md) — ~/.local/bin/dreamina-canvas, signed in; node create→quote→run→operation wait→resource download; GPT Image 2.6 2K = 30 Dreamina credits
+- [Academy on Cloudflare R2](cloudflare-r2-academy.md) — Hub Academy: YouTube links play in our own player over a hidden-UI YouTube embed (2026-12-06), no download; old R2 videos stay
+- [Team account setup](team-account-setup.md) — 4 people (PT×2, AU, NP), 16–20 products; IG only from Australia phones (not linked to FB, posted via Hub Instagram Login), FB Pages w/ country restriction spread over members
+- [Video marks + variations](video-marks-variations.md) — Winner/Iterate mark on video rows, variation family jumps to bottom, drag variation out = own video; keep minimalist
+- [Small Hub changes: no deploy](hub-small-changes-no-deploy.md) — small tweaks = commit+push only; deploy bundled with next bigger update (deploys cost money)
+- [Text hooks from structures](text-hooks-from-structures.md) — all text hooks (split tests too) copy one of the Academy 15 structures, never invented; max 2 lines
+- [Watch video before captions](watch-video-before-captions.md) — ALWAYS watch every clip at its timeline spot (frames + audio) before pitching any caption/hook
+- [Showcase clips](showcase-clips.md) — clips.showcase flag (v5.48.0): base clips made once, reuse them first in plans; Showcase button in Clips
+- [Wood slice avatar + showcase](wood-slice-avatar-showcase.md) — product 15 cm + stand (img 499/500); avatar 468, bf 471, master 475; showcase clips 270-282 + known issues
+- [Image review flow](operator-review-flow-images.md) — operator names only bad images (rest = OK); upload each image the moment it's ready; one avatar, no option sets
+- [Captions fit the person](captions-fit-the-person.md) — age + doubter in caption must match who's on screen (plea girl ~early 20s, married → dad/friends, not husband); edit duplicates only
+- [Showcase = long product clips](showcase-long-product-clips.md) — product-first wow, 8-12s uncut, Western, hands only; engraving faces the viewer in-scene
+- [Video thumbnail = first editor clip](video-thumbnail-first-editor-clip.md) — never show the concept's picture on a video card
+- [Wood slice natural color](wood-slice-natural-color.md) — light beige pine, neutral WB, ref img 612; engraving = burnt pencil-sketch (master img 686), never sepia photo
+- [Switch to Dreamina](video-platform-switch-dreamina.md) — operator drops Higgsfield from Jan 2027 for Dreamina (sharper Seedance); check cost per clip + move flow to Dreamina CLI
+- [Codex + Claude dual setup](codex-claude-dual-setup.md) — rules in AGENTS.md (CLAUDE.md = @AGENTS.md), shared memory + .agents/skills symlink, Codex MCP config; GPT-only month from 2026-12-07; Hub chat has Codex models, reasoning, Business rates + limit line (connector 1.9.0)
+- [Hub chat model picker](hub-chat-model-picker.md) — show only Sol, Astra, Terra under Codex; Antigravity model list follows the connected account
+- [Codex images self-upload](codex-images-self-upload.md) — codex-image.sh runs outside the repo + returns as soon as the PNG is saved; I upload each image right after
+- [YouTube check via Gemini](youtube-check-via-gemini.md) — YouTube links: Gemini watches the URL directly (OpenRouter gemini-3.8-flash video_url), never Apify
+- [Cloud phones: GeeLark](cloud-phones-geelark.md) — GeeLark pricing verified 2026-12-08 ($0.007/min, $1.20/day cap, rental $29.90, parallel $39.90 excl. RPA) + proxies (Decodo/IPRoyal ISP ~$2.40–2.90/IP); DuoPlus ~40% cheaper ($1.19/phone + $11.94 always-on slot); nothing bought
+- [Hub delete_media tool](hub-delete-media-tool.md) — MCP delete_media for img/clip (2026-12-08); referenced images hidden, used clips need force
+- [Codex 9:16 format line](codex-9x16-format.md) — Codex outputs near-square unless prompt starts with a FORMAT 9:16 line; check dims with sips
+- [Two AI accounts](gpt-two-accounts.md) — v5.51.0: Hub chat fails over between up to 6 ChatGPT + 6 Google (Keychain swap) accounts; usage gauge → AI accounts, + Add account
+- [Mac disk cleanup](mac-disk-cleanup.md) — disk tight; daily LaunchAgent deletes Codex/Antigravity chats >14d (this Mac only); Claude keeps 14d; no iCloud optimize

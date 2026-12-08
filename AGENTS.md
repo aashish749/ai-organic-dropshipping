@@ -20,9 +20,10 @@
 - **Competitor link given → pull it myself:** use Apify (`apify~instagram-scraper`, `directUrls`; key = FIRST `apify_api_…` in `api-keys`, second is a backup) to get plays, likes, comments, post date, caption, music, and the original video WITH audio (operator's own downloads are often trimmed/muted). Save to `inspiration/` named `<account>-<views>-<what-happens>-<length>.mp4`, then do the frame grid + library entry, including stats and `why_it_works`.
 - **CapCut drafts:** follow `editing/capcut/caption-style-rules.md` for every caption (TikTok look, 1–2 lines, never off-frame). Build drafts with `editing/capcut/build-capcut-drafts.py`.
 - **Editing happens in CapCut, done by the operator.** I don't cut/assemble final videos with ffmpeg unless asked. ffmpeg is only for analysis (frame grids, audio checks) and the Topaz upscale.
+- **Upscale before uploading:** Run every generated clip through Topaz and verify the 1080p dimensions, duration and audio before uploading it to the Hub. If Topaz fails, keep the raw render local while resolving the upscale.
 - **Descriptive file names, always.** Every file I save gets a name that tells what's inside without opening it (e.g. `holy-bible-with-white-light-bookstore.jpg`, not `photo-3.jpg`). Lowercase, words joined with dashes.
 
-- **Just do it, don't ask:** routine, easy-to-undo steps get done without asking: Hub deploys (`vercel deploy --prod --yes` from `~/Desktop/Organic Hub`), commits + pushes of my own Hub changes, typecheck/lint/build, reading the DB, small UI tweaks the operator asked for. Ask first only for things that are hard to undo or cost money (deleting data/files, DB migrations that drop things, Higgsfield generations nobody asked for).
+- **Just do it, don't ask:** routine, easy-to-undo steps get done without asking: Hub deploys (`vercel deploy --prod --yes` from `~/Developer/organic-hub`), commits + pushes of my own Hub changes, typecheck/lint/build, reading the DB, small UI tweaks the operator asked for. Ask first only for things that are hard to undo or cost money (deleting data/files, DB migrations that drop things, Higgsfield generations nobody asked for).
 
 # Organic Hub (the team site)
 

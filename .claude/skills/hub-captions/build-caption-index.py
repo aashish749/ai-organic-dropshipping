@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Build workflow/caption-library.json: every Library video's on-screen captions + who it's for + views.
-Source: ~/Desktop/Organic Hub/data (analysis/*.json, hub/list.json, sources.json). Re-run after new videos get analysed."""
+Source: ~/Developer/organic-hub/data (analysis/*.json, hub/list.json, sources.json). Re-run after new videos get analysed."""
 import json, glob, os
-HUB = os.path.expanduser("~/Desktop/Organic Hub/data")
+HUB = os.path.expanduser("~/Developer/organic-hub/data")
 OUT = os.path.join(os.path.dirname(__file__), "../../../workflow/caption-library.json")
 
 meta = {}

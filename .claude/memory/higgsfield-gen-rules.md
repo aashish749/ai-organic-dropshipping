@@ -8,7 +8,7 @@ metadata:
   modified: 2026-11-21T20:25:51.975Z
 ---
 
-- **Clip model (set 2026-11-21): Wan 3.0 (`wan3_0`)** until the operator says otherwise (replaced Seedance-only).
+- **Clip model: Wan 3.0 (`wan3_0`, operator says "Alibaba 3.0") is the DEFAULT whenever the operator names no model** (set 2026-11-21, confirmed again 2026-12-01). Use another model only when they name it.
 - **Resolution: 480p is the DEFAULT for every clip (operator 2026-11-22, repeated angrily 2026-11-25).** 720p ONLY when readable Bible/book text is on screen. Redos/extensions of a 720p clip still go 480p unless there's book text. NOT "match the original's resolution" (that's how I wrongly made the clip 16 redo + extension at 720p). If unsure, ASK before generating.
 - **Duration:** only as many seconds as the action needs, never longer.
 - **Clip prompts:** short and specific to the action (e.g. "thumb presses +, display 25→26→27→28"); no need to follow universal-prompt.md for simple shots. When the start frame already shows the product in use clearly, don't add the white-bg product photo as a reference.
@@ -22,3 +22,5 @@ metadata:
 
 **Why:** credits are tight and operator wants control over what gets spent.
 **How to apply:** before any generate_* call, confirm it's requested; pick resolution by whether text matters. See [[project-setup]], [[operator-style]].
+
+**Seedance 2.5 = ask first (operator 2026-12-04):** Seedance is too expensive (13s 720p = 91 credits vs Wan 480p 19.5). Default to Wan 3.0 480p for everything; ALWAYS ask the operator before any Seedance gen, even if Wan made a mistake. Wan text/base bugs get fixed with short Wan start+end-frame shots (pattern: clip 91 + fix clips 93/96/95).
