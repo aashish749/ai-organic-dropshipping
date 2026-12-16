@@ -1,0 +1,56 @@
+[
+  {
+    "shortCode": "DgCeYq1SSrc",
+    "timestamp": "2026-11-22T09:23:41.000Z",
+    "likesCount": 237858,
+    "commentsCount": 1610,
+    "caption": "👑💗 Crownelle Showerhead 50% off now!",
+    "musicInfo": {
+      "artist_name": "officialcrownelle",
+      "song_name": "Original audio",
+      "uses_original_audio": true,
+      "should_mute_audio": false,
+      "should_mute_audio_reason": "",
+      "audio_id": "29920644757538716"
+    },
+    "file": "inspiration/officialcrownelle-5082640-jeweled-crown-showerhead-unboxing-and-rainfall-17s.mp4",
+    "frames": ".frames/officialcrownelle-5082640-jeweled-crown-showerhead-unboxing-and-rainfall-17s--every-0.5s.jpg",
+    "role": "inspiration",
+    "source": "Instagram via Apify",
+    "account": "officialcrownelle",
+    "url": "https://www.instagram.com/reels/DgCeYq1SSrc/",
+    "plays": 5082640,
+    "duration": 17.296,
+    "resolution": "720x1280",
+    "setting": "Tiled shower and adjacent vanity",
+    "people": "Hands and forearms",
+    "camera": "Vertical handheld, close-ups",
+    "product_look": "Rose-gold crown with pink pointed crystals, circular spray face and bright perimeter light",
+    "on_screen_captions": [
+      [
+        "0–~3.4",
+        "The problem 😭"
+      ],
+      [
+        "~3.4–~10.8",
+        "Vs..."
+      ],
+      [
+        "~10.8–end",
+        "The solution 🤩"
+      ]
+    ],
+    "audio": "Original audio with sung Christmas lyric. Whisper transcription: All I hope for Christmas is you.",
+    "shots": [
+      "0–3.4: imitation crown sprays sideways and drops",
+      "3.4–4: bare shower arm",
+      "4–6.5: pink gift box opens",
+      "6.5–8.5: underside and crystals shown",
+      "8.5–10.8: hands position head",
+      "10.8–13.5: lit running shower close-up",
+      "13.5–end: wider installation view and spray"
+    ],
+    "edit_notes": "Unboxing and lit spray reveal can be referenced separately. Times approximate.",
+    "why_it_works": "The falling crown sets up the problem and the illuminated spray answers it visibly."
+  }
+]

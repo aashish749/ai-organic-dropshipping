@@ -1,0 +1,52 @@
+{
+  "videos": [
+    {
+      "file": "inspiration/the-hazelglow-2562397-toddler-chases-projected-squirrel-15s.mp4",
+      "frames": ".frames/the-hazelglow-2562397-toddler-chases-projected-squirrel-15s--every-0.5s.jpg",
+      "role": "inspiration",
+      "source": "Instagram",
+      "account": "the_hazelglow",
+      "url": "https://www.instagram.com/reels/DgtPBSPg4jR/",
+      "plays": 2562397,
+      "likes": 31889,
+      "comments": 1397,
+      "posted": "2026-12-08T23:57:01.000Z",
+      "caption": "Send this to someone who needs it 🐿️ #squirrel #toy #toysforkids",
+      "music": {
+        "artist_name": "the_hazelglow",
+        "song_name": "Original audio",
+        "uses_original_audio": true,
+        "should_mute_audio": false,
+        "should_mute_audio_reason": "",
+        "audio_id": "29606985885584515"
+      },
+      "duration": 15.045079,
+      "resolution": "720x1280",
+      "setting": "Living room with lit Christmas tree",
+      "people": "Adult and toddler in pajamas",
+      "camera": "Vertical low angle alternating wide floor shots and close-ups",
+      "product_look": "Black and white paw housing by wall outlet; orange squirrel hops between glowing burrows",
+      "audio": "Music, no transcribed speech; peak -1.4 dB",
+      "on_screen_captions": [
+        [
+          "0–~9.3",
+          "Is this THE Christmas gift for toddler parents?🥹🎄"
+        ],
+        [
+          "~9.3–15",
+          "Comment “Squirrel” if you want it!🐿️🎄"
+        ]
+      ],
+      "shots": [
+        "0–2.5 adult plugs in projector",
+        "2.5–5 lights out, squirrel appears, toddler approaches",
+        "5–6.5 detail of feet stepping on projection",
+        "6.5–9.3 wider chase",
+        "9.3–12 toddler crouches and tries to grab squirrel",
+        "12–15 toddler runs back to adult"
+      ],
+      "edit_notes": "Lights-off reveal around 2.5s; overhead floor detail and hand close-up illustrate scale.",
+      "why_it_works": "Plug-in setup makes the reveal legible; the toddler chasing and grabbing demonstrates the play pattern."
+    }
+  ]
+}

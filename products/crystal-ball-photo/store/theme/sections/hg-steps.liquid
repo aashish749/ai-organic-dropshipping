@@ -1,0 +1,85 @@
+{%- comment -%}
+  Auralume: "How we make your keepsake" – 3 steps as a carousel.
+  Step tabs on top (tap to jump), one slide at a time, arrows + swipe.
+  Each step can have its own image per language (image_de, image_fr, ...); falls back to the English image.
+{%- endcomment -%}
+{{ 'hg.css' | asset_url | stylesheet_tag }}
+{%- assign img_key = 'image_' | append: request.locale.iso_code -%}
+<section class="hg hg-section {{ section.settings.bg }}">
+  <div class="hg-wrap">
+    {%- if section.settings.eyebrow != blank -%}<div style="text-align:center"><span class="hg-eyebrow">{{ section.settings.eyebrow }}</span></div>{%- endif -%}
+    <h2>{{ section.settings.heading }}</h2>
+    <hg-steps class="hg-steps">
+      <div class="hg-steps__tabs" role="tablist">
+        {%- for block in section.blocks -%}
+          <button type="button" class="hg-steps__tab{% if forloop.first %} is-active{% endif %}" role="tab" aria-selected="{% if forloop.first %}true{% else %}false{% endif %}" data-go="{{ forloop.index0 }}">
+            <span class="hg-steps__tabnum">{{ forloop.index }}</span><span class="hg-steps__tabtitle">{{ block.settings.title }}</span>
+          </button>
+        {%- endfor -%}
+      </div>
+      <div class="hg-steps__stage">
+        <button type="button" class="hg-steps__arrow hg-steps__arrow--prev" data-dir="-1" aria-label="{{ 'general.slider.previous_slide' | t }}" disabled>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+        </button>
+        <div class="hg-steps__track">
+          {%- for block in section.blocks -%}
+            {%- assign img = block.settings[img_key] | default: block.settings.image -%}
+            <div class="hg-step" role="tabpanel" {{ block.shopify_attributes }}>
+              <div class="hg-step__img">
+                {%- if img != blank -%}{{ img | image_url: width: 900 | image_tag: loading: 'lazy', sizes: '(max-width: 749px) 90vw, 560px', alt: block.settings.title }}{%- endif -%}
+                <span class="hg-step__num">{{ forloop.index }}</span>
+              </div>
+              <h3>{{ block.settings.title }}</h3>
+              {%- if block.settings.text != blank -%}<p>{{ block.settings.text }}</p>{%- endif -%}
+            </div>
+          {%- endfor -%}
+        </div>
+        <button type="button" class="hg-steps__arrow hg-steps__arrow--next" data-dir="1" aria-label="{{ 'general.slider.next_slide' | t }}">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+        </button>
+      </div>
+    </hg-steps>
+  </div>
+</section>
+<script>
+  if (!customElements.get('hg-steps')) customElements.define('hg-steps', class extends HTMLElement {
+    connectedCallback() {
+      this.track = this.querySelector('.hg-steps__track');
+      this.slides = [...this.track.children];
+      this.tabs = [...this.querySelectorAll('.hg-steps__tab')];
+      this.prev = this.querySelector('.hg-steps__arrow--prev');
+      this.next = this.querySelector('.hg-steps__arrow--next');
+      this.i = 0;
+      this.tabs.forEach(t => t.addEventListener('click', () => this.go(+t.dataset.go)));
+      [this.prev, this.next].forEach(b => b.addEventListener('click', () => this.go(this.i + +b.dataset.dir)));
+      let raf;
+      this.track.addEventListener('scroll', () => { cancelAnimationFrame(raf); raf = requestAnimationFrame(() => this.mark(Math.round(this.track.scrollLeft / this.track.clientWidth))); }, { passive: true });
+    }
+    go(n) {
+      n = Math.max(0, Math.min(this.slides.length - 1, n));
+      this.track.scrollTo({ left: n * this.track.clientWidth, behavior: 'smooth' });
+      this.mark(n);
+    }
+    mark(n) {
+      this.i = n;
+      this.tabs.forEach((t, k) => { t.classList.toggle('is-active', k === n); t.setAttribute('aria-selected', k === n); });
+      this.prev.disabled = n === 0;
+      this.next.disabled = n === this.slides.length - 1;
+    }
+  });
+</script>
+{% schema %}
+{ "name": "HG steps", "settings": [
+  { "type": "text", "id": "eyebrow", "label": "Eyebrow", "default": "How it works" },
+  { "type": "text", "id": "heading", "label": "Heading", "default": "How we make your keepsake" },
+  { "type": "select", "id": "bg", "label": "Background", "default": "", "options": [ { "value": "", "label": "Cream" }, { "value": "hg-alt", "label": "Sand" } ] } ],
+  "blocks": [ { "type": "step", "name": "Step", "settings": [
+    { "type": "image_picker", "id": "image", "label": "Image (English / default)" },
+    { "type": "image_picker", "id": "image_de", "label": "Image German (optional)" },
+    { "type": "image_picker", "id": "image_fr", "label": "Image French (optional)" },
+    { "type": "image_picker", "id": "image_es", "label": "Image Spanish (optional)" },
+    { "type": "image_picker", "id": "image_it", "label": "Image Italian (optional)" },
+    { "type": "text", "id": "title", "label": "Title" },
+    { "type": "text", "id": "text", "label": "Text" } ] } ],
+  "presets": [{ "name": "HG steps" }] }
+{% endschema %}

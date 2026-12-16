@@ -1,0 +1,41 @@
+[
+  {
+    "ownerUsername": "gigis.choice",
+    "url": "https://www.instagram.com/p/DeSU93FKDQc/",
+    "videoPlayCount": 1810224,
+    "likesCount": 38633,
+    "commentsCount": 364,
+    "timestamp": "2026-10-09T20:06:55.000Z",
+    "caption": "\ud83d\udd8a\ufe0f\u2728 Drawing is fun\u2026 but drawing in 3D?! How cool is that! \ud83d\ude0d\n\n\ud83d\udda8\ufe0f 3D printing pen with display\n\ud83c\udfa8 Includes 3 starter PLA colors\n\ud83d\udcd6 Stencil book & project guide included\n\ud83d\ude80 Turn creative ideas into 3D creations\n\ud83c\udf81 A fun gift for creative minds\n\nFrom doodles to designs you can actually hold! \ud83e\udd29\u2728\n\nLink in bio \ud83d\udd17",
+    "musicInfo": {
+      "artist_name": "gigis.choice",
+      "song_name": "Original audio",
+      "uses_original_audio": true,
+      "should_mute_audio": false,
+      "should_mute_audio_reason": "",
+      "audio_id": "28962265306795510"
+    },
+    "dimensionsWidth": 720,
+    "dimensionsHeight": 1280,
+    "videoDuration": 20.966667,
+    "file": "inspiration/gigis-choice-1-8m-bart-simpson-filament-drawing-21s.mp4",
+    "frames": ".frames/gigis-choice-1-8m-bart-simpson-filament-drawing-21s--every-0.5s.jpg",
+    "role": "inspiration",
+    "source": "Instagram via Apify",
+    "setting": "White craft table",
+    "people": "Hands only",
+    "camera": "Close overhead and angled detail views",
+    "on_screen_captions": [],
+    "audio": "English gift recommendation voiceover, mentions portability and asks viewers to comment for link. Mean -17.9 dB, peak -3.1 dB.",
+    "product_look": "Turquoise faceted pencil body, white tip and cap, silver bands, three white buttons.",
+    "shots": [
+      "0\u20133.5s finished figure and filament lifted off tracing sheet",
+      "3.5\u201313.5s drawing montage, outline then colored fill",
+      "13.5\u201315.5s finished figure lifted",
+      "15.5\u201317.5s stencil sheets",
+      "17.5\u201321s filament coils and pen close-up"
+    ],
+    "edit_notes": "Opening reveal, outline and fill sequence, accessory reveal at end.",
+    "why_it_works": "Finished character gives the tracing sequence a clear payoff."
+  }
+]

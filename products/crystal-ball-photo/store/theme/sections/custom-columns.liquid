@@ -1,0 +1,3476 @@
+{%- style -%}
+    .section-{{ section.id }}-padding {
+      padding-top: {{ section.settings.padding_top | times: 0.75 | round: 0 }}px;
+      padding-bottom: {{ section.settings.padding_bottom | times: 0.75 | round: 0 }}px;
+    }
+    .custom-columns-grid-{{ section.id }} {
+      column-gap: {{ section.settings.column_gap_mobile | divided_by: 10.0 }}rem;
+      row-gap: {{ section.settings.row_gap_mobile | divided_by: 10.0 }}rem;
+    }
+  
+    @media screen and (min-width: 750px) {
+      .section-{{ section.id }}-padding {
+        padding-top: {{ section.settings.padding_top }}px;
+        padding-bottom: {{ section.settings.padding_bottom }}px;
+      }
+      .custom-columns-grid-{{ section.id }} {
+        column-gap: {{ section.settings.column_gap_desktop | divided_by: 10.0 }}rem;
+        row-gap: {{ section.settings.row_gap_desktop | divided_by: 10.0 }}rem;
+      }
+    }
+{%- endstyle -%}
+
+{% case product.handle %}
+  {% when "vital-ring" %}
+    {% assign heading_N4AnxG = "Elevate Your Wellness Journey with Elegance" %}
+    {% assign richtext_giF4dK = "<p>The Vital Ring seamlessly integrates into your lifestyle, offering comprehensive health monitoring with a touch of sophistication. Stay informed and stylish with this innovative piece of wearable technology.</p>" %}
+
+    {% assign icon_with_text_RQYiYD_title = "Sleek and Stylish Design" %}
+    {% assign icon_with_text_RQYiYD_text = "<p>Available in Black and Silver, the ring complements any outfit while providing essential health insights.</p>" %}
+
+    {% assign icon_with_text_PkdVKq_title = "Comprehensive Health Monitoring" %}
+    {% assign icon_with_text_PkdVKq_text = "<p>Track key metrics such as blood pressure, heart rate, and sleep patterns to stay on top of your wellness goals.</p>" %}
+
+    {% assign icon_with_text_wfTmDg_title = "Lightweight Comfort" %}
+    {% assign icon_with_text_wfTmDg_text = "<p>Designed for all-day wear, the ring is so lightweight and comfortable, you'll forget you're wearing it.</p>" %}
+
+    {% assign icon_with_text_WExKPK_title = "Real-Time Insights" %}
+    {% assign icon_with_text_WExKPK_text = "<p>Access real-time health data at your fingertips, empowering you to make informed decisions about your well-being.</p>" %}
+
+    {% assign image_pBRRGx = "https://file.zendrop.com/product_images/13/webp/10phYKrRb7RrNROS.webp" %}
+
+  {% when "waterproof-automatic-steel-watch" %}
+    {% assign heading_N4AnxG = "Timeless Elegance Meets Robust Performance" %}
+    {% assign richtext_giF4dK = "<p>Discover the perfect blend of sophistication and durability with the Men’s Waterproof Automatic Steel Watch, designed for those who appreciate both style and functionality.</p>" %}
+
+    {% assign icon_with_text_RQYiYD_title = "Sophisticated Design" %}
+    {% assign icon_with_text_RQYiYD_text = "<p>Features a sleek stainless steel case and band, providing a polished look suitable for both casual and formal occasions.</p>" %}
+
+    {% assign icon_with_text_PkdVKq_title = "Waterproof Construction" %}
+    {% assign icon_with_text_PkdVKq_text = "<p>Built to withstand rain, splashes, and daily moisture, ensuring reliable performance in any environment.</p>" %}
+
+    {% assign icon_with_text_wfTmDg_title = "Automatic Movement" %}
+    {% assign icon_with_text_wfTmDg_text = "<p>Offers precision timekeeping without the need for batteries, powered by the natural motion of your wrist.</p>" %}
+
+    {% assign icon_with_text_WExKPK_title = "Durable and Scratch-Resistant" %}
+    {% assign icon_with_text_WExKPK_text = "<p>Equipped with strong, scratch-resistant glass to keep the dial clear and pristine through every adventure.</p>" %}
+
+    {% assign image_pBRRGx = "https://file.zendrop.com/product_images/13/webp/pSi4ULJl0BCAsPSX.webp" %}
+
+  {% when "portable-thermal-printer" %}
+    {% assign heading_N4AnxG = "Print Anywhere, Anytime" %}
+    {% assign richtext_giF4dK = "<p>Discover the freedom of portable printing with our compact A4 Wireless Thermal Printer. Designed for those who value convenience and efficiency, it ensures you can print essential documents wherever you are without the hassle of ink or cables.</p>" %}
+
+    {% assign icon_with_text_RQYiYD_title = "Ultra-Portable Design" %}
+    {% assign icon_with_text_RQYiYD_text = "<p>The printer's compact size and lightweight build make it easy to carry in any bag, perfect for students and professionals on the move.</p>" %}
+
+    {% assign icon_with_text_PkdVKq_title = "Ink-Free Printing" %}
+    {% assign icon_with_text_PkdVKq_text = "<p>Say goodbye to ink cartridges and toner. This thermal printer uses high-quality thermal paper to produce clear and professional prints effortlessly.</p>" %}
+
+    {% assign icon_with_text_wfTmDg_title = "Wireless Convenience" %}
+    {% assign icon_with_text_wfTmDg_text = "<p>With built-in wireless functionality and a reliable lithium battery, print your documents without needing to be plugged into a power source.</p>" %}
+
+    {% assign icon_with_text_WExKPK_title = "Stylish Color Options" %}
+    {% assign icon_with_text_WExKPK_text = "<p>Choose between sleek White or vibrant Pink to match your personal style while staying productive.</p>" %}
+
+    {% assign image_pBRRGx = "https://file.zendrop.com/product_images/13/webp/DnYDyAoEWeytlcDk.webp" %}
+
+  {% when "m47-tws-waterproof-hi-fi-earbuds" %}
+    {% assign heading_N4AnxG = "Immerse Yourself in Superior Sound" %}
+    {% assign richtext_giF4dK = "<p>Experience unparalleled audio clarity and freedom with the M47 TWS Waterproof Hi-Fi Earbuds. Designed for those who demand excellence in sound quality and style, these earbuds elevate your listening experience, whether you're on the move or relaxing at home.</p>" %}
+
+    {% assign icon_with_text_RQYiYD_title = "Exceptional Audio Performance" %}
+    {% assign icon_with_text_RQYiYD_text = "<p>Enjoy a high-fidelity audio experience with crystal-clear sound, thanks to a frequency response range of 60Hz to 15KHz and a signal-to-noise ratio of ≥70dB.</p>" %}
+
+    {% assign icon_with_text_PkdVKq_title = "All-Day Battery Life" %}
+    {% assign icon_with_text_PkdVKq_text = "<p>Keep your music playing with a powerful 1200mAh charging case that provides hours of uninterrupted listening, perfect for long days and extended gaming sessions.</p>" %}
+
+    {% assign icon_with_text_wfTmDg_title = "Durable and Stylish Design" %}
+    {% assign icon_with_text_wfTmDg_text = "<p>With a sleek ABS case and vibrant color options, these earbuds are not only sturdy and protective but also complement any style.</p>" %}
+
+    {% assign icon_with_text_WExKPK_title = "Waterproof and Sweatproof" %}
+    {% assign icon_with_text_WExKPK_text = "<p>Built for sports and active lifestyles, the M47 earbuds are designed to withstand sweat and water, ensuring reliability during intense workouts.</p>" %}
+
+    {% assign image_pBRRGx = "https://file.zendrop.com/product_images/13/webp/Rit4lNwPl9OrXzdu.webp" %}
+
+  {% when "usb-c-hub-dock" %}
+    {% assign heading_N4AnxG = "Expand Your Connectivity, Enhance Your Productivity" %}
+    {% assign richtext_giF4dK = "<p>Discover unparalleled convenience with the USB-C Multi-Hub Docking Station, your gateway to a streamlined workspace and efficient multitasking. Transform a single USB-C port into a versatile command center capable of handling all your connectivity needs.</p>" %}
+
+    {% assign icon_with_text_RQYiYD_title = "Comprehensive Connectivity" %}
+    {% assign icon_with_text_RQYiYD_text = "<p>Transform a single USB-C port into multiple ports, including HDMI, USB, and SD card slots, to support all your devices.</p>" %}
+
+    {% assign icon_with_text_PkdVKq_title = "Sleek and Compact Design" %}
+    {% assign icon_with_text_PkdVKq_text = "<p>Enjoy a clutter-free workspace with a hub that minimizes cable mess and fits effortlessly into any setup.</p>" %}
+
+    {% assign icon_with_text_wfTmDg_title = "Enhanced Gaming and Streaming" %}
+    {% assign icon_with_text_wfTmDg_text = "<p>Experience seamless gaming and streaming with high-quality video output and fast data transfer speeds.</p>" %}
+
+    {% assign icon_with_text_WExKPK_title = "Portable and Durable" %}
+    {% assign icon_with_text_WExKPK_text = "<p>Built for modern life, this hub is lightweight and robust, making it perfect for both home and travel use.</p>" %}
+
+    {% assign image_pBRRGx = "https://file.zendrop.com/product_images/13/webp/HdJAWILWYn4fJCX4.webp" %}
+
+  {% when "magnetic-power-bank" %}
+    {% assign heading_N4AnxG = "Stay Powered, Stay Connected" %}
+    {% assign richtext_giF4dK = "<p>The Magnetic 3000mAh Portable Power Bank ensures your devices are always charged, no matter where life takes you. With its compact design and advanced features, it's the ideal companion for modern, on-the-go lifestyles.</p>" %}
+
+    {% assign icon_with_text_RQYiYD_title = "Compact Design" %}
+    {% assign icon_with_text_RQYiYD_text = "<p>Easily fits in your pocket or bag, making it perfect for travel and everyday use.</p>" %}
+
+    {% assign icon_with_text_PkdVKq_title = "Magnetic Wireless Charging" %}
+    {% assign icon_with_text_PkdVKq_text = "<p>Features N52 strong magnetic adsorption for a secure connection, reducing wear on your device's port.</p>" %}
+
+    {% assign icon_with_text_wfTmDg_title = "Universal Compatibility" %}
+    {% assign icon_with_text_wfTmDg_text = "<p>Supports Micro, iOS, and Type-C interfaces, allowing seamless charging for a variety of devices.</p>" %}
+
+    {% assign icon_with_text_WExKPK_title = "Durable Construction" %}
+    {% assign icon_with_text_WExKPK_text = "<p>Made from ABS and PC materials for durability, with multiple layers of protection to prevent overcharging, overheating, and short circuits.</p>" %}
+
+    {% assign image_pBRRGx = "https://file.zendrop.com/product_images/13/webp/gYOFX0nXLaZRXZjh.webp" %}
+
+  {% when "magnetic-power-bank" %}
+    {% assign heading_N4AnxG = "Power Up with Style and Ease" %}
+    {% assign richtext_giF4dK = "<p>Experience modern charging convenience with the Slim Magnetic Wireless Power Bank. It's the perfect blend of style, portability, and efficiency, designed to keep you connected wherever life takes you.</p>" %}
+
+    {% assign icon_with_text_RQYiYD_title = "Ultra-Portable Design" %}
+    {% assign icon_with_text_RQYiYD_text = "<p>Slim and lightweight, this power bank fits easily into your pocket or bag, making it perfect for on-the-go charging without the bulk.</p>" %}
+
+    {% assign icon_with_text_PkdVKq_title = "Two-Way Fast Charging" %}
+    {% assign icon_with_text_PkdVKq_text = "<p>Keep your devices and the power bank itself charged quickly and efficiently, ensuring you're always ready to go.</p>" %}
+
+    {% assign icon_with_text_wfTmDg_title = "Wireless Charging Capability" %}
+    {% assign icon_with_text_wfTmDg_text = "<p>Charge any QI-enabled smartphone effortlessly by simply placing it on top of the power bank — no cables needed.</p>" %}
+
+    {% assign icon_with_text_WExKPK_title = "Magnetic Suction Compatibility" %}
+    {% assign icon_with_text_WExKPK_text = "<p>Enjoy the convenience of magnetic attachment, especially designed for iPhone 13, 13 Pro, 13 Pro Max, 14, 14 Pro, and 14 Pro Max models.</p>" %}
+
+    {% assign image_pBRRGx = "https://file.zendrop.com/product_images/13/webp/dXw0XyPkcHJEcfrb.webp" %}
+
+  {% when "portable-power-bank" %}
+    {% assign heading_N4AnxG = "Power Up Your Adventures" %}
+    {% assign richtext_giF4dK = "<p>Experience unparalleled freedom with the 30000mAh High-Capacity Portable Power Bank, designed to keep your devices charged and ready for anything life throws your way.</p>" %}
+
+    {% assign icon_with_text_RQYiYD_title = "Massive Capacity" %}
+    {% assign icon_with_text_RQYiYD_text = "<p>With a 30000mAh capacity, charge your devices multiple times over without needing to recharge the power bank itself.</p>" %}
+
+    {% assign icon_with_text_PkdVKq_title = "Universal Compatibility" %}
+    {% assign icon_with_text_PkdVKq_text = "<p>Supports a wide range of devices, including iPhone, Xiaomi, and Huawei, thanks to its versatile Type-C interface.</p>" %}
+
+    {% assign icon_with_text_wfTmDg_title = "Lightweight Design" %}
+    {% assign icon_with_text_wfTmDg_text = "<p>Despite its high capacity, this power bank is sleek and lightweight, making it easy to carry whether you're traveling or on the go.</p>" %}
+
+    {% assign icon_with_text_WExKPK_title = "LED Display" %}
+    {% assign icon_with_text_WExKPK_text = "<p>A built-in LED digital display allows you to easily monitor the remaining power, ensuring you're never caught off guard.</p>" %}
+
+    {% assign image_pBRRGx = "https://file.zendrop.com/product_images/13/webp/k2VU6fhxCiUrTWxZ.webp" %}
+
+  {% when "wireless-earbuds" %}
+    {% assign heading_N4AnxG = "Experience Unmatched Audio Freedom" %}
+    {% assign richtext_giF4dK = "<p>Discover the convenience and superior sound quality of our Wireless Bluetooth 4.1 Stereo Earbuds. Designed for modern lifestyles, these earbuds offer seamless connectivity and comfort, ensuring you never miss a beat.</p>" %}
+
+    {% assign icon_with_text_RQYiYD_title = "Crystal-Clear Audio" %}
+    {% assign icon_with_text_RQYiYD_text = "<p>Enjoy high-quality stereo sound with advanced Bluetooth 4.1 technology, perfect for music, calls, and podcasts.</p>" %}
+
+    {% assign icon_with_text_PkdVKq_title = "Portable Power" %}
+    {% assign icon_with_text_PkdVKq_text = "<p>With the sleek portable charger box, keep your earbuds powered throughout the day, eliminating battery worries on the go.</p>" %}
+
+    {% assign icon_with_text_wfTmDg_title = "Comfortable & Secure Fit" %}
+    {% assign icon_with_text_wfTmDg_text = "<p>Designed to fit snugly in your ears, these earbuds stay in place during workouts and commutes, providing all-day comfort.</p>" %}
+
+    {% assign icon_with_text_WExKPK_title = "Reliable Connection" %}
+    {% assign icon_with_text_WExKPK_text = "<p>Experience a stable and reliable connection that ensures uninterrupted listening, no matter the activity.</p>" %}
+
+    {% assign image_pBRRGx = "https://file.zendrop.com/product_images/13/webp/1raJIcoxLPVBIjzo.webp" %}
+
+  {% when "bluetooth-50-earbuds" %}
+    {% assign heading_N4AnxG = "Elevate Your Audio Experience" %}
+    {% assign richtext_giF4dK = "<p>Discover the ultimate in wireless freedom and sound quality with our Bluetooth 5.0 Earbuds, designed for seamless connectivity and superior audio performance.</p>" %}
+
+    {% assign icon_with_text_RQYiYD_title = "Superior Sound Quality" %}
+    {% assign icon_with_text_RQYiYD_text = "<p>Experience crystal-clear highs, rich mids, and deep bass for immersive audio.</p>" %}
+
+    {% assign icon_with_text_PkdVKq_title = "Reliable Bluetooth 5.0 Connectivity" %}
+    {% assign icon_with_text_PkdVKq_text = "<p>Enjoy stable, high-fidelity audio connections with fast, reliable pairing to both iOS and Android devices.</p>" %}
+
+    {% assign icon_with_text_wfTmDg_title = "Perfect for Active Lifestyles" %}
+    {% assign icon_with_text_wfTmDg_text = "<p>Designed with a secure in-ear fit and sweat-resistant materials to stay comfortably in place during intense activities.</p>" %}
+
+    {% assign icon_with_text_WExKPK_title = "Crystal-Clear HD Calls" %}
+    {% assign icon_with_text_WExKPK_text = "<p>Built-in microphones with noise-cancellation technology ensure your voice is heard loud and clear, even in noisy environments.</p>" %}
+
+    {% assign image_pBRRGx = "https://file.zendrop.com/product_images/13/webp/sCRZGCa3GIf9aLjm.webp" %}
+
+  {% when "touch-screen-wireless-earbuds" %}
+    {% assign heading_N4AnxG = "Stay Connected, Stay in Control" %}
+    {% assign richtext_giF4dK = "<p>Experience the freedom of wireless connectivity with the Touch Screen Wireless Earbuds, offering superior sound quality and intuitive controls for an effortless audio experience.</p>" %}
+
+    {% assign icon_with_text_RQYiYD_title = "Effortless Connectivity" %}
+    {% assign icon_with_text_RQYiYD_text = "<p>Advanced Bluetooth technology ensures seamless and stable pairing with your devices, providing uninterrupted music and calls wherever you go.</p>" %}
+
+    {% assign icon_with_text_PkdVKq_title = "Intuitive Touch Controls" %}
+    {% assign icon_with_text_PkdVKq_text = "<p>Easily manage volume, skip tracks, and handle calls with a simple tap, thanks to the intuitive touch screen interface that eliminates the need to reach for your device.</p>" %}
+
+    {% assign icon_with_text_wfTmDg_title = "Comfortable Fit" %}
+    {% assign icon_with_text_wfTmDg_text = "<p>Lightweight and ergonomically designed, these earbuds fit snugly and securely in your ears, providing lasting comfort for any activity.</p>" %}
+
+    {% assign icon_with_text_WExKPK_title = "High-Quality Sound" %}
+    {% assign icon_with_text_WExKPK_text = "<p>Enjoy crystal-clear sound and immersive audio, whether you're working out, commuting, or relaxing at home.</p>" %}
+
+    {% assign image_pBRRGx = "https://file.zendrop.com/product_images/13/webp/pkikK3jbY4IkOfMz.webp" %}
+
+  {% when "wireless-speaker" %}
+    {% assign heading_N4AnxG = "Unleash the Sound, Wherever You Go" %}
+    {% assign richtext_giF4dK = "<p>The EWA A110 Compact Wireless Speaker is your ultimate portable audio companion, delivering powerful sound and versatile functionality in a sleek design. Whether at home or on the move, enjoy uninterrupted music with impressive clarity and depth.</p>" %}
+
+    {% assign icon_with_text_RQYiYD_title = "Portable and Durable Design" %}
+    {% assign icon_with_text_RQYiYD_text = "<p>Crafted with a tough ABS casing, this lightweight speaker is built to withstand daily use and outdoor adventures, making it easy to carry wherever life takes you.</p>" %}
+
+    {% assign icon_with_text_PkdVKq_title = "Extended Playtime" %}
+    {% assign icon_with_text_PkdVKq_text = "<p>With up to 12 hours of playtime on a single charge, the EWA A110 ensures your music keeps playing all day long without interruption.</p>" %}
+
+    {% assign icon_with_text_wfTmDg_title = "Impressive Sound Quality" %}
+    {% assign icon_with_text_wfTmDg_text = "<p>Featuring a frequency response range of 60Hz to 15KHz and a signal-to-noise ratio of ≥70dB, this speaker delivers rich stereo sound with outstanding audio clarity.</p>" %}
+
+    {% assign icon_with_text_WExKPK_title = "Versatile Functionality" %}
+    {% assign icon_with_text_WExKPK_text = "<p>The built-in flashlight and TF card support add extra convenience, making this speaker a versatile companion for both music and exploration.</p>" %}
+
+    {% assign image_pBRRGx = "https://file.zendrop.com/product_images/13/webp/yDxsdFSowMEeFosZ.webp" %}
+
+  {% when "zealot-s51-pro-40w-wireless-speaker" %}
+    {% assign heading_N4AnxG = "Unleash the Power of Sound" %}
+    {% assign richtext_giF4dK = "<p>Elevate your audio experience with the ZEALOT S51 Pro 40W Wireless Speaker, designed to deliver unparalleled sound quality and versatility for all your listening needs.</p>" %}
+
+    {% assign icon_with_text_RQYiYD_title = "Exceptional Sound Quality" %}
+    {% assign icon_with_text_RQYiYD_text = "<p>Experience crystal-clear audio and deep bass with dual 57mm speakers, perfect for any setting.</p>" %}
+
+    {% assign icon_with_text_PkdVKq_title = "Long-lasting Battery Life" %}
+    {% assign icon_with_text_PkdVKq_text = "<p>Enjoy hours of uninterrupted music with a robust 6000mAh battery, keeping the party going wherever you are.</p>" %}
+
+    {% assign icon_with_text_wfTmDg_title = "Reliable Bluetooth Connectivity" %}
+    {% assign icon_with_text_wfTmDg_text = "<p>Seamlessly connect your devices with Bluetooth 5.2 technology for a stable, fast connection without dropouts.</p>" %}
+
+    {% assign icon_with_text_WExKPK_title = "Durable and Waterproof" %}
+    {% assign icon_with_text_WExKPK_text = "<p>With an IPX5 waterproof rating, this speaker is splash-resistant and built to withstand outdoor adventures.</p>" %}
+
+    {% assign image_pBRRGx = "https://file.zendrop.com/product_images/13/webp/r5V6nwXwp1mi56ki.webp" %}
+
+  {% when "40x60-hd-monocular-scope" %}
+    {% assign heading_N4AnxG = "See the World Up Close" %}
+    {% assign richtext_giF4dK = "<p>Experience nature and landscapes like never before with the 40x60 HD Monocular Scope, designed for adventure seekers who crave detailed and vivid views of the outdoors.</p>" %}
+
+    {% assign icon_with_text_RQYiYD_title = "Powerful Magnification" %}
+    {% assign icon_with_text_RQYiYD_text = "<p>Featuring 40X magnification, this monocular brings distant objects into sharp focus, allowing you to explore and enjoy breathtaking views.</p>" %}
+
+    {% assign icon_with_text_PkdVKq_title = "Enhanced Image Clarity" %}
+    {% assign icon_with_text_PkdVKq_text = "<p>With HD optical clarity, enjoy bright and crisp images that make every observation more vivid and memorable, even from long distances.</p>" %}
+
+    {% assign icon_with_text_wfTmDg_title = "Smartphone Compatibility" %}
+    {% assign icon_with_text_wfTmDg_text = "<p>Easily transform your smartphone into a professional-grade camera with the included adapter, perfect for capturing stunning photos and videos.</p>" %}
+
+    {% assign icon_with_text_WExKPK_title = "Compact and Durable Design" %}
+    {% assign icon_with_text_WExKPK_text = "<p>Designed for rugged environments, this lightweight monocular is easy to carry, making it ideal for hiking, camping, and wildlife observation.</p>" %}
+
+    {% assign image_pBRRGx = "https://file.zendrop.com/product_images/13/webp/WNHtBFyr5MIWAkx2.webp" %}
+
+  {% when "wireless-bluetooth-headphones" %}
+    {% assign heading_N4AnxG = "Elevate Your Audio Experience with Wireless Freedom" %}
+    {% assign richtext_giF4dK = "<p>Experience unparalleled sound quality and convenience with the TWS Wireless Bluetooth 4.1 Headphones. Designed for those who value both performance and comfort, these headphones are your ultimate audio companion for every occasion.</p>" %}
+
+    {% assign icon_with_text_RQYiYD_title = "Crystal-Clear Audio" %}
+    {% assign icon_with_text_RQYiYD_text = "<p>Advanced Bluetooth 4.1 technology ensures a stable and reliable connection, delivering high-quality sound for music and calls.</p>" %}
+
+    {% assign icon_with_text_PkdVKq_title = "Comfortable and Portable" %}
+    {% assign icon_with_text_PkdVKq_text = "<p>Lightweight, foldable design with soft sponge earmuffs for a plush, comfortable fit, perfect for travel and all-day wear.</p>" %}
+
+    {% assign icon_with_text_wfTmDg_title = "Hands-Free Convenience" %}
+    {% assign icon_with_text_wfTmDg_text = "<p>Built-in microphone allows for effortless switching between music and calls, keeping you connected on the go.</p>" %}
+
+    {% assign icon_with_text_WExKPK_title = "Versatile Use" %}
+    {% assign icon_with_text_WExKPK_text = "<p>Ideal for workouts, commutes, and relaxation, offering a perfect blend of sound freedom and everyday practicality.</p>" %}
+
+    {% assign image_pBRRGx = "https://file.zendrop.com/product_images/13/webp/6In7wEnehpLU5Unb.webp" %}
+
+  {% when "spiral-phone-holder" %}
+    {% assign heading_N4AnxG = "Unleash the Flexibility of Your Viewing Experience" %}
+    {% assign richtext_giF4dK = "<p>The Spiral Phone Holder offers unparalleled convenience and adaptability, making it an essential accessory for anyone seeking hands-free comfort in any setting.</p>" %}
+
+    {% assign icon_with_text_RQYiYD_title = "Hands-Free Convenience" %}
+    {% assign icon_with_text_RQYiYD_text = "<p>Enjoy the freedom of hands-free usage whether you're watching videos, making video calls, or reading. This holder keeps your device securely in place at the perfect angle.</p>" %}
+
+    {% assign icon_with_text_PkdVKq_title = "Universal Compatibility" %}
+    {% assign icon_with_text_PkdVKq_text = "<p>Designed to fit most smartphones, the Spiral Phone Holder's adjustable grip ensures a snug fit, making it ideal for a wide range of devices.</p>" %}
+
+    {% assign icon_with_text_wfTmDg_title = "Versatile Placement" %}
+    {% assign icon_with_text_wfTmDg_text = "<p>Its flexible spiral structure allows you to wrap it around bed frames, car headrests, handlebars, or simply stand it on a flat surface for optimal viewing.</p>" %}
+
+    {% assign icon_with_text_WExKPK_title = "Portable and Lightweight" %}
+    {% assign icon_with_text_WExKPK_text = "<p>With its lightweight design, you can easily carry the Spiral Phone Holder with you wherever you go, making it perfect for both home use and travel.</p>" %}
+
+    {% assign image_pBRRGx = "https://file.zendrop.com/product_images/13/webp/r4KWDDiLLmel7q3B.webp" %}
+
+  {% when "luminous-night-light" %}
+    {% assign heading_N4AnxG = "Illuminate Your Nights with Tranquility" %}
+    {% assign richtext_giF4dK = "<p>The Soft Glow Luminous Night Light offers a serene and stylish solution to nighttime lighting, creating a calming ambiance that enhances relaxation and comfort.</p>" %}
+
+    {% assign icon_with_text_RQYiYD_title = "Gentle Illumination" %}
+    {% assign icon_with_text_RQYiYD_text = "<p>Provides a warm, soothing glow that is perfect for creating a relaxing atmosphere in bedrooms and nurseries.</p>" %}
+
+    {% assign icon_with_text_PkdVKq_title = "Elegant Design" %}
+    {% assign icon_with_text_PkdVKq_text = "<p>Features a charming and modern look that complements any décor, adding a touch of style to your space.</p>" %}
+
+    {% assign icon_with_text_wfTmDg_title = "Compact and Versatile" %}
+    {% assign icon_with_text_wfTmDg_text = "<p>Fits easily on bedside tables, shelves, or desktops, making it ideal for any location in your home.</p>" %}
+
+    {% assign icon_with_text_WExKPK_title = "Child-Friendly" %}
+    {% assign icon_with_text_WExKPK_text = "<p>Offers just the right amount of light to comfort children at night without being disruptive to their sleep.</p>" %}
+
+    {% assign image_pBRRGx = "https://file.zendrop.com/product_images/13/webp/coCBC89BIr7HgPTn.webp" %}
+
+  {% when "card-reader-pd-computer-hub" %}
+    {% assign heading_N4AnxG = "Unleash the Power of Connectivity" %}
+    {% assign richtext_giF4dK = "<p>Transform your workspace with the Multi-Function Card Reader PD Computer Hub, designed to enhance productivity and streamline your digital life with seamless connectivity.</p>" %}
+
+    {% assign icon_with_text_RQYiYD_title = "Effortless File Transfers" %}
+    {% assign icon_with_text_RQYiYD_text = "<p>Access and transfer files quickly from SD and TF memory cards with the built-in card reader, perfect for managing large media files efficiently.</p>" %}
+
+    {% assign icon_with_text_PkdVKq_title = "Simultaneous Charging and Data Transfer" %}
+    {% assign icon_with_text_PkdVKq_text = "<p>Keep your devices powered with Power Delivery fast-charging while transferring data, ensuring uninterrupted workflow and productivity.</p>" %}
+
+    {% assign icon_with_text_wfTmDg_title = "Compact and Durable Design" %}
+    {% assign icon_with_text_wfTmDg_text = "<p>Designed for portability, the sleek and durable form factor is easy to carry and fits into any workspace, reducing clutter without compromising functionality.</p>" %}
+
+    {% assign image_pBRRGx = "https://file.zendrop.com/product_images/13/webp/F68xVx63Atc4dKTi.webp" %}
+
+  {% when "waterproof-action-camera" %}
+    {% assign heading_N4AnxG = "Capture Every Moment, Rain or Shine" %}
+    {% assign richtext_giF4dK = "<p>Experience the thrill of adventure without limits with the Waterproof HD Action Camera. Designed for those who seek excitement, this camera ensures you never miss a moment, no matter the environment.</p>" %}
+
+    {% assign icon_with_text_RQYiYD_title = "Exceptional Durability" %}
+    {% assign icon_with_text_RQYiYD_text = "<p>Built to withstand harsh conditions, including water, dust, and shocks, making it perfect for extreme sports and outdoor activities.</p>" %}
+
+    {% assign icon_with_text_PkdVKq_title = "High-Definition Video" %}
+    {% assign icon_with_text_PkdVKq_text = "<p>Capture stunning, crisp HD videos and photos, ensuring every detail is preserved even in challenging environments.</p>" %}
+
+    {% assign icon_with_text_wfTmDg_title = "Compact and Lightweight" %}
+    {% assign icon_with_text_wfTmDg_text = "<p>Easy to carry and mount, this camera won't weigh you down, allowing for hassle-free filming on the go.</p>" %}
+
+    {% assign icon_with_text_WExKPK_title = "User-Friendly Design" %}
+    {% assign icon_with_text_WExKPK_text = "<p>Simple controls and intuitive interface make it accessible for users of all experience levels, so you can focus on the adventure.</p>" %}
+
+    {% assign image_pBRRGx = "https://file.zendrop.com/product_images/13/webp/2nbqdmbz5iUcLEP9.webp" %}
+
+  {% when "wireless-speaker" %}
+    {% assign heading_N4AnxG = "Experience Timeless Sound with Modern Convenience" %}
+    {% assign richtext_giF4dK = "<p>Rediscover your favorite music with our Retro Turntable Speaker, blending classic vinyl charm with today's wireless technology for an unparalleled audio experience.</p>" %}
+
+    {% assign icon_with_text_RQYiYD_title = "Seamless Bluetooth 5.0 Connectivity" %}
+    {% assign icon_with_text_RQYiYD_text = "<p>Enjoy hassle-free streaming from your devices with Bluetooth 5.0, ensuring quick connections and stable audio playback.</p>" %}
+
+    {% assign icon_with_text_PkdVKq_title = "Rich Stereo Sound" %}
+    {% assign icon_with_text_PkdVKq_text = "<p>Immerse yourself in crisp, high-quality audio that fills the room, enhancing your listening experience whether playing vinyl or streaming music.</p>" %}
+
+    {% assign icon_with_text_wfTmDg_title = "Stylish Retro Design" %}
+    {% assign icon_with_text_wfTmDg_text = "<p>Add a touch of nostalgia to your space with the elegant design of a classic turntable, making it a perfect decor piece.</p>" %}
+
+    {% assign icon_with_text_WExKPK_title = "Dynamic RGB Lighting" %}
+    {% assign icon_with_text_WExKPK_text = "<p>Create the perfect ambiance with the built-in RGB projection lamp, adding vibrant colors to your listening environment.</p>" %}
+
+    {% assign image_pBRRGx = "https://file.zendrop.com/product_images/13/webp/cN5dvsviLZ2DeKhB.webp" %}
+
+{% endcase %}
+{% assign custom_handles = "vital-ring,waterproof-automatic-steel-watch,portable-thermal-printer,m47-tws-waterproof-hi-fi-earbuds,usb-c-hub-dock,magnetic-power-bank,magnetic-power-bank,portable-power-bank,wireless-earbuds,bluetooth-50-earbuds,touch-screen-wireless-earbuds,wireless-speaker,zealot-s51-pro-40w-wireless-speaker,40x60-hd-monocular-scope,wireless-bluetooth-headphones,spiral-phone-holder,luminous-night-light,card-reader-pd-computer-hub,waterproof-action-camera,wireless-speaker" | split: "," %}
+
+
+
+{% assign has_custom_data = false %}
+
+{% for handle in custom_handles %}
+  {% if handle == product.handle %}
+    {% assign has_custom_data = true %}
+  {% endif %}
+{% endfor %}
+
+
+  {% if has_custom_data %}
+    <div class="color-{{ section.settings.color_scheme }} content-for-grouping animate-section animate--hidden {{ section.settings.visibility }}">
+      {% if section.settings.display_id %}
+        <copy-button class="section-id-btn button" data-content="#shopify-section-{{ section.id }}" data-success="false">
+          <span class="copy-text">Click to copy section ID</span>
+          <span class="copy-success">ID copied successfully!</span>
+        </copy-button>
+      {% endif %}
+      <div class="page-width section-{{ section.id }}-padding">
+        {% liquid
+          assign columns_count = section.settings.columns_count
+          assign desktop_widths_arr = '' | append: section.settings.col_1_desktop_width | append: ',' | append: section.settings.col_2_desktop_width | append: ',' | append: section.settings.col_3_desktop_width | append: ',' | append: section.settings.col_4_desktop_width | append: ',' | append: section.settings.col_5_desktop_width | append: ',' | append: section.settings.col_6_desktop_width | split: ','
+          assign mobile_widths_arr = '' | append: section.settings.col_1_mobile_width | append: ',' | append: section.settings.col_2_mobile_width | append: ',' | append: section.settings.col_3_mobile_width | append: ',' | append: section.settings.col_4_mobile_width | append: ',' | append: section.settings.col_5_mobile_width | append: ',' | append: section.settings.col_6_mobile_width | split: ','
+          assign visibilities_arr = '' | append: section.settings.col_1_visibility | append: ',' | append: section.settings.col_2_visibility | append: ',' | append: section.settings.col_3_visibility | append: ',' | append: section.settings.col_4_visibility | append: ',' | append: section.settings.col_5_visibility | append: ',' | append: section.settings.col_6_visibility | split: ','
+        %}
+        <div
+          class="custom-columns"
+          style="--columns-count:{{ columns_count }};--desktop-grid-parts:12;--mobile-grid-parts:4;--desktop-column-gap:{{ section.settings.column_gap_desktop | divided_by: 10.0 }}rem;--desktop-row-gap:{{ section.settings.row_gap_desktop | divided_by: 10.0 }}rem;--mobile-column-gap:{{ section.settings.column_gap_mobile | divided_by: 10.0 }}rem;--mobile-row-gap:{{ section.settings.row_gap_mobile | divided_by: 10.0 }}rem;--desktop-vertical-alignment:{{ section.settings.desktop_vertical_alignment }};--mobile-vertical-alignment:{{ section.settings.mobile_vertical_alignment }};"
+        >
+          {% for i in (1..columns_count) %}
+            {% liquid
+              assign desktop_width = desktop_widths_arr[forloop.index0]
+              assign mobile_width = mobile_widths_arr[forloop.index0]
+            %}
+            <div
+              class="custom-columns__column {{ visibilities_arr[forloop.index0] }} animate-item animate-item--child"
+              style="--desktop-width:{{ desktop_width }};--mobile-width:{{ mobile_width }};--index: {{ forloop.index0 }};"
+            >
+              {% for block in section.blocks %}
+                {% assign column = block.settings.column | remove: 'col_' | plus: 0 %}
+                {% if column == i %}
+                  <div
+                    class="custom-columns__block custom-columns__block-{{ block.type }} {{ block.settings.visibility }}"
+                    style="--margin-top: {{ block.settings.margin_top | divided_by: 10.0 }}rem;--margin-bottom: {{ block.settings.margin_bottom | divided_by: 10.0 }}rem;--image-width:{{ block.settings.width }}%;--image-alignment:{{ block.settings.alignment }};--border-radius:{{ block.settings.border_radius | divided_by: 10.0 }}rem;"
+                    {{ block.shopify_attributes }}
+                  >
+                    {% case block.type %}
+                      {%- when 'heading' -%}
+                        {% assign heading_text = heading_N4AnxG | default: block.settings.heading %}
+                        <h2 class="custom-columns__title {{ block.settings.heading_size }} {{ block.settings.alignment }} {{ block.settings.mobile_alignment }}">
+                          {{ heading_text }}
+                        </h2>
+                      {% when 'rating_stars' %}
+                        {% render 'rating-stars-block', block: block, margins: false, block_attributes: false %}
+                        {%- when 'richtext' -%}
+                          {% assign richtext_text = richtext_giF4dK | default: block.settings.text %}
+                          <div class="rte {{ block.settings.text_style }} {{ block.settings.alignment }} {{ block.settings.mobile_alignment }}">
+                            {{ richtext_text }}
+                          </div>
+                      {%- when 'buttons' -%}
+                        <div
+                          class="buttons-container"
+                          style="--alignment:{{ block.settings.alignment }};--mobile-alignment:{{ block.settings.mobile_alignment }};"
+                        >
+                          {%- if block.settings.button_label_1 != blank -%}
+                            <a
+                              {% if block.settings.button_link_1 == blank %}
+                                role="link" aria-disabled="true"
+                              {% else %}
+                                href="{{ block.settings.button_link_1 }}"
+                              {% endif %}
+                              class="button{% if block.settings.button_style_secondary_1 %} button--secondary{% else %} button--primary{% endif %}{% if block.settings.full_width %} button--full-width{% endif %}"
+                            >
+                              {{- block.settings.button_label_1 | escape -}}
+                            </a>
+                          {%- endif -%}
+                          {%- if block.settings.button_label_2 != blank -%}
+                            <a
+                              {% if block.settings.button_link_2 == blank %}
+                                role="link" aria-disabled="true"
+                              {% else %}
+                                href="{{ block.settings.button_link_2 }}"
+                              {% endif %}
+                              class="button{% if block.settings.button_style_secondary_2 %} button--secondary{% else %} button--primary{% endif %}{% if block.settings.full_width %} button--full-width{% endif %}"
+                            >
+                              {{- block.settings.button_label_2 | escape -}}
+                            </a>
+                          {%- endif -%}
+                        </div>
+                      {% when 'atc_button' %}
+                        <div
+                          class="buttons-container"
+                          style="--alignment:{{ block.settings.alignment }};--mobile-alignment:{{ block.settings.mobile_alignment }};"
+                        >
+                          {% liquid
+                            if block.settings.full_width
+                              assign btn_class = 'button--full-width'
+                            else
+                              assign btn_class = ''
+                            endif
+                          %}
+                          {% if block.settings.atc_product == blank %}
+                            <button
+                              id="SectionAtcBtn-{{ section.id }}"
+                              type="button"
+                              class="button main-product-atc {{ btn_class }} button--has-spinner"
+                              {% if product.selected_or_first_available_variant.available == false %}
+                                disabled
+                              {% endif %}
+                            >
+                              {{ block.settings.button_label }}
+                              <div class="loading-overlay__spinner">
+                                <svg
+                                  aria-hidden="true"
+                                  focusable="false"
+                                  class="spinner"
+                                  viewBox="0 0 66 66"
+                                  xmlns="http://www.w3.org/2000/svg"
+                                >
+                                  <circle class="path" fill="none" stroke-width="6" cx="33" cy="33" r="30"></circle>
+                                </svg>
+                              </div>
+                            </button>
+                          {% else %}
+                            {% assign product_form_id = 'section-product-form-' | append: section.id | append: block.id %}
+                            {% comment %} {% render 'separate-atc-btn',
+                              product: block.settings.atc_product,
+                              product_form_id: product_form_id,
+                              class: btn_class,
+                              label: block.settings.button_label,
+                              skip_cart: block.settings.atc_skip_cart
+                            %} {% endcomment %}
+                          {% endif %}
+                        </div>
+                      {%- when 'text_with_icon' -%}
+                        {% comment %} {% render 'text-with-icon-block', block: block, mobile_align: true %} {% endcomment %}
+                      {% when 'icon_with_text' %}
+                        {%- assign icon_title = '' -%}
+                        {%- assign icon_text = '' -%}
+                        
+                        {%- if block.id == 'icon_with_text_RQYiYD' -%}
+                          {%- assign icon_title = icon_with_text_RQYiYD_title | default: block.settings.title -%}
+                          {%- assign icon_text = icon_with_text_RQYiYD_text | default: block.settings.text -%}
+                        {%- elsif block.id == 'icon_with_text_PkdVKq' -%}
+                          {%- assign icon_title = icon_with_text_PkdVKq_title | default: block.settings.title -%}
+                          {%- assign icon_text = icon_with_text_PkdVKq_text | default: block.settings.text -%}
+                        {%- elsif block.id == 'icon_with_text_wfTmDg' -%}
+                          {%- assign icon_title = icon_with_text_wfTmDg_title | default: block.settings.title -%}
+                          {%- assign icon_text = icon_with_text_wfTmDg_text | default: block.settings.text -%}
+                        {%- elsif block.id == 'icon_with_text_WExKPK' -%}
+                          {%- assign icon_title = icon_with_text_WExKPK_title | default: block.settings.title -%}
+                          {%- assign icon_text = icon_with_text_WExKPK_text | default: block.settings.text -%}
+                        {%- else -%}
+                          {%- assign icon_title = block.settings.title -%}
+                          {%- assign icon_text = block.settings.text -%}
+                        {%- endif -%}
+                        
+                        <div class="icons-with-text__icon-item icons-with-text__icon-item--{{ block.settings.icon_position }} icons-with-text__icon-item--{{ block.settings.icon_text_alignment }}">
+                          {% if block.settings.icon_position != 'next-to-title' %}
+                            <div class="icons-with-text__icon__icon icons-with-text__icon__icon--{{ block.settings.icon_size }} color-{{ block.settings.icon_color }}">
+                              {%- if block.settings.image != blank -%}
+                                <img
+                                  src="{{ block.settings.image | image_url: width: 300 }}"
+                                  {% if block.settings.image.alt != blank %}
+                                    alt="{{ block.settings.image.alt | escape }}"
+                                  {% else %}
+                                    role="presentation"
+                                  {% endif %}
+                                  height="auto"
+                                  width="auto"
+                                  loading="lazy"
+                                >
+                              {%- elsif block.settings.icon != 'none' -%}
+                                {% render 'material-icon', icon: block.settings.icon, filled: block.settings.filled_icon %}
+                              {%- endif -%}
+                            </div>
+                          {% endif %}
+                        
+                          <div class="icons-with-text__icon__text">
+                            <h3 class="icons-with-text__icon__title {{ block.settings.icon_heading_size }}">
+                              {% if block.settings.icon_position == 'next-to-title' %}
+                                <div class="icons-with-text__icon__icon icons-with-text__icon__icon--title icons-with-text__icon__icon--{{ block.settings.icon_size }} color-{{ block.settings.icon_color }}">
+                                  {%- if block.settings.image != blank -%}
+                                    <img
+                                      src="{{ block.settings.image | image_url: width: 300 }}"
+                                      {% if block.settings.image.alt != blank %}
+                                        alt="{{ block.settings.image.alt | escape }}"
+                                      {% else %}
+                                        role="presentation"
+                                      {% endif %}
+                                      height="auto"
+                                      width="auto"
+                                      loading="lazy"
+                                    >
+                                  {%- elsif block.settings.icon != 'none' -%}
+                                    {% render 'material-icon',
+                                      icon: block.settings.icon,
+                                      filled: block.settings.filled_icon
+                                    %}
+                                  {%- endif -%}
+                                </div>
+                              {% endif %}
+                              <span>{{ icon_title | escape }}</span>
+                            </h3>
+                        
+                            {% if icon_text != blank %}
+                              <div class="rte">{{ icon_text }}</div>
+                            {% endif %}
+                          </div>
+                        </div>
+                      {%- when 'accordion' -%}
+                        <div
+                          class="product__accordion accordion accordion--{{ block.settings.heading_size }}{% if block.settings.display_top_border %} accordion--top-border{% endif %} quick-add-hidden"
+                          style="--margin-top: {{ block.settings.margin_top | divided_by: 10.0 }}rem;--margin-bottom: {{ block.settings.margin_bottom | divided_by: 10.0 }}rem;"
+                          {{ block.shopify_attributes }}
+                        >
+                          <details class="accordion__details">
+                            <summary class="accordion__summary">
+                              <div class="summary__title">
+                                {% if block.settings.custom_icon != blank %}
+                                  <img
+                                    src="{{ block.settings.custom_icon | image_url }}"
+                                    {% if block.settings.custom_icon.alt != blank %}
+                                      alt="{{ block.settings.custom_icon.alt | escape }}"
+                                    {% else %}
+                                      role="presentation"
+                                    {% endif %}
+                                    height="auto"
+                                    width="auto"
+                                    loading="lazy"
+                                  >
+                                {% else %}
+                                  {% render 'material-icon',
+                                    icon: block.settings.icon,
+                                    filled: block.settings.filled_icon
+                                  %}
+                                {% endif %}
+                                <h2 class="h4 accordion__title">
+                                  {{ block.settings.heading | default: block.settings.page.title }}
+                                </h2>
+                              </div>
+                              {% if block.settings.collapse_icon == 'carret' %}
+                                {% render 'icon-caret' %}
+                              {% else %}
+                                {% render 'icon-plus' %}
+                              {% endif %}
+                            </summary>
+                          </details>
+                          <div class="accordion__content-wrapper">
+                            <div class="accordion__content rte" id="ProductAccordion-{{ block.id }}-{{ section.id }}">
+                              {{ block.settings.content }}
+                              {{ block.settings.page.content }}
+                            </div>
+                          </div>
+                        </div>
+                      {%- when 'payment_badges' -%}
+                        <div
+                          class="payment-badges-block"
+                          style="--alignment:{{ block.settings.alignment }};--mobile-alignment:{{ block.settings.mobile_alignment }};"
+                        >
+                          <ul class="payment-badges" role="list">
+                            {% assign enabled_payment_types = shop.enabled_payment_types %}
+                            {% if block.settings.enabled_payment_types != blank %}
+                              {% assign enabled_payment_types = block.settings.enabled_payment_types
+                                | remove: ' '
+                                | split: ','
+                              %}
+                            {% endif %}
+    
+                            {%- for type in enabled_payment_types -%}
+                              {% assign payment_type = type | strip %}
+                              <li class="list-payment__item">
+                                {{ payment_type | payment_type_svg_tag: class: 'icon icon--full-color' }}
+                              </li>
+                            {%- endfor -%}
+                          </ul>
+                        </div>
+                      {% when 'image' %}
+                        <div
+                          class="product-info__image-block product-info__image-block--mobile-alignment"
+                          style="--image-width:{{ block.settings.width }}%;--image-alignment:{{ block.settings.alignment }};--mobile-image-alignment:{{ block.settings.mobile_alignment }};--border-radius:{{ block.settings.border_radius | divided_by: 10.0 }}rem;"
+                        >
+                          {% if block.settings.image != blank %}
+                            {% assign width_decimal = block.settings.width | divided_by: 100.0 %}
+                            {%- capture sizes -%}
+                              (min-width: {{ settings.page_width }}px) calc({{ settings.page_width | divided_by: 12.0 | times: desktop_width }}px * {{ width_decimal }}),
+                              (min-width: 750px) calc((100vw - 30px) / 12 * {{ desktop_width }} * {{ width_decimal }}), calc((100vw - 30px) / 4 * {{ mobile_width }} * {{ width_decimal }})
+                            {%- endcapture -%}
+                            {{
+                              block.settings.image
+                              | image_url: width: 1500
+                              | image_tag: loading: 'lazy', sizes: sizes, widths: '165, 360, 535, 750, 1070, 1250, 1500'
+                            }}
+                          {% else %}
+                            {{ 'image' | placeholder_svg_tag: 'placeholder-svg placeholder' }}
+                          {% endif %}
+                        </div>
+                      {% when 'video' %}
+                        <div
+                          class="product-info__image-block product-info__image-block--mobile-alignment"
+                          style="--image-width:{{ block.settings.width }}%;--image-alignment:{{ block.settings.alignment }};--mobile-image-alignment:{{ block.settings.mobile_alignment }};--border-radius:{{ block.settings.border_radius | divided_by: 10.0 }}rem;"
+                        >
+                          {% comment %} {% render 'video-player', block: block %} {% endcomment %}
+                        </div>
+                      {% when 'email_signup' %}
+                        <div>
+                          <div class="footer-block__details-content footer-block__details-content-mb rte">
+                            {{ block.settings.subtext }}
+                          </div>
+                          {%- form 'customer', id: 'ContactFooter', class: 'footer__newsletter newsletter-form' -%}
+                            <input type="hidden" name="contact[tags]" value="newsletter">
+                            <div class="newsletter-form__field-wrapper">
+                              <div class="field">
+                                <input
+                                  id="NewsletterForm--{{ section.id }}"
+                                  type="email"
+                                  name="contact[email]"
+                                  class="field__input"
+                                  value="{{ form.email }}"
+                                  aria-required="true"
+                                  autocorrect="off"
+                                  autocapitalize="off"
+                                  autocomplete="email"
+                                  {% if form.errors %}
+                                    autofocus
+                                    aria-invalid="true"
+                                    aria-describedby="ContactFooter-error"
+                                  {% elsif form.posted_successfully? %}
+                                    aria-describedby="ContactFooter-success"
+                                  {% endif %}
+                                  placeholder="{{ 'newsletter.label' | t }}"
+                                  required
+                                >
+                                <label class="field__label" for="NewsletterForm--{{ section.id }}">
+                                  {{ 'newsletter.label' | t }}
+                                </label>
+                                {% if block.settings.button_type == 'arrow' %}
+                                  <button
+                                    type="submit"
+                                    class="newsletter-form__button field__button"
+                                    name="commit"
+                                    id="Subscribe"
+                                    aria-label="{{ 'newsletter.button_label' | t }}"
+                                  >
+                                    {% render 'icon-arrow' %}
+                                  </button>
+                                {% endif %}
+                              </div>
+                              {%- if form.errors -%}
+                                <small class="newsletter-form__message form__message" id="ContactFooter-error">
+                                  {%- render 'icon-error' -%}
+                                  {{- form.errors.translated_fields.email | capitalize }}
+                                  {{ form.errors.messages.email -}}
+                                </small>
+                              {%- endif -%}
+                            </div>
+                            {% if block.settings.button_type == 'solid' %}
+                              <button
+                                type="submit"
+                                class="button newsletter__solid-btn button--full-width{% if block.settings.button_style_secondary %} button--secondary{% endif %}"
+                                name="commit"
+                                id="Subscribe"
+                                aria-label="{{ 'newsletter.button_label' | t }}"
+                              >
+                                {{ block.settings.button_label }}
+                              </button>
+                            {% endif %}
+                            {%- if form.posted_successfully? -%}
+                              <h3
+                                class="newsletter-form__message newsletter-form__message--success form__message"
+                                id="ContactFooter-success"
+                                tabindex="-1"
+                                autofocus
+                              >
+                                {% render 'icon-success' -%}
+                                {{- 'newsletter.success' | t }}
+                              </h3>
+                            {%- endif -%}
+                          {%- endform -%}
+                        </div>
+                      {%- when 'custom_liquid' -%}
+                        {{ block.settings.custom_liquid }}
+                    {% endcase %}
+                  </div>
+                {% endif %}
+              {% endfor %}
+            </div>
+          {% endfor %}
+        </div>
+      </div>
+    </div>
+  {% endif %}
+  
+  {% schema %}
+  {
+    "name": "Custom columns",
+    "settings": [
+      {
+        "type": "header",
+        "content": "General"
+      },
+      {
+        "type": "range",
+        "id": "columns_count",
+        "min": 1,
+        "max": 6,
+        "step": 1,
+        "label": "Number of columns",
+        "default": 4
+      },
+      {
+        "type": "header",
+        "content": "Desktop layout"
+      },
+      {
+        "type": "range",
+        "id": "column_gap_desktop",
+        "min": 0,
+        "max": 120,
+        "step": 4,
+        "unit": "px",
+        "label": "Horizontal spacing",
+        "default": 40
+      },
+      {
+        "type": "range",
+        "id": "row_gap_desktop",
+        "min": 0,
+        "max": 80,
+        "step": 4,
+        "unit": "px",
+        "label": "Vertical spacing",
+        "default": 40
+      },
+      {
+        "type": "select",
+        "id": "desktop_vertical_alignment",
+        "options": [
+          {
+            "value": "flex-start",
+            "label": "Top"
+          },
+          {
+            "value": "center",
+            "label": "Center"
+          },
+          {
+            "value": "flex-end",
+            "label": "Bottom"
+          }
+        ],
+        "label": "Vertical alignment",
+        "default": "center"
+      },
+      {
+        "type": "header",
+        "content": "Mobile layout"
+      },
+      {
+        "type": "range",
+        "id": "column_gap_mobile",
+        "min": 0,
+        "max": 50,
+        "step": 2,
+        "unit": "px",
+        "label": "Horizontal spacing",
+        "default": 20
+      },
+      {
+        "type": "range",
+        "id": "row_gap_mobile",
+        "min": 0,
+        "max": 50,
+        "step": 2,
+        "unit": "px",
+        "label": "Vertical spacing",
+        "default": 30
+      },
+      {
+        "type": "select",
+        "id": "mobile_vertical_alignment",
+        "options": [
+          {
+            "value": "flex-start",
+            "label": "Top"
+          },
+          {
+            "value": "center",
+            "label": "Center"
+          },
+          {
+            "value": "flex-end",
+            "label": "Bottom"
+          }
+        ],
+        "label": "Vertical alignment",
+        "default": "flex-start"
+      },
+      {
+        "type": "header",
+        "content": "First column"
+      },
+      {
+        "type": "range",
+        "id": "col_1_desktop_width",
+        "max": 12,
+        "min": 1,
+        "step": 1,
+        "default": 12,
+        "label": "Desktop width"
+      },
+      {
+        "type": "range",
+        "id": "col_1_mobile_width",
+        "max": 4,
+        "min": 1,
+        "step": 1,
+        "default": 4,
+        "label": "Mobile width"
+      },
+      {
+        "type": "select",
+        "id": "col_1_visibility",
+        "options": [
+          {
+            "value": "desktop-hidden",
+            "label": "Mobile only"
+          },
+          {
+            "value": "mobile-hidden",
+            "label": "Desktop only"
+          },
+          {
+            "value": "always-display",
+            "label": "All devices"
+          }
+        ],
+        "label": "Display on",
+        "default": "always-display"
+      },
+      {
+        "type": "header",
+        "content": "Second column"
+      },
+      {
+        "type": "range",
+        "id": "col_2_desktop_width",
+        "max": 12,
+        "min": 1,
+        "step": 1,
+        "default": 4,
+        "label": "Desktop width"
+      },
+      {
+        "type": "range",
+        "id": "col_2_mobile_width",
+        "max": 4,
+        "min": 1,
+        "step": 1,
+        "default": 4,
+        "label": "Mobile width"
+      },
+      {
+        "type": "select",
+        "id": "col_2_visibility",
+        "options": [
+          {
+            "value": "desktop-hidden",
+            "label": "Mobile only"
+          },
+          {
+            "value": "mobile-hidden",
+            "label": "Desktop only"
+          },
+          {
+            "value": "always-display",
+            "label": "All devices"
+          }
+        ],
+        "label": "Display on",
+        "default": "always-display"
+      },
+      {
+        "type": "header",
+        "content": "Third column"
+      },
+      {
+        "type": "range",
+        "id": "col_3_desktop_width",
+        "max": 12,
+        "min": 1,
+        "step": 1,
+        "default": 4,
+        "label": "Desktop width"
+      },
+      {
+        "type": "range",
+        "id": "col_3_mobile_width",
+        "max": 4,
+        "min": 1,
+        "step": 1,
+        "default": 4,
+        "label": "Mobile width"
+      },
+      {
+        "type": "select",
+        "id": "col_3_visibility",
+        "options": [
+          {
+            "value": "desktop-hidden",
+            "label": "Mobile only"
+          },
+          {
+            "value": "mobile-hidden",
+            "label": "Desktop only"
+          },
+          {
+            "value": "always-display",
+            "label": "All devices"
+          }
+        ],
+        "label": "Display on",
+        "default": "always-display"
+      },
+      {
+        "type": "header",
+        "content": "Fourth column"
+      },
+      {
+        "type": "range",
+        "id": "col_4_desktop_width",
+        "max": 12,
+        "min": 1,
+        "step": 1,
+        "default": 4,
+        "label": "Desktop width"
+      },
+      {
+        "type": "range",
+        "id": "col_4_mobile_width",
+        "max": 4,
+        "min": 1,
+        "step": 1,
+        "default": 4,
+        "label": "Mobile width"
+      },
+      {
+        "type": "select",
+        "id": "col_4_visibility",
+        "options": [
+          {
+            "value": "desktop-hidden",
+            "label": "Mobile only"
+          },
+          {
+            "value": "mobile-hidden",
+            "label": "Desktop only"
+          },
+          {
+            "value": "always-display",
+            "label": "All devices"
+          }
+        ],
+        "label": "Display on",
+        "default": "always-display"
+      },
+      {
+        "type": "header",
+        "content": "Fifth column"
+      },
+      {
+        "type": "range",
+        "id": "col_5_desktop_width",
+        "max": 12,
+        "min": 1,
+        "step": 1,
+        "default": 3,
+        "label": "Desktop width"
+      },
+      {
+        "type": "range",
+        "id": "col_5_mobile_width",
+        "max": 4,
+        "min": 1,
+        "step": 1,
+        "default": 4,
+        "label": "Mobile width"
+      },
+      {
+        "type": "select",
+        "id": "col_5_visibility",
+        "options": [
+          {
+            "value": "desktop-hidden",
+            "label": "Mobile only"
+          },
+          {
+            "value": "mobile-hidden",
+            "label": "Desktop only"
+          },
+          {
+            "value": "always-display",
+            "label": "All devices"
+          }
+        ],
+        "label": "Display on",
+        "default": "always-display"
+      },
+      {
+        "type": "header",
+        "content": "Sixth column"
+      },
+      {
+        "type": "range",
+        "id": "col_6_desktop_width",
+        "max": 12,
+        "min": 1,
+        "step": 1,
+        "default": 3,
+        "label": "Desktop width"
+      },
+      {
+        "type": "range",
+        "id": "col_6_mobile_width",
+        "max": 4,
+        "min": 1,
+        "step": 1,
+        "default": 4,
+        "label": "Mobile width"
+      },
+      {
+        "type": "select",
+        "id": "col_6_visibility",
+        "options": [
+          {
+            "value": "desktop-hidden",
+            "label": "Mobile only"
+          },
+          {
+            "value": "mobile-hidden",
+            "label": "Desktop only"
+          },
+          {
+            "value": "always-display",
+            "label": "All devices"
+          }
+        ],
+        "label": "Display on",
+        "default": "always-display"
+      },
+      {
+        "type": "header",
+        "content": "t:sections.all.padding.section_padding_heading"
+      },
+      {
+        "type": "range",
+        "id": "padding_top",
+        "min": 0,
+        "max": 100,
+        "step": 4,
+        "unit": "px",
+        "label": "t:sections.all.padding.padding_top",
+        "default": 36
+      },
+      {
+        "type": "range",
+        "id": "padding_bottom",
+        "min": 0,
+        "max": 100,
+        "step": 4,
+        "unit": "px",
+        "label": "t:sections.all.padding.padding_bottom",
+        "default": 36
+      }
+    ],
+    "blocks": [
+      {
+        "type": "heading",
+        "name": "Heading",
+        "settings": [
+          {
+            "type": "select",
+            "id": "column",
+            "options": [
+              {
+                "value": "col_1",
+                "label": "First column"
+              },
+              {
+                "value": "col_2",
+                "label": "Second column"
+              },
+              {
+                "value": "col_3",
+                "label": "Third column"
+              },
+              {
+                "value": "col_4",
+                "label": "Fourth column"
+              },
+              {
+                "value": "col_5",
+                "label": "Fifth column"
+              },
+              {
+                "value": "col_6",
+                "label": "Sixth column"
+              }
+            ],
+            "default": "col_1",
+            "label": "Display in"
+          },
+          {
+            "type": "select",
+            "id": "visibility",
+            "options": [
+              {
+                "value": "desktop-hidden",
+                "label": "Mobile only"
+              },
+              {
+                "value": "mobile-hidden",
+                "label": "Desktop only"
+              },
+              {
+                "value": "always-display",
+                "label": "All devices"
+              }
+            ],
+            "label": "Display on",
+            "default": "always-display"
+          },
+          {
+            "type": "text",
+            "id": "heading",
+            "default": "Custom columns",
+            "label": "Heading"
+          },
+          {
+            "type": "select",
+            "id": "heading_size",
+            "options": [
+              {
+                "value": "h2",
+                "label": "t:sections.all.heading_size.options__1.label"
+              },
+              {
+                "value": "h1",
+                "label": "t:sections.all.heading_size.options__2.label"
+              },
+              {
+                "value": "h0",
+                "label": "t:sections.all.heading_size.options__3.label"
+              }
+            ],
+            "default": "h1",
+            "label": "t:sections.all.heading_size.label"
+          },
+          {
+            "type": "select",
+            "id": "alignment",
+            "options": [
+              {
+                "value": "left",
+                "label": "Left"
+              },
+              {
+                "value": "center",
+                "label": "Center"
+              },
+              {
+                "value": "right",
+                "label": "Right"
+              }
+            ],
+            "default": "left",
+            "label": "Desktop alignment"
+          },
+          {
+            "type": "select",
+            "id": "mobile_alignment",
+            "options": [
+              {
+                "value": "mobile-left",
+                "label": "Left"
+              },
+              {
+                "value": "mobile-center",
+                "label": "Center"
+              },
+              {
+                "value": "mobile-right",
+                "label": "Right"
+              }
+            ],
+            "default": "mobile-center",
+            "label": "Mobile alignment"
+          },
+          {
+            "type": "header",
+            "content": "Block margin"
+          },
+          {
+            "type": "range",
+            "id": "margin_top",
+            "min": 0,
+            "max": 40,
+            "step": 2,
+            "unit": "px",
+            "label": "Top margin",
+            "default": 20
+          },
+          {
+            "type": "range",
+            "id": "margin_bottom",
+            "min": 0,
+            "max": 40,
+            "step": 2,
+            "unit": "px",
+            "label": "Bottom margin",
+            "default": 20
+          }
+        ]
+      },
+      {
+        "type": "richtext",
+        "name": "Rich text",
+        "settings": [
+          {
+            "type": "select",
+            "id": "column",
+            "options": [
+              {
+                "value": "col_1",
+                "label": "First column"
+              },
+              {
+                "value": "col_2",
+                "label": "Second column"
+              },
+              {
+                "value": "col_3",
+                "label": "Third column"
+              },
+              {
+                "value": "col_4",
+                "label": "Fourth column"
+              },
+              {
+                "value": "col_5",
+                "label": "Fifth column"
+              },
+              {
+                "value": "col_6",
+                "label": "Sixth column"
+              }
+            ],
+            "default": "col_1",
+            "label": "Display in"
+          },
+          {
+            "type": "select",
+            "id": "visibility",
+            "options": [
+              {
+                "value": "desktop-hidden",
+                "label": "Mobile only"
+              },
+              {
+                "value": "mobile-hidden",
+                "label": "Desktop only"
+              },
+              {
+                "value": "always-display",
+                "label": "All devices"
+              }
+            ],
+            "label": "Display on",
+            "default": "always-display"
+          },
+          {
+            "type": "richtext",
+            "id": "text",
+            "default": "<p>Use the flexible grid system to create any layout. Each block can be placed in any of the columns.</p>",
+            "label": "t:sections.image-with-text.blocks.text.settings.text.label"
+          },
+          {
+            "type": "select",
+            "id": "text_style",
+            "options": [
+              {
+                "value": "body",
+                "label": "t:sections.image-with-text.blocks.text.settings.text_style.options__1.label"
+              },
+              {
+                "value": "subtitle",
+                "label": "t:sections.image-with-text.blocks.text.settings.text_style.options__2.label"
+              }
+            ],
+            "default": "body",
+            "label": "t:sections.image-with-text.blocks.text.settings.text_style.label"
+          },
+          {
+            "type": "select",
+            "id": "alignment",
+            "options": [
+              {
+                "value": "left",
+                "label": "Left"
+              },
+              {
+                "value": "center",
+                "label": "Center"
+              },
+              {
+                "value": "right",
+                "label": "Right"
+              }
+            ],
+            "default": "left",
+            "label": "Desktop alignment"
+          },
+          {
+            "type": "select",
+            "id": "mobile_alignment",
+            "options": [
+              {
+                "value": "mobile-left",
+                "label": "Left"
+              },
+              {
+                "value": "mobile-center",
+                "label": "Center"
+              },
+              {
+                "value": "mobile-right",
+                "label": "Right"
+              }
+            ],
+            "default": "mobile-center",
+            "label": "Mobile alignment"
+          },
+          {
+            "type": "header",
+            "content": "Block margin"
+          },
+          {
+            "type": "range",
+            "id": "margin_top",
+            "min": 0,
+            "max": 40,
+            "step": 2,
+            "unit": "px",
+            "label": "Top margin",
+            "default": 20
+          },
+          {
+            "type": "range",
+            "id": "margin_bottom",
+            "min": 0,
+            "max": 40,
+            "step": 2,
+            "unit": "px",
+            "label": "Bottom margin",
+            "default": 20
+          }
+        ]
+      },
+      {
+        "type": "rating_stars",
+        "name": "Rating stars",
+        "limit": 1,
+        "settings": [
+          {
+            "type": "select",
+            "id": "column",
+            "options": [
+              {
+                "value": "col_1",
+                "label": "First column"
+              },
+              {
+                "value": "col_2",
+                "label": "Second column"
+              },
+              {
+                "value": "col_3",
+                "label": "Third column"
+              },
+              {
+                "value": "col_4",
+                "label": "Fourth column"
+              },
+              {
+                "value": "col_5",
+                "label": "Fifth column"
+              },
+              {
+                "value": "col_6",
+                "label": "Sixth column"
+              }
+            ],
+            "default": "col_1",
+            "label": "Display in"
+          },
+          {
+            "type": "select",
+            "id": "visibility",
+            "options": [
+              {
+                "value": "desktop-hidden",
+                "label": "Mobile only"
+              },
+              {
+                "value": "mobile-hidden",
+                "label": "Desktop only"
+              },
+              {
+                "value": "always-display",
+                "label": "All devices"
+              }
+            ],
+            "label": "Display on",
+            "default": "always-display"
+          },
+          {
+            "type": "range",
+            "id": "rating",
+            "label": "Rating",
+            "min": 1,
+            "max": 5,
+            "step": 0.1,
+            "default": 4.8
+          },
+          {
+            "type": "color",
+            "id": "star_color",
+            "default": "#ffcc00",
+            "label": "Stars color"
+          },
+          {
+            "type": "select",
+            "id": "bg_stars_style",
+            "options": [
+              {
+                "value": "outlined",
+                "label": "Outlined"
+              },
+              {
+                "value": "full",
+                "label": "Full"
+              }
+            ],
+            "label": "Background stars style",
+            "default": "full"
+          },
+          {
+            "type": "color",
+            "id": "bg_star_color",
+            "default": "#ececec",
+            "label": "Background stars color"
+          },
+          {
+            "type": "inline_richtext",
+            "id": "label",
+            "label": "Text",
+            "default": "(xxxx Reviews)"
+          },
+          {
+            "type": "range",
+            "id": "size",
+            "min": 10,
+            "max": 24,
+            "step": 1,
+            "unit": "px",
+            "default": 16,
+            "label": "Text size"
+          },
+          {
+            "type": "select",
+            "id": "alignment",
+            "label": "Alignment",
+            "options": [
+              {
+                "value": "flex-start",
+                "label": "Left"
+              },
+              {
+                "value": "center",
+                "label": "Center"
+              },
+              {
+                "value": "flex-end",
+                "label": "Right"
+              }
+            ],
+            "default": "flex-start"
+          },
+          {
+            "type": "text",
+            "id": "scroll_id",
+            "label": "ID of the section to scroll to"
+          },
+          {
+            "type": "header",
+            "content": "Block margin"
+          },
+          {
+            "type": "range",
+            "id": "margin_top",
+            "min": 0,
+            "max": 40,
+            "step": 2,
+            "unit": "px",
+            "label": "Top margin",
+            "default": 20
+          },
+          {
+            "type": "range",
+            "id": "margin_bottom",
+            "min": 0,
+            "max": 40,
+            "step": 2,
+            "unit": "px",
+            "label": "Bottom margin",
+            "default": 20
+          }
+        ]
+      },
+      {
+        "type": "buttons",
+        "name": "Buttons",
+        "settings": [
+          {
+            "type": "select",
+            "id": "column",
+            "options": [
+              {
+                "value": "col_1",
+                "label": "First column"
+              },
+              {
+                "value": "col_2",
+                "label": "Second column"
+              },
+              {
+                "value": "col_3",
+                "label": "Third column"
+              },
+              {
+                "value": "col_4",
+                "label": "Fourth column"
+              },
+              {
+                "value": "col_5",
+                "label": "Fifth column"
+              },
+              {
+                "value": "col_6",
+                "label": "Sixth column"
+              }
+            ],
+            "default": "col_1",
+            "label": "Display in"
+          },
+          {
+            "type": "select",
+            "id": "visibility",
+            "options": [
+              {
+                "value": "desktop-hidden",
+                "label": "Mobile only"
+              },
+              {
+                "value": "mobile-hidden",
+                "label": "Desktop only"
+              },
+              {
+                "value": "always-display",
+                "label": "All devices"
+              }
+            ],
+            "label": "Display on",
+            "default": "always-display"
+          },
+          {
+            "type": "text",
+            "id": "button_label_1",
+            "default": "Button label",
+            "label": "t:sections.image-banner.blocks.buttons.settings.button_label_1.label",
+            "info": "t:sections.image-banner.blocks.buttons.settings.button_label_1.info"
+          },
+          {
+            "type": "url",
+            "id": "button_link_1",
+            "label": "t:sections.image-banner.blocks.buttons.settings.button_link_1.label"
+          },
+          {
+            "type": "checkbox",
+            "id": "button_style_secondary_1",
+            "default": false,
+            "label": "t:sections.image-banner.blocks.buttons.settings.button_style_secondary_1.label"
+          },
+          {
+            "type": "text",
+            "id": "button_label_2",
+            "default": "Button label",
+            "label": "t:sections.image-banner.blocks.buttons.settings.button_label_2.label",
+            "info": "t:sections.image-banner.blocks.buttons.settings.button_label_2.info"
+          },
+          {
+            "type": "url",
+            "id": "button_link_2",
+            "label": "t:sections.image-banner.blocks.buttons.settings.button_link_2.label"
+          },
+          {
+            "type": "checkbox",
+            "id": "button_style_secondary_2",
+            "default": false,
+            "label": "t:sections.image-banner.blocks.buttons.settings.button_style_secondary_2.label"
+          },
+          {
+            "type": "checkbox",
+            "id": "full_width",
+            "default": false,
+            "label": "Full buttons width"
+          },
+          {
+            "type": "select",
+            "id": "alignment",
+            "options": [
+              {
+                "value": "flex-start",
+                "label": "Left"
+              },
+              {
+                "value": "center",
+                "label": "Center"
+              },
+              {
+                "value": "flex-end",
+                "label": "Right"
+              }
+            ],
+            "default": "flex-start",
+            "label": "Desktop alignment"
+          },
+          {
+            "type": "select",
+            "id": "mobile_alignment",
+            "options": [
+              {
+                "value": "flex-start",
+                "label": "Left"
+              },
+              {
+                "value": "center",
+                "label": "Center"
+              },
+              {
+                "value": "flex-end",
+                "label": "Right"
+              }
+            ],
+            "default": "center",
+            "label": "Mobile alignment"
+          },
+          {
+            "type": "header",
+            "content": "Block margin"
+          },
+          {
+            "type": "range",
+            "id": "margin_top",
+            "min": 0,
+            "max": 40,
+            "step": 2,
+            "unit": "px",
+            "label": "Top margin",
+            "default": 20
+          },
+          {
+            "type": "range",
+            "id": "margin_bottom",
+            "min": 0,
+            "max": 40,
+            "step": 2,
+            "unit": "px",
+            "label": "Bottom margin",
+            "default": 20
+          }
+        ]
+      },
+      {
+        "type": "atc_button",
+        "name":"Add to Cart button",
+        "settings": [
+          {
+            "type": "select",
+            "id": "column",
+            "options": [
+              {
+                "value": "col_1",
+                "label": "First column"
+              },
+              {
+                "value": "col_2",
+                "label": "Second column"
+              },
+              {
+                "value": "col_3",
+                "label": "Third column"
+              },
+              {
+                "value": "col_4",
+                "label": "Fourth column"
+              },
+              {
+                "value": "col_5",
+                "label": "Fifth column"
+              },
+              {
+                "value": "col_6",
+                "label": "Sixth column"
+              }
+            ],
+            "default": "col_1",
+            "label": "Display in"
+          },
+          {
+            "type": "select",
+            "id": "visibility",
+            "options": [
+              {
+                "value": "desktop-hidden",
+                "label": "Mobile only"
+              },
+              {
+                "value": "mobile-hidden",
+                "label": "Desktop only"
+              },
+              {
+                "value": "always-display",
+                "label": "All devices"
+              }
+            ],
+            "label": "Display on",
+            "default": "always-display"
+          },
+          {
+            "type": "text",
+            "id": "button_label",
+            "label": "Button label",
+            "default": "Add to Cart"
+          },
+          {
+            "type": "product",
+            "id": "atc_product",
+            "label": "ATC Custom product",
+            "info": "IMPORTANT: If empty, the button will add the main product FROM THE PRODUCT PAGE to cart (INCLUDING the selected variant/quantity, upsells etc.)"
+          },
+          {
+            "type": "checkbox",
+            "id": "atc_skip_cart",
+            "label": "ATC Custom product skip cart"
+          },
+          {
+            "type": "checkbox",
+            "id": "full_width",
+            "default": false,
+            "label": "Full button width"
+          },
+          {
+            "type": "select",
+            "id": "alignment",
+            "options": [
+              {
+                "value": "flex-start",
+                "label": "Left"
+              },
+              {
+                "value": "center",
+                "label": "Center"
+              },
+              {
+                "value": "flex-end",
+                "label": "Right"
+              }
+            ],
+            "default": "center",
+            "label": "Desktop alignment"
+          },
+          {
+            "type": "select",
+            "id": "mobile_alignment",
+            "options": [
+              {
+                "value": "flex-start",
+                "label": "Left"
+              },
+              {
+                "value": "center",
+                "label": "Center"
+              },
+              {
+                "value": "flex-end",
+                "label": "Right"
+              }
+            ],
+            "default": "flex-start",
+            "label": "Mobile alignment"
+          },
+          {
+            "type": "header",
+            "content": "Block margin"
+          },
+          {
+            "type": "range",
+            "id": "margin_top",
+            "min": 0,
+            "max": 40,
+            "step": 2,
+            "unit": "px",
+            "label": "Top margin",
+            "default": 20
+          },
+          {
+            "type": "range",
+            "id": "margin_bottom",
+            "min": 0,
+            "max": 40,
+            "step": 2,
+            "unit": "px",
+            "label": "Bottom margin",
+            "default": 20
+          }
+        ]
+      },
+      {
+        "type": "text_with_icon",
+        "name": "Text with icon",
+        "settings": [
+          {
+            "type": "select",
+            "id": "column",
+            "options": [
+              {
+                "value": "col_1",
+                "label": "First column"
+              },
+              {
+                "value": "col_2",
+                "label": "Second column"
+              },
+              {
+                "value": "col_3",
+                "label": "Third column"
+              },
+              {
+                "value": "col_4",
+                "label": "Fourth column"
+              },
+              {
+                "value": "col_5",
+                "label": "Fifth column"
+              },
+              {
+                "value": "col_6",
+                "label": "Sixth column"
+              }
+            ],
+            "default": "col_1",
+            "label": "Display in"
+          },
+          {
+            "type": "select",
+            "id": "visibility",
+            "options": [
+              {
+                "value": "desktop-hidden",
+                "label": "Mobile only"
+              },
+              {
+                "value": "mobile-hidden",
+                "label": "Desktop only"
+              },
+              {
+                "value": "always-display",
+                "label": "All devices"
+              }
+            ],
+            "label": "Display on",
+            "default": "always-display"
+          },
+          {
+            "type": "header",
+            "content": "Text"
+          },
+          {
+            "type": "range",
+            "id": "mobile_text_size",
+            "min": 8,
+            "max": 24,
+            "step": 1,
+            "unit": "px",
+            "default": 14,
+            "label": "Mobile text size"
+          },
+          {
+            "type": "range",
+            "id": "desktop_text_size",
+            "min": 10,
+            "max": 30,
+            "step": 1,
+            "unit": "px",
+            "default": 16,
+            "label": "Desktop text size"
+          },
+          {
+            "type": "select",
+            "id": "alignment",
+            "label": "Text alignment",
+            "options": [
+              {
+                "value": "left",
+                "label": "Left"
+              },
+              {
+                "value": "center",
+                "label": "Center"
+              },
+              {
+                "value": "right",
+                "label": "Right"
+              }
+            ],
+            "default": "left"
+          },
+          {
+            "type": "select",
+            "id": "mobile_alignment",
+            "label": "Mobile text alignment",
+            "options": [
+              {
+                "value": "left",
+                "label": "Left"
+              },
+              {
+                "value": "center",
+                "label": "Center"
+              },
+              {
+                "value": "right",
+                "label": "Right"
+              }
+            ],
+            "default": "left"
+          },
+          {
+            "type": "color",
+            "id": "text_color",
+            "default": "#121212",
+            "label": "Text color"
+          },
+          {
+            "type": "inline_richtext",
+            "id": "text_1",
+            "default": "Text with icon",
+            "label": "Text #1"
+          },
+          {
+            "type": "inline_richtext",
+            "id": "text_2",
+            "label": "Text #2"
+          },
+          {
+            "type": "inline_richtext",
+            "id": "text_3",
+            "label": "Text #3"
+          },
+          {
+            "type": "header",
+            "content": "Icons"
+          },
+          {
+            "type": "range",
+            "id": "icon_scale",
+            "min": 100,
+            "max": 200,
+            "step": 5,
+            "default": 120,
+            "unit": "%",
+            "label": "Icon scale",
+            "info": "Relative to text size"
+          },
+          {
+            "type": "color",
+            "id": "icon_color",
+            "default": "#121212",
+            "label": "Icons color"
+          },
+          {
+            "type": "text",
+            "id": "icon_1",
+            "default": "check_circle",
+            "label": "Icon #1",
+            "info": "[View all available icons](https:\/\/fonts.google.com\/icons?icon.set=Material+Symbols&icon.platform=web)."
+          },
+          {
+            "type": "checkbox",
+            "id": "filled_icon_1",
+            "default": false,
+            "label": "Filled icon #1"
+          },
+          {
+            "type": "image_picker",
+            "id": "custom_icon_1",
+            "label": "Custom icon #1"
+          },
+          {
+            "type": "text",
+            "id": "icon_2",
+            "default": "check_circle",
+            "label": "Icon #2",
+            "info": "[View all available icons](https:\/\/fonts.google.com\/icons?icon.set=Material+Symbols&icon.platform=web)."
+          },
+          {
+            "type": "checkbox",
+            "id": "filled_icon_2",
+            "default": false,
+            "label": "Filled icon #2"
+          },
+          {
+            "type": "image_picker",
+            "id": "custom_icon_2",
+            "label": "Custom icon #2"
+          },
+          {
+            "type": "text",
+            "id": "icon_3",
+            "default": "check_circle",
+            "label": "Icon #3",
+            "info": "[View all available icons](https:\/\/fonts.google.com\/icons?icon.set=Material+Symbols&icon.platform=web)."
+          },
+          {
+            "type": "checkbox",
+            "id": "filled_icon_3",
+            "default": false,
+            "label": "Filled icon #3"
+          },
+          {
+            "type": "image_picker",
+            "id": "custom_icon_3",
+            "label": "Custom icon #3"
+          },
+          {
+            "type": "header",
+            "content": "Container"
+          },
+          {
+            "type": "select",
+            "id": "width",
+            "options": [
+              {
+                "value": "fit-content",
+                "label": "Fit text"
+              },
+              {
+                "value": "100%",
+                "label": "Full"
+              }
+            ],
+            "default": "100%",
+            "label": "Width"
+          },
+          {
+            "type": "select",
+            "id": "direction",
+            "options": [
+              {
+                "value": "horizontal",
+                "label": "Horizontal"
+              },
+              {
+                "value": "vertical",
+                "label": "Vertical"
+              }
+            ],
+            "default": "horizontal",
+            "label": "Stacking direction",
+            "info": "Applied when multiple texts are added."
+          },
+          {
+            "type": "range",
+            "id": "column_gap",
+            "min": 0,
+            "max": 6,
+            "step": 0.5,
+            "label": "Stacking spacing",
+            "default": 3
+          },
+          {
+            "type": "checkbox",
+            "id": "enable_bg",
+            "default": false,
+            "label": "Enable background",
+            "info": "The following settings are applied when this option is enabled."
+          },
+          {
+            "type": "color",
+            "id": "bg_color",
+            "label": "Background color",
+            "default": "#F3F3F3"
+          },
+          {
+            "type": "range",
+            "id": "corner_radius",
+            "min": 0,
+            "max": 100,
+            "step": 5,
+            "unit": "%",
+            "label": "t:settings_schema.global.settings.corner_radius.label",
+            "default": 40,
+            "info": "Relative to font size"
+          },
+          {
+            "type": "range",
+            "id": "padding",
+            "min": 1,
+            "max": 5,
+            "step": 0.5,
+            "label": "Padding",
+            "default": 3
+          },
+          {
+            "type": "range",
+            "id": "border_size",
+            "min": 0,
+            "max": 5,
+            "step": 1,
+            "label": "Border thickness",
+            "unit": "px",
+            "default": 0
+          },
+          {
+            "type": "color",
+            "id": "border_color",
+            "label": "Border color",
+            "default": "#B7B7B7"
+          },
+          {
+            "type": "header",
+            "content": "Block margin"
+          },
+          {
+            "type": "range",
+            "id": "margin_top",
+            "min": 0,
+            "max": 40,
+            "step": 2,
+            "unit": "px",
+            "label": "Top margin",
+            "default": 20
+          },
+          {
+            "type": "range",
+            "id": "margin_bottom",
+            "min": 0,
+            "max": 40,
+            "step": 2,
+            "unit": "px",
+            "label": "Bottom margin",
+            "default": 20
+          }
+        ]
+      },
+      {
+        "type": "icon_with_text",
+        "name": "Icon with content",
+        "settings": [
+          {
+            "type": "select",
+            "id": "column",
+            "options": [
+              {
+                "value": "col_1",
+                "label": "First column"
+              },
+              {
+                "value": "col_2",
+                "label": "Second column"
+              },
+              {
+                "value": "col_3",
+                "label": "Third column"
+              },
+              {
+                "value": "col_4",
+                "label": "Fourth column"
+              },
+              {
+                "value": "col_5",
+                "label": "Fifth column"
+              },
+              {
+                "value": "col_6",
+                "label": "Sixth column"
+              }
+            ],
+            "default": "col_1",
+            "label": "Display in"
+          },
+          {
+            "type": "select",
+            "id": "visibility",
+            "options": [
+              {
+                "value": "desktop-hidden",
+                "label": "Mobile only"
+              },
+              {
+                "value": "mobile-hidden",
+                "label": "Desktop only"
+              },
+              {
+                "value": "always-display",
+                "label": "All devices"
+              }
+            ],
+            "label": "Display on",
+            "default": "always-display"
+          },
+          {
+            "type": "text",
+            "id": "icon",
+            "default": "check_circle",
+            "label": "Icon",
+            "info": "[View all available icons](https:\/\/fonts.google.com\/icons?icon.set=Material+Symbols&icon.platform=web)."
+          },
+          {
+            "type": "checkbox",
+            "id": "filled_icon",
+            "default": false,
+            "label": "Filled icon"
+          },
+          {
+            "type": "image_picker",
+            "id": "image",
+            "label": "Custom icon"
+          },
+          {
+            "type": "select",
+            "id": "icon_size",
+            "label": "Icon size",
+            "options": [
+              {
+                "value": "xs",
+                "label": "Extra small"
+              },
+              {
+                "value": "s",
+                "label": "Small"
+              },
+              {
+                "value": "m",
+                "label": "Medium"
+              },
+              {
+                "value": "l",
+                "label": "Large"
+              },
+              {
+                "value": "xl",
+                "label": "Extra large"
+              },
+              {
+                "value": "xxl",
+                "label": "Double extra large"
+              }
+            ],
+            "default": "m"
+          },
+          {
+            "type": "select",
+            "id": "icon_position",
+            "options": [
+              {
+                "value": "above",
+                "label": "Above title & text"
+              },
+              {
+                "value": "next-to-title",
+                "label": "Next to title"
+              },
+              {
+                "value": "next-to-text",
+                "label": "Next to text & title"
+              }
+            ],
+            "label": "Icon position",
+            "default": "next-to-title"
+          },
+          {
+            "type": "select",
+            "id": "icon_color",
+            "options": [
+              {
+                "value": "accent-1",
+                "label": "t:sections.all.colors.accent_1.label"
+              },
+              {
+                "value": "accent-2",
+                "label": "t:sections.all.colors.accent_2.label"
+              },
+              {
+                "value": "background-1",
+                "label": "t:sections.all.colors.background_1.label"
+              },
+              {
+                "value": "background-2",
+                "label": "t:sections.all.colors.background_2.label"
+              },
+              {
+                "value": "text",
+                "label": "Text"
+              }
+            ],
+            "default": "accent-1",
+            "label": "Icon color"
+          },
+          {
+            "type": "select",
+            "id": "icon_heading_size",
+            "options": [
+              {
+                "value": "h5",
+                "label": "Extra small"
+              },
+              {
+                "value": "h4",
+                "label": "Small"
+              },
+              {
+                "value": "h3",
+                "label": "Medium"
+              },
+              {
+                "value": "h2",
+                "label": "Large"
+              }
+            ],
+            "default": "h3",
+            "label": "Heading size"
+          },
+          {
+            "type": "select",
+            "id": "icon_text_alignment",
+            "options": [
+              {
+                "value": "left",
+                "label": "Left"
+              },
+              {
+                "value": "center",
+                "label": "Center"
+              },
+              {
+                "value": "right",
+                "label": "Right"
+              }
+            ],
+            "default": "left",
+            "label": "Text alignment",
+            "info": "Text is automatically centered if the icon position is set to above title & text."
+          },
+          {
+            "type": "text",
+            "id": "title",
+            "default": "Icon with text",
+            "label": "Heading"
+          },
+          {
+            "type": "richtext",
+            "id": "text",
+            "default": "<p>Pair text with an icon to focus on your chosen product, collection, or blog post</p>",
+            "label": "Text"
+          },
+          {
+            "type": "header",
+            "content": "Block margin"
+          },
+          {
+            "type": "range",
+            "id": "margin_top",
+            "min": 0,
+            "max": 40,
+            "step": 2,
+            "unit": "px",
+            "label": "Top margin",
+            "default": 20
+          },
+          {
+            "type": "range",
+            "id": "margin_bottom",
+            "min": 0,
+            "max": 40,
+            "step": 2,
+            "unit": "px",
+            "label": "Bottom margin",
+            "default": 20
+          }
+        ]
+      },
+      {
+        "type": "image",
+        "name": "Image",
+        "settings": [
+          {
+            "type": "select",
+            "id": "column",
+            "options": [
+              {
+                "value": "col_1",
+                "label": "First column"
+              },
+              {
+                "value": "col_2",
+                "label": "Second column"
+              },
+              {
+                "value": "col_3",
+                "label": "Third column"
+              },
+              {
+                "value": "col_4",
+                "label": "Fourth column"
+              },
+              {
+                "value": "col_5",
+                "label": "Fifth column"
+              },
+              {
+                "value": "col_6",
+                "label": "Sixth column"
+              }
+            ],
+            "default": "col_1",
+            "label": "Display in"
+          },
+          {
+            "type": "select",
+            "id": "visibility",
+            "options": [
+              {
+                "value": "desktop-hidden",
+                "label": "Mobile only"
+              },
+              {
+                "value": "mobile-hidden",
+                "label": "Desktop only"
+              },
+              {
+                "value": "always-display",
+                "label": "All devices"
+              }
+            ],
+            "label": "Display on",
+            "default": "always-display"
+          },
+          {
+            "type": "image_picker",
+            "id": "image",
+            "label": "Image"
+          },
+          {
+            "type": "range",
+            "id": "width",
+            "min": 0,
+            "max": 100,
+            "step": 10,
+            "unit": "%",
+            "label": "Width",
+            "default": 100
+          },
+          {
+            "type": "select",
+            "id": "alignment",
+            "label": "Alignment",
+            "options": [
+              {
+                "value": "flex-start",
+                "label": "Left"
+              },
+              {
+                "value": "center",
+                "label": "Center"
+              },
+              {
+                "value": "flex-end",
+                "label": "Right"
+              }
+            ],
+            "default": "center"
+          },
+          {
+            "type": "select",
+            "id": "mobile_alignment",
+            "label": "Mobile alignment",
+            "options": [
+              {
+                "value": "flex-start",
+                "label": "Left"
+              },
+              {
+                "value": "center",
+                "label": "Center"
+              },
+              {
+                "value": "flex-end",
+                "label": "Right"
+              }
+            ],
+            "default": "center"
+          },
+          {
+            "type": "range",
+            "id": "border_radius",
+            "min": 0,
+            "max": 40,
+            "step": 2,
+            "unit": "px",
+            "label": "Corner radius",
+            "default": 0
+          },
+          {
+            "type": "header",
+            "content": "Block margin"
+          },
+          {
+            "type": "range",
+            "id": "margin_top",
+            "min": 0,
+            "max": 40,
+            "step": 2,
+            "unit": "px",
+            "label": "Top margin",
+            "default": 20
+          },
+          {
+            "type": "range",
+            "id": "margin_bottom",
+            "min": 0,
+            "max": 40,
+            "step": 2,
+            "unit": "px",
+            "label": "Bottom margin",
+            "default": 20
+          }
+        ]
+      },
+      {
+        "type": "video",
+        "name": "Video",
+        "settings": [
+          {
+            "type": "select",
+            "id": "column",
+            "options": [
+              {
+                "value": "col_1",
+                "label": "First column"
+              },
+              {
+                "value": "col_2",
+                "label": "Second column"
+              },
+              {
+                "value": "col_3",
+                "label": "Third column"
+              },
+              {
+                "value": "col_4",
+                "label": "Fourth column"
+              },
+              {
+                "value": "col_5",
+                "label": "Fifth column"
+              },
+              {
+                "value": "col_6",
+                "label": "Sixth column"
+              }
+            ],
+            "default": "col_1",
+            "label": "Display in"
+          },
+          {
+            "type": "select",
+            "id": "visibility",
+            "options": [
+              {
+                "value": "desktop-hidden",
+                "label": "Mobile only"
+              },
+              {
+                "value": "mobile-hidden",
+                "label": "Desktop only"
+              },
+              {
+                "value": "always-display",
+                "label": "All devices"
+              }
+            ],
+            "label": "Display on",
+            "default": "always-display"
+          },
+          {
+            "type": "video",
+            "id": "video",
+            "label": "Video"
+          },
+          {
+            "type": "image_picker",
+            "id": "thumbnail",
+            "label": "Video Thumbnail",
+            "info": "If empty, the first frame of the video will be displayed"
+          },
+          {
+            "type": "checkbox",
+            "id": "loop",
+            "label": "Video looping",
+            "default": true
+          },
+          {
+            "type": "checkbox",
+            "id": "muted_autoplay",
+            "label": "Muted autoplay",
+            "default": true,
+            "info": "Use this instead of GIFs & animated WEBPs."
+          },
+          {
+            "type": "checkbox",
+            "id": "display_play_btn",
+            "label": "Enable play & pause on click",
+            "info": "Automatically enabled if autoplay is disabled.",
+            "default": false
+          },
+          {
+            "type": "checkbox",
+            "id": "btn_animation",
+            "label": "Enable button ripple animation",
+            "default": false
+          },
+          {
+            "type": "select",
+            "id": "btn_color_scheme",
+            "options": [
+              {
+                "value": "accent-1",
+                "label": "t:sections.all.colors.accent_1.label"
+              },
+              {
+                "value": "accent-2",
+                "label": "t:sections.all.colors.accent_2.label"
+              },
+              {
+                "value": "background-1",
+                "label": "t:sections.all.colors.background_1.label"
+              },
+              {
+                "value": "background-2",
+                "label": "t:sections.all.colors.background_2.label"
+              },
+              {
+                "value": "inverse",
+                "label": "t:sections.all.colors.inverse.label"
+              }
+            ],
+            "default": "accent-1",
+            "label": "Play button color scheme"
+          },
+          {
+            "type": "checkbox",
+            "id": "display_sound_btn",
+            "label": "Display mute/unmute button",
+            "default": false
+          },
+          {
+            "type": "select",
+            "id": "sound_btn_color_scheme",
+            "options": [
+              {
+                "value": "accent-1",
+                "label": "t:sections.all.colors.accent_1.label"
+              },
+              {
+                "value": "accent-2",
+                "label": "t:sections.all.colors.accent_2.label"
+              },
+              {
+                "value": "background-1",
+                "label": "t:sections.all.colors.background_1.label"
+              },
+              {
+                "value": "background-2",
+                "label": "t:sections.all.colors.background_2.label"
+              },
+              {
+                "value": "inverse",
+                "label": "t:sections.all.colors.inverse.label"
+              }
+            ],
+            "default": "inverse",
+            "label": "Sound button color scheme"
+          },
+          {
+            "type": "checkbox",
+            "id": "display_timeline",
+            "label": "Display timeline",
+            "default": false
+          },
+          {
+            "type": "select",
+            "id": "timeline_color",
+            "options": [
+              {
+                "value": "accent-1",
+                "label": "t:sections.all.colors.accent_1.label"
+              },
+              {
+                "value": "accent-2",
+                "label": "t:sections.all.colors.accent_2.label"
+              },
+              {
+                "value": "background-1",
+                "label": "t:sections.all.colors.background_1.label"
+              },
+              {
+                "value": "background-2",
+                "label": "t:sections.all.colors.background_2.label"
+              },
+              {
+                "value": "inverse",
+                "label": "t:sections.all.colors.inverse.label"
+              }
+            ],
+            "default": "accent-1",
+            "label": "Timeline color"
+          },
+          {
+            "type": "range",
+            "id": "width",
+            "min": 0,
+            "max": 100,
+            "step": 10,
+            "unit": "%",
+            "label": "Width",
+            "default": 100
+          },
+          {
+            "type": "select",
+            "id": "alignment",
+            "label": "Alignment",
+            "options": [
+              {
+                "value": "flex-start",
+                "label": "Left"
+              },
+              {
+                "value": "center",
+                "label": "Center"
+              },
+              {
+                "value": "flex-end",
+                "label": "Right"
+              }
+            ],
+            "default": "center"
+          },
+          {
+            "type": "select",
+            "id": "mobile_alignment",
+            "label": "Mobile alignment",
+            "options": [
+              {
+                "value": "flex-start",
+                "label": "Left"
+              },
+              {
+                "value": "center",
+                "label": "Center"
+              },
+              {
+                "value": "flex-end",
+                "label": "Right"
+              }
+            ],
+            "default": "center"
+          },
+          {
+            "type": "range",
+            "id": "border_radius",
+            "min": 0,
+            "max": 40,
+            "step": 2,
+            "unit": "px",
+            "label": "Corner radius",
+            "default": 0
+          },
+          {
+            "type": "header",
+            "content": "Block margin"
+          },
+          {
+            "type": "range",
+            "id": "margin_top",
+            "min": 0,
+            "max": 40,
+            "step": 2,
+            "unit": "px",
+            "label": "Top margin",
+            "default": 20
+          },
+          {
+            "type": "range",
+            "id": "margin_bottom",
+            "min": 0,
+            "max": 40,
+            "step": 2,
+            "unit": "px",
+            "label": "Bottom margin",
+            "default": 20
+          }
+        ]
+      },
+      {
+        "type": "accordion",
+        "name": "Collapsible row",
+        "settings": [
+          {
+            "type": "select",
+            "id": "column",
+            "options": [
+              {
+                "value": "col_1",
+                "label": "First column"
+              },
+              {
+                "value": "col_2",
+                "label": "Second column"
+              },
+              {
+                "value": "col_3",
+                "label": "Third column"
+              },
+              {
+                "value": "col_4",
+                "label": "Fourth column"
+              },
+              {
+                "value": "col_5",
+                "label": "Fifth column"
+              },
+              {
+                "value": "col_6",
+                "label": "Sixth column"
+              }
+            ],
+            "default": "col_1",
+            "label": "Display in"
+          },
+          {
+            "type": "select",
+            "id": "visibility",
+            "options": [
+              {
+                "value": "desktop-hidden",
+                "label": "Mobile only"
+              },
+              {
+                "value": "mobile-hidden",
+                "label": "Desktop only"
+              },
+              {
+                "value": "always-display",
+                "label": "All devices"
+              }
+            ],
+            "label": "Display on",
+            "default": "always-display"
+          },
+          {
+            "type": "text",
+            "id": "heading",
+            "default": "Collapsible row",
+            "info": "t:sections.main-product.blocks.collapsible_tab.settings.heading.info",
+            "label": "t:sections.main-product.blocks.collapsible_tab.settings.heading.label"
+          },
+          {
+            "type": "select",
+            "id": "heading_size",
+            "label": "Heading size",
+            "options": [
+              {
+                "value": "small",
+                "label": "Small"
+              },
+              {
+                "value": "medium",
+                "label": "Medium"
+              },
+              {
+                "value": "large",
+                "label": "Large"
+              }
+            ],
+            "default": "medium"
+          },
+          {
+            "type": "text",
+            "id": "icon",
+            "default": "check_box",
+            "label": "Icon",
+            "info": "[View all available icons](https:\/\/fonts.google.com\/icons?icon.set=Material+Symbols&icon.platform=web)."
+          },
+          {
+            "type": "checkbox",
+            "id": "filled_icon",
+            "default": false,
+            "label": "Filled icon"
+          },
+          {
+            "type": "image_picker",
+            "id": "custom_icon",
+            "label": "Custom icon"
+          },
+          {
+            "type": "select",
+            "id": "collapse_icon",
+            "label": "Collapse icon",
+            "options": [
+              {
+                "value": "carret",
+                "label": "Carret"
+              },
+              {
+                "value": "plus",
+                "label": "Plus"
+              }
+            ],
+            "default": "carret"
+          },
+          {
+            "type": "checkbox",
+            "id": "display_top_border",
+            "label": "Display top border",
+            "default": true,
+            "info": "This option is automatically optimized for stacked rows."
+          },
+          {
+            "type": "richtext",
+            "id": "content",
+            "label": "t:sections.main-product.blocks.collapsible_tab.settings.content.label"
+          },
+          {
+            "type": "page",
+            "id": "page",
+            "label": "t:sections.main-product.blocks.collapsible_tab.settings.page.label"
+          },
+          {
+            "type": "header",
+            "content": "Block margin"
+          },
+          {
+            "type": "range",
+            "id": "margin_top",
+            "min": 0,
+            "max": 40,
+            "step": 2,
+            "unit": "px",
+            "label": "Top margin",
+            "default": 20
+          },
+          {
+            "type": "range",
+            "id": "margin_bottom",
+            "min": 0,
+            "max": 40,
+            "step": 2,
+            "unit": "px",
+            "label": "Bottom margin",
+            "default": 0
+          }
+        ]
+      },
+      {
+        "type": "payment_badges",
+        "name": "Payment Option Badges",
+        "limit": 1,
+        "settings": [
+          {
+            "type": "select",
+            "id": "column",
+            "options": [
+              {
+                "value": "col_1",
+                "label": "First column"
+              },
+              {
+                "value": "col_2",
+                "label": "Second column"
+              },
+              {
+                "value": "col_3",
+                "label": "Third column"
+              },
+              {
+                "value": "col_4",
+                "label": "Fourth column"
+              },
+              {
+                "value": "col_5",
+                "label": "Fifth column"
+              },
+              {
+                "value": "col_6",
+                "label": "Sixth column"
+              }
+            ],
+            "default": "col_1",
+            "label": "Display in"
+          },
+          {
+            "type": "select",
+            "id": "visibility",
+            "options": [
+              {
+                "value": "desktop-hidden",
+                "label": "Mobile only"
+              },
+              {
+                "value": "mobile-hidden",
+                "label": "Desktop only"
+              },
+              {
+                "value": "always-display",
+                "label": "All devices"
+              }
+            ],
+            "label": "Display on",
+            "default": "always-display"
+          },
+          {
+            "type": "text",
+            "id": "enabled_payment_types",
+            "label": "Custom payment icons to show",
+            "info": "List of payments you want to show, split with a comma. Options are: afterpay, american_express, apple_pay, bitcoin, dankort, diners_club, discover, dogecoin, dwolla, facebook_pay, forbrugsforeningen, google_pay, ideal, jcb, klarna, klarna-pay-later, litecoin, maestro, master, paypal, shopify_pay, sofort, unionpay, visa"
+          },
+          {
+            "type": "select",
+            "id": "alignment",
+            "options": [
+              {
+                "value": "flex-start",
+                "label": "Left"
+              },
+              {
+                "value": "center",
+                "label": "Center"
+              },
+              {
+                "value": "flex-end",
+                "label": "Right"
+              }
+            ],
+            "default": "flex-start",
+            "label": "Desktop alignment"
+          },
+          {
+            "type": "select",
+            "id": "mobile_alignment",
+            "options": [
+              {
+                "value": "flex-start",
+                "label": "Left"
+              },
+              {
+                "value": "center",
+                "label": "Center"
+              },
+              {
+                "value": "flex-end",
+                "label": "Right"
+              }
+            ],
+            "default": "center",
+            "label": "Mobile alignment"
+          },
+          {
+            "type": "header",
+            "content": "Block margin"
+          },
+          {
+            "type": "range",
+            "id": "margin_top",
+            "min": 0,
+            "max": 40,
+            "step": 2,
+            "unit": "px",
+            "label": "Top margin",
+            "default": 20
+          },
+          {
+            "type": "range",
+            "id": "margin_bottom",
+            "min": 0,
+            "max": 40,
+            "step": 2,
+            "unit": "px",
+            "label": "Bottom margin",
+            "default": 20
+          }
+        ]
+      },
+      {
+        "type": "email_signup",
+        "name": "Email signup",
+        "settings": [
+          {
+            "type": "select",
+            "id": "column",
+            "options": [
+              {
+                "value": "col_1",
+                "label": "First column"
+              },
+              {
+                "value": "col_2",
+                "label": "Second column"
+              },
+              {
+                "value": "col_3",
+                "label": "Third column"
+              },
+              {
+                "value": "col_4",
+                "label": "Fourth column"
+              },
+              {
+                "value": "col_5",
+                "label": "Fifth column"
+              },
+              {
+                "value": "col_6",
+                "label": "Sixth column"
+              }
+            ],
+            "default": "col_1",
+            "label": "Display in"
+          },
+          {
+            "type": "select",
+            "id": "visibility",
+            "options": [
+              {
+                "value": "desktop-hidden",
+                "label": "Mobile only"
+              },
+              {
+                "value": "mobile-hidden",
+                "label": "Desktop only"
+              },
+              {
+                "value": "always-display",
+                "label": "All devices"
+              }
+            ],
+            "label": "Display on",
+            "default": "always-display"
+          },
+          {
+            "type": "paragraph",
+            "content": "t:sections.footer.settings.header__1.info"
+          },
+          {
+            "type": "text",
+            "id": "heading",
+            "default": "Subscribe to our emails",
+            "label": "t:sections.footer.blocks.link_list.settings.heading.label"
+          },
+          {
+            "type": "richtext",
+            "id": "subtext",
+            "default": "<p>A short sentence encouraging customers to subscribe to your newsletter.</p>",
+            "label": "Text"
+          },
+          {
+            "type": "select",
+            "id": "button_type",
+            "options": [
+              {
+                "value": "arrow",
+                "label": "Arrow button"
+              },
+              {
+                "value": "solid",
+                "label": "Solid button"
+              }
+            ],
+            "default": "solid",
+            "label": "Submit button type"
+          },
+          {
+            "type": "text",
+            "id": "button_label",
+            "label": "Solid button label",
+            "default": "Sign up"
+          },
+          {
+            "type": "checkbox",
+            "id": "button_style_secondary",
+            "label": "t:sections.slideshow.blocks.slide.settings.secondary_style.label",
+            "default": false
+          },
+          {
+            "type": "header",
+            "content": "Block margin"
+          },
+          {
+            "type": "range",
+            "id": "margin_top",
+            "min": 0,
+            "max": 40,
+            "step": 2,
+            "unit": "px",
+            "label": "Top margin",
+            "default": 20
+          },
+          {
+            "type": "range",
+            "id": "margin_bottom",
+            "min": 0,
+            "max": 40,
+            "step": 2,
+            "unit": "px",
+            "label": "Bottom margin",
+            "default": 20
+          }
+        ]
+      },
+      {
+        "type": "custom_liquid",
+        "name": "t:sections.main-product.blocks.custom_liquid.name",
+        "settings": [
+          {
+            "type": "select",
+            "id": "column",
+            "options": [
+              {
+                "value": "col_1",
+                "label": "First column"
+              },
+              {
+                "value": "col_2",
+                "label": "Second column"
+              },
+              {
+                "value": "col_3",
+                "label": "Third column"
+              },
+              {
+                "value": "col_4",
+                "label": "Fourth column"
+              },
+              {
+                "value": "col_5",
+                "label": "Fifth column"
+              },
+              {
+                "value": "col_6",
+                "label": "Sixth column"
+              }
+            ],
+            "default": "col_1",
+            "label": "Display in"
+          },
+          {
+            "type": "select",
+            "id": "visibility",
+            "options": [
+              {
+                "value": "desktop-hidden",
+                "label": "Mobile only"
+              },
+              {
+                "value": "mobile-hidden",
+                "label": "Desktop only"
+              },
+              {
+                "value": "always-display",
+                "label": "All devices"
+              }
+            ],
+            "label": "Display on",
+            "default": "always-display"
+          },
+          {
+            "type": "liquid",
+            "id": "custom_liquid",
+            "label": "t:sections.main-product.blocks.custom_liquid.settings.custom_liquid.label",
+            "info": "t:sections.main-product.blocks.custom_liquid.settings.custom_liquid.info"
+          },
+          {
+            "type": "range",
+            "id": "margin_top",
+            "min": 0,
+            "max": 40,
+            "step": 2,
+            "unit": "px",
+            "label": "Top margin",
+            "default": 20
+          },
+          {
+            "type": "range",
+            "id": "margin_bottom",
+            "min": 0,
+            "max": 40,
+            "step": 2,
+            "unit": "px",
+            "label": "Bottom margin",
+            "default": 20
+          }
+        ]
+      }
+    ],
+    "presets": [
+      {
+        "name": "Custom columns",
+        "blocks": [
+          {
+            "type": "heading",
+            "settings": {
+              "alignment": "center"
+            }
+          },
+          {
+            "type": "richtext",
+            "settings": {
+              "alignment": "center"
+            }
+          },
+          {
+            "type": "icon_with_text",
+            "settings": {
+              "column": "col_2",
+              "margin_bottom": 30
+            }
+          },
+          {
+            "type": "icon_with_text",
+            "settings": {
+              "column": "col_2"
+            }
+          },
+          {
+            "type": "image",
+            "settings": {
+              "column": "col_3"
+            }
+          },
+          {
+            "type": "icon_with_text",
+            "settings": {
+              "column": "col_4",
+              "margin_bottom": 30
+            }
+          },
+          {
+            "type": "icon_with_text",
+            "settings": {
+              "column": "col_4"
+            }
+          }
+        ]
+      }
+    ],
+    "disabled_on": {
+      "groups": ["header", "footer"]
+    }
+  }
+  {% endschema %}
+  

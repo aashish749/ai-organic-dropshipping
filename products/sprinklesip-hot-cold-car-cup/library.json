@@ -1,0 +1,62 @@
+[
+  {
+    "file": "inspiration/lattecub-us-287691-pink-car-cup-heats-latte-cools-can-14s.mp4",
+    "frames": ".frames/lattecub-us-287691-pink-car-cup-heats-latte-cools-can-14s--every-0.5s.jpg",
+    "role": "inspiration",
+    "source": "Original Instagram Reel and audio via Apify",
+    "account": "lattecub.us",
+    "url": "https://www.instagram.com/reels/Dgz5Vcit0Vo/",
+    "plays": 287691,
+    "likes": 5163,
+    "comments": 61,
+    "posted": "2026-12-11T14:02:17.000Z",
+    "caption": "Comment your state and I’ll send you the link ☕🎀💗\n#starbucksgirlies #coffeegirlie #pinkcar #caraccessories #coffeelover",
+    "music": {
+      "artist_name": "Sophie Ghosn",
+      "song_name": "Last Christmas",
+      "uses_original_audio": false,
+      "should_mute_audio": false,
+      "should_mute_audio_reason": "",
+      "audio_id": "1403745183128492"
+    },
+    "duration": 14.033334,
+    "resolution": [
+      720,
+      1280
+    ],
+    "setting": "Coffee counter with pink holiday decor, then pink car interior in snowy weather.",
+    "people": "Woman behind counter wearing pink apron and glasses; customer hands handling the box, insert and drinks.",
+    "camera": "Vertical customer perspective, close handheld unboxing and console close-ups.",
+    "on_screen_captions": [
+      {
+        "start": 0,
+        "end_approx": 12.6,
+        "text": "STARBUCKS X\nCar Girlies ☕🎀"
+      },
+      {
+        "start_approx": 12.6,
+        "end": 14.03,
+        "text": "Comment your state\nfor the link ☕🎀"
+      }
+    ],
+    "audio": {
+      "mean_dbfs": -16.7,
+      "peak_dbfs": -2.0,
+      "track": "Last Christmas – Sophie Ghosn (Instagram metadata). Sung vocals, no spoken sales pitch.",
+      "transcription": "Whisper CLI large-v3-turbo-q5_0, approximate sung words: [0–4.22] Me, I guess I was a shoulder to cry on. [4.22–8.66] A face on a lover with a fire in his heart. [8.66–14.02] A man in the cover but she told me about."
+    },
+    "product_look": "Stepped pink insert with two rows of vents, white top rim, dark pink vertical control trim, circular digital display. Bows, drinks, pastries and coffee-shop imagery. Box reads Sakura Bloom Hot & Cold Car Cup. No cable demonstrated.",
+    "shots": [
+      "0–2.43s: pink card at payment terminal, barista offers pink box.",
+      "2.43–5.20s: box opened in car and empty insert lifted out.",
+      "5.20–6.20s: insert held up against coffee-shop exterior.",
+      "6.20–7.17s: takeaway coffee cup inserted in center console.",
+      "7.17–8.73s: finger taps control; lid removed, latte art revealed.",
+      "8.73–9.90s: hot drink and red 140°F display.",
+      "9.90–11.87s: soda can inserted and control tapped; blue display reads 38°F.",
+      "11.87–14.03s: can lifted with visible condensation and comment prompt."
+    ],
+    "edit_notes": "The box-to-car cut at 2.43s establishes the setting. The red-to-blue switch between drinks demonstrates the two modes; the Reel does not measure drink temperature or elapsed cooling time.",
+    "why_it_works": "A familiar coffee-counter purchase introduces a gift for a specific audience. A latte and a soda can demonstrate both uses in the same car without a voiceover."
+  }
+]

@@ -1,0 +1,700 @@
+{%- style -%}
+    .section-{{ section.id }}-padding {
+      padding-top: {{ section.settings.padding_top | times: 0.75 | round: 0 }}px;
+      padding-bottom: {{ section.settings.padding_bottom | times: 0.75 | round: 0 }}px;
+    }
+  
+    @media screen and (min-width: 750px) {
+      .section-{{ section.id }}-padding {
+        padding-top: {{ section.settings.padding_top }}px;
+        padding-bottom: {{ section.settings.padding_bottom }}px;
+      }
+    }
+  {%- endstyle -%}
+
+{% case product.handle %}
+  {% when "vital-ring" %}
+    {% assign column_DETLhB_title = "A Must-Have for Health Enthusiasts!" %}
+    {% assign column_DETLhB_text = "<p>The Vital Ring has been a game changer for my wellness routine. It's sleek, comfortable, and provides accurate health metrics. I especially love the heart rate and sleep tracking features!</p>" %}
+    {% assign column_DETLhB_author = "<strong>Michael T.</strong>" %}
+
+    {% assign column_4xMFRq_title = "Stylish and Functional" %}
+    {% assign column_4xMFRq_text = "<p>This smart ring not only looks great, but it also keeps me informed about my health throughout the day. The design is elegant, and it's so lightweight that I forget I'm wearing it.</p>" %}
+    {% assign column_4xMFRq_author = "<strong>Sarah L.</strong>" %}
+
+    {% assign column_QC84RN_title = "Impressive Technology in a Tiny Package" %}
+    {% assign column_QC84RN_text = "<p>I was skeptical about the performance of such a small device, but the Vital Ring exceeded my expectations. The real-time insights it provides are incredibly helpful for maintaining my health goals.</p>" %}
+    {% assign column_QC84RN_author = "<strong>David P.</strong>" %}
+
+
+  {% when "waterproof-automatic-steel-watch" %}
+    {% assign column_DETLhB_title = "Stylish and Reliable!" %}
+    {% assign column_DETLhB_text = "<p>This watch is both stylish and reliable. It fits perfectly on my wrist and keeps time accurately. I love that it's waterproof too!</p>" %}
+    {% assign column_DETLhB_author = "<strong>James T.</strong>" %}
+
+    {% assign column_4xMFRq_title = "Perfect for Every Occasion" %}
+    {% assign column_4xMFRq_text = "<p>I wear this watch almost everywhere - from work to dinner dates. It's durable and looks great with any outfit.</p>" %}
+    {% assign column_4xMFRq_author = "<strong>Michael L.</strong>" %}
+
+    {% assign column_QC84RN_title = "Exceptional Craftsmanship" %}
+    {% assign column_QC84RN_text = "<p>The automatic movement is impressive, and I appreciate not having to worry about batteries. The scratch-resistant glass is a nice touch too!</p>" %}
+    {% assign column_QC84RN_author = "<strong>Sophia R.</strong>" %}
+
+
+  {% when "portable-thermal-printer" %}
+    {% assign column_DETLhB_title = "Perfect for On-the-Go Printing" %}
+    {% assign column_DETLhB_text = "<p>This portable thermal printer has been a lifesaver for my work trips. It's so compact and light, I hardly notice it in my bag. The wireless feature is fantastic, and I don't miss dealing with ink cartridges at all!</p>" %}
+    {% assign column_DETLhB_author = "<strong>James T.</strong>" %}
+
+    {% assign column_4xMFRq_title = "Stylish and Functional" %}
+    {% assign column_4xMFRq_text = "<p>I bought the pink version of this printer, and it's not only cute but also incredibly efficient. Printing documents on the go is a breeze, and the print quality is surprisingly good for a thermal printer.</p>" %}
+    {% assign column_4xMFRq_author = "<strong>Sophie L.</strong>" %}
+
+    {% assign column_QC84RN_title = "Convenience Redefined" %}
+    {% assign column_QC84RN_text = "<p>This printer has redefined convenience for me. The battery life is impressive, and the fact that I don't need to worry about ink is a huge plus. It's perfect for meetings and quick print jobs.</p>" %}
+    {% assign column_QC84RN_author = "<strong>Michael R.</strong>" %}
+
+
+  {% when "m47-tws-waterproof-hi-fi-earbuds" %}
+    {% assign column_DETLhB_title = "Unmatched Sound Quality!" %}
+    {% assign column_DETLhB_text = "<p>The M47 earbuds exceeded my expectations with their clear and powerful sound. Perfect for my daily runs and gaming sessions.</p>" %}
+    {% assign column_DETLhB_author = "<strong>Jake M.</strong>" %}
+
+    {% assign column_4xMFRq_title = "Stylish and Durable" %}
+    {% assign column_4xMFRq_text = "<p>Not only do these earbuds look great, but they also hold up well during workouts. The battery life is impressive too!</p>" %}
+    {% assign column_4xMFRq_author = "<strong>Samantha R.</strong>" %}
+
+    {% assign column_QC84RN_title = "Perfect for Music Lovers" %}
+    {% assign column_QC84RN_text = "<p>As someone who listens to music all day, I appreciate the rich audio and comfortable fit of these earbuds. Highly recommend!</p>" %}
+    {% assign column_QC84RN_author = "<strong>Lucas T.</strong>" %}
+
+
+  {% when "usb-c-hub-dock" %}
+    {% assign column_DETLhB_title = "A Must-Have for Any Tech Setup" %}
+    {% assign column_DETLhB_text = "<p>This USB-C Hub Dock has been a game changer for my home office. It's compact and connects everything I need with ease. Highly recommend!</p>" %}
+    {% assign column_DETLhB_author = "<strong>James T.</strong>" %}
+
+    {% assign column_4xMFRq_title = "Perfect for On-the-Go" %}
+    {% assign column_4xMFRq_text = "<p>I travel a lot for work, and this hub has made my life so much easier. It's lightweight, easy to pack, and works flawlessly with all my devices.</p>" %}
+    {% assign column_4xMFRq_author = "<strong>Samantha L.</strong>" %}
+
+    {% assign column_QC84RN_title = "Effortless Connectivity" %}
+    {% assign column_QC84RN_text = "<p>This docking station is exactly what I needed to streamline my workspace. No more messy cables, and switching between work and play is seamless.</p>" %}
+    {% assign column_QC84RN_author = "<strong>Michael B.</strong>" %}
+
+
+  {% when "magnetic-power-bank" %}
+    {% assign column_DETLhB_title = "Compact and Efficient" %}
+    {% assign column_DETLhB_text = "<p>This magnetic power bank is a lifesaver! It's small enough to fit in my bag without taking much space and charges my phone quickly. Perfect for travels.</p>" %}
+    {% assign column_DETLhB_author = "<strong>Jake T.</strong>" %}
+
+    {% assign column_4xMFRq_title = "Reliable Charging on the Go" %}
+    {% assign column_4xMFRq_text = "<p>I've been using this power bank for a few weeks, and it hasn't let me down. The magnetic connection is strong, and it charges my devices efficiently. Highly recommend!</p>" %}
+    {% assign column_4xMFRq_author = "<strong>Samantha L.</strong>" %}
+
+    {% assign column_QC84RN_title = "Perfect for Daily Use" %}
+    {% assign column_QC84RN_text = "<p>I use this power bank almost every day. It's lightweight, easy to carry, and I love the wireless charging feature. Great value for the price.</p>" %}
+    {% assign column_QC84RN_author = "<strong>Michael B.</strong>" %}
+
+
+  {% when "magnetic-power-bank" %}
+    {% assign column_DETLhB_title = "Portable and Efficient" %}
+    {% assign column_DETLhB_text = "<p>The Slim Magnetic Wireless Power Bank is a game-changer for my daily routine. It's incredibly portable and fits perfectly in my bag. The wireless charging feature works flawlessly with my iPhone 14 Pro.</p>" %}
+    {% assign column_DETLhB_author = "<strong>John D.</strong>" %}
+
+    {% assign column_4xMFRq_title = "Perfect for Travel" %}
+    {% assign column_4xMFRq_text = "<p>I've taken this power bank on multiple trips, and it's been a lifesaver. The fast charging capability is impressive, and the magnetic attachment makes it so convenient to charge my phone on the go.</p>" %}
+    {% assign column_4xMFRq_author = "<strong>Sarah L.</strong>" %}
+
+    {% assign column_QC84RN_title = "Sleek Design and Powerful" %}
+    {% assign column_QC84RN_text = "<p>This power bank is not only stylish but also powerful. The 10000mAh version keeps my devices charged for days. I highly recommend it to anyone looking for a reliable and chic charging solution.</p>" %}
+    {% assign column_QC84RN_author = "<strong>Michael T.</strong>" %}
+
+
+  {% when "portable-power-bank" %}
+    {% assign column_DETLhB_title = "Impressive Battery Life" %}
+    {% assign column_DETLhB_text = "<p>This power bank has been a lifesaver on my recent camping trip. It charged my phone and tablet multiple times without needing a recharge itself. Highly recommend for anyone who travels often!</p>" %}
+    {% assign column_DETLhB_author = "<strong>Mark J.</strong>" %}
+
+    {% assign column_4xMFRq_title = "Sleek and Reliable" %}
+    {% assign column_4xMFRq_text = "<p>I was surprised by how lightweight this power bank is considering its capacity. The LED display is super handy to know exactly how much charge is left. It's perfect for my daily commute.</p>" %}
+    {% assign column_4xMFRq_author = "<strong>Sophia L.</strong>" %}
+
+    {% assign column_QC84RN_title = "Versatile and Powerful" %}
+    {% assign column_QC84RN_text = "<p>I use this power bank to charge different devices, and it works flawlessly with everything from my iPhone to my friend's Huawei. The Type-C interface is a great feature. A must-have gadget!</p>" %}
+    {% assign column_QC84RN_author = "<strong>David K.</strong>" %}
+
+
+  {% when "wireless-earbuds" %}
+    {% assign column_DETLhB_title = "Fantastic Sound Quality!" %}
+    {% assign column_DETLhB_text = "<p>These earbuds have amazing sound and are perfect for my daily runs. The fit is snug and they never fall out, even during intense workouts.</p>" %}
+    {% assign column_DETLhB_author = "<strong>John D.</strong>" %}
+
+    {% assign column_4xMFRq_title = "Convenient and Reliable" %}
+    {% assign column_4xMFRq_text = "<p>The portable charger box is a lifesaver. I never have to worry about running out of battery throughout the day. The connection is always stable and the audio is crystal clear.</p>" %}
+    {% assign column_4xMFRq_author = "<strong>Sarah L.</strong>" %}
+
+    {% assign column_QC84RN_title = "Perfect for On-the-Go" %}
+    {% assign column_QC84RN_text = "<p>I use these earbuds during my commute and they are just perfect. Lightweight, comfortable, and the sound quality is top-notch. Highly recommend!</p>" %}
+    {% assign column_QC84RN_author = "<strong>Alex M.</strong>" %}
+
+
+  {% when "bluetooth-50-earbuds" %}
+    {% assign column_DETLhB_title = "Fantastic Sound Quality!" %}
+    {% assign column_DETLhB_text = "<p>These Bluetooth 5.0 Earbuds have exceeded my expectations. The sound is crystal-clear, and the bass is just perfect. They fit snugly and stay put during my runs. Highly recommend!</p>" %}
+    {% assign column_DETLhB_author = "<strong>Jake M.</strong>" %}
+
+    {% assign column_4xMFRq_title = "Perfect for Daily Use" %}
+    {% assign column_4xMFRq_text = "<p>I've been using these earbuds for a few weeks now, and I couldn't be happier. They connect effortlessly to my phone, and the battery life is impressive. Ideal for commuting and workouts.</p>" %}
+    {% assign column_4xMFRq_author = "<strong>Samantha T.</strong>" %}
+
+    {% assign column_QC84RN_title = "Great Value for Money" %}
+    {% assign column_QC84RN_text = "<p>These earbuds offer excellent sound quality and a reliable connection. The noise-cancellation feature works well, making calls clear even in noisy places. A worthwhile purchase!</p>" %}
+    {% assign column_QC84RN_author = "<strong>David L.</strong>" %}
+
+
+  {% when "touch-screen-wireless-earbuds" %}
+    {% assign column_DETLhB_title = "Amazing Sound Quality!" %}
+    {% assign column_DETLhB_text = "<p>These earbuds offer incredible sound clarity and are super comfortable to wear for long periods. The touch controls are intuitive and make it easy to adjust settings on the go.</p>" %}
+    {% assign column_DETLhB_author = "<strong>James K.</strong>" %}
+
+    {% assign column_4xMFRq_title = "Perfect for Workouts" %}
+    {% assign column_4xMFRq_text = "<p>I've been using these earbuds during my workouts, and they stay in place perfectly. The wireless feature is a game-changer, and I no longer have to deal with tangled cords.</p>" %}
+    {% assign column_4xMFRq_author = "<strong>Sophia L.</strong>" %}
+
+    {% assign column_QC84RN_title = "Convenient and Stylish" %}
+    {% assign column_QC84RN_text = "<p>The compact design of these earbuds is perfect for my daily commute. They fit snugly in my ears, and the sound quality is excellent. I love the convenience of the touch screen controls.</p>" %}
+    {% assign column_QC84RN_author = "<strong>David M.</strong>" %}
+
+
+  {% when "wireless-speaker" %}
+    {% assign column_DETLhB_title = "Compact and Powerful!" %}
+    {% assign column_DETLhB_text = "<p>The EWA A110 Wireless Speaker exceeded my expectations. It's incredibly compact yet delivers such powerful sound. The battery life is impressive too. Perfect for my outdoor adventures!</p>" %}
+    {% assign column_DETLhB_author = "<strong>Jake T.</strong>" %}
+
+    {% assign column_4xMFRq_title = "Perfect for Travel" %}
+    {% assign column_4xMFRq_text = "<p>I took this speaker with me on a camping trip, and it was a hit. The sound is clear, and the built-in flashlight was a handy feature. Plus, the color options are fun. Highly recommend!</p>" %}
+    {% assign column_4xMFRq_author = "<strong>Samantha L.</strong>" %}
+
+    {% assign column_QC84RN_title = "Great Sound Quality" %}
+    {% assign column_QC84RN_text = "<p>The sound quality of the EWA A110 is fantastic for its size. I appreciate the TF card support which makes it easy to play music without my phone. Definitely a great purchase!</p>" %}
+    {% assign column_QC84RN_author = "<strong>Michael B.</strong>" %}
+
+
+  {% when "zealot-s51-pro-40w-wireless-speaker" %}
+    {% assign column_DETLhB_title = "Amazing Sound Quality!" %}
+    {% assign column_DETLhB_text = "<p>The ZEALOT S51 Pro has completely transformed my music listening experience. The sound is rich and the bass is incredible. Perfect for outdoor parties!</p>" %}
+    {% assign column_DETLhB_author = "<strong>Liam H.</strong>" %}
+
+    {% assign column_4xMFRq_title = "Highly Portable and Durable" %}
+    {% assign column_4xMFRq_text = "<p>I took this speaker on a camping trip, and it performed flawlessly. The battery lasted all weekend, and it handled the outdoor conditions like a champ.</p>" %}
+    {% assign column_4xMFRq_author = "<strong>Sophia T.</strong>" %}
+
+    {% assign column_QC84RN_title = "Stylish and Reliable" %}
+    {% assign column_QC84RN_text = "<p>Not only does this speaker sound great, but the colorful lighting adds a fun vibe to my gatherings. Bluetooth connection is rock solid too.</p>" %}
+    {% assign column_QC84RN_author = "<strong>Jackson M.</strong>" %}
+
+
+  {% when "40x60-hd-monocular-scope" %}
+    {% assign column_DETLhB_title = "Incredible Clarity and Range" %}
+    {% assign column_DETLhB_text = "<p>The 40x60 HD Monocular Scope is fantastic for birdwatching. The clarity and detail at long distances are impressive, making it easy to spot and identify birds from afar. Highly recommend for nature enthusiasts!</p>" %}
+    {% assign column_DETLhB_author = "<strong>James L.</strong>" %}
+
+    {% assign column_4xMFRq_title = "A Must-Have for Photographers" %}
+    {% assign column_4xMFRq_text = "<p>This monocular has transformed my smartphone into a powerful camera. Capturing landscapes and wildlife has never been easier or more professional-looking. The adapter works seamlessly, and the images are stunning.</p>" %}
+    {% assign column_4xMFRq_author = "<strong>Sophia M.</strong>" %}
+
+    {% assign column_QC84RN_title = "Compact and Powerful" %}
+    {% assign column_QC84RN_text = "<p>I took this on a recent hiking trip, and it was perfect. Lightweight, easy to carry, and the magnification is outstanding. The views were breathtaking and vivid. Definitely a great addition to my outdoor gear.</p>" %}
+    {% assign column_QC84RN_author = "<strong>Daniel K.</strong>" %}
+
+
+  {% when "wireless-bluetooth-headphones" %}
+    {% assign column_DETLhB_title = "Exceptional Sound Quality" %}
+    {% assign column_DETLhB_text = "<p>These headphones offer amazing sound clarity and the Bluetooth connection is rock solid. I use them for my workouts and they never disappoint!</p>" %}
+    {% assign column_DETLhB_author = "<strong>James T.</strong>" %}
+
+    {% assign column_4xMFRq_title = "Perfect for Daily Use" %}
+    {% assign column_4xMFRq_text = "<p>I bought these for my daily commute and they are absolutely perfect. Comfortable to wear for long periods and the battery life is excellent. Highly recommend!</p>" %}
+    {% assign column_4xMFRq_author = "<strong>Samantha L.</strong>" %}
+
+    {% assign column_QC84RN_title = "Great Value for Money" %}
+    {% assign column_QC84RN_text = "<p>For the price, these headphones are fantastic. The sound quality is superb and the foldable design makes them easy to carry around. I'm very satisfied with my purchase.</p>" %}
+    {% assign column_QC84RN_author = "<strong>Michael B.</strong>" %}
+
+
+  {% when "spiral-phone-holder" %}
+    {% assign column_DETLhB_title = "Versatile and Handy!" %}
+    {% assign column_DETLhB_text = "<p>The Spiral Phone Holder has been a game changer for my daily routine. It's so easy to use and fits perfectly on my bed frame for hands-free video watching.</p>" %}
+    {% assign column_DETLhB_author = "<strong>Liam H.</strong>" %}
+
+    {% assign column_4xMFRq_title = "Perfect for Travel" %}
+    {% assign column_4xMFRq_text = "<p>I took this phone holder on a road trip, and it was amazing. It wrapped around the car headrest easily, keeping my phone secure for the kids to watch movies. Highly recommend!</p>" %}
+    {% assign column_4xMFRq_author = "<strong>Sophia R.</strong>" %}
+
+    {% assign column_QC84RN_title = "Sturdy and Flexible" %}
+    {% assign column_QC84RN_text = "<p>This holder is not only flexible but also very sturdy. It holds my phone in place without slipping, and I can bend it to any angle I need. Great purchase!</p>" %}
+    {% assign column_QC84RN_author = "<strong>Noah M.</strong>" %}
+
+
+  {% when "luminous-night-light" %}
+    {% assign column_DETLhB_title = "Perfect Night Companion" %}
+    {% assign column_DETLhB_text = "<p>This night light has been a wonderful addition to my bedroom. The soft glow is just right for reading before sleep, and the design is elegant.</p>" %}
+    {% assign column_DETLhB_author = "<strong>Oliver R.</strong>" %}
+
+    {% assign column_4xMFRq_title = "Lovely for the Nursery" %}
+    {% assign column_4xMFRq_text = "<p>We bought this night light for our baby's nursery, and it's been perfect. The gentle light helps our little one drift off to sleep without any fuss.</p>" %}
+    {% assign column_4xMFRq_author = "<strong>Sophia L.</strong>" %}
+
+    {% assign column_QC84RN_title = "Stylish and Functional" %}
+    {% assign column_QC84RN_text = "<p>Not only does this night light look great on my bedside table, but it also provides enough light to navigate in the dark without waking my partner.</p>" %}
+    {% assign column_QC84RN_author = "<strong>David M.</strong>" %}
+
+
+  {% when "card-reader-pd-computer-hub" %}
+    {% assign column_DETLhB_title = "A Must-Have for Photographers" %}
+    {% assign column_DETLhB_text = "<p>This hub has been an absolute game-changer for my photography workflow. The card reader is super fast and I love being able to charge my devices simultaneously. It's compact and fits perfectly in my camera bag.</p>" %}
+    {% assign column_DETLhB_author = "<strong>James P.</strong>" %}
+
+    {% assign column_4xMFRq_title = "Perfect for On-the-Go Use" %}
+    {% assign column_4xMFRq_text = "<p>I travel frequently for work and the Card Reader PD Computer Hub has made my life so much easier. It's lightweight, easy to carry, and provides all the connectivity options I need without the clutter.</p>" %}
+    {% assign column_4xMFRq_author = "<strong>Sophia L.</strong>" %}
+
+    {% assign column_QC84RN_title = "Versatile and Reliable" %}
+    {% assign column_QC84RN_text = "<p>This hub exceeded my expectations in terms of versatility and build quality. It has all the ports I need and the Power Delivery feature is a huge plus. Highly recommend it for anyone looking to expand their laptop's capabilities.</p>" %}
+    {% assign column_QC84RN_author = "<strong>Michael R.</strong>" %}
+
+
+  {% when "waterproof-action-camera" %}
+    {% assign column_DETLhB_title = "Perfect for Adventures!" %}
+    {% assign column_DETLhB_text = "<p>This action camera is amazing! I've taken it surfing and on hikes, and the footage is always crystal clear. I love how durable and easy it is to use.</p>" %}
+    {% assign column_DETLhB_author = "<strong>James T.</strong>" %}
+
+    {% assign column_4xMFRq_title = "Excellent Quality and Value" %}
+    {% assign column_4xMFRq_text = "<p>For the price, this action camera can't be beat. It performs well in all conditions, and the video quality is impressive. Highly recommend for anyone into outdoor activities.</p>" %}
+    {% assign column_4xMFRq_author = "<strong>Sophia R.</strong>" %}
+
+    {% assign column_QC84RN_title = "Compact and Reliable" %}
+    {% assign column_QC84RN_text = "<p>I've taken this camera on several trips, including a snorkeling adventure, and it has never let me down. It's compact and easy to carry, making it perfect for travel.</p>" %}
+    {% assign column_QC84RN_author = "<strong>Carlos M.</strong>" %}
+
+
+  {% when "wireless-speaker" %}
+    {% assign column_DETLhB_title = "Perfect Blend of Retro and Modern" %}
+    {% assign column_DETLhB_text = "<p>This wireless speaker is a fantastic addition to my living room. The retro look combined with modern Bluetooth functionality is exactly what I was looking for. The sound quality is excellent, and the RGB lights add a nice touch.</p>" %}
+    {% assign column_DETLhB_author = "<strong>John D.</strong>" %}
+
+    {% assign column_4xMFRq_title = "Amazing Sound and Aesthetic" %}
+    {% assign column_4xMFRq_text = "<p>I am absolutely in love with this turntable speaker! The audio is clear and full, and the design is just beautiful. It's a conversation starter for sure. The Bluetooth connectivity is smooth and hassle-free.</p>" %}
+    {% assign column_4xMFRq_author = "<strong>Sophia L.</strong>" %}
+
+    {% assign column_QC84RN_title = "Great for Music Lovers" %}
+    {% assign column_QC84RN_text = "<p>I bought this as a gift for my friend who loves vinyl, and they couldn't be happier. The speaker combines the charm of vinyl with modern technology perfectly. Highly recommend for anyone who appreciates good music and style.</p>" %}
+    {% assign column_QC84RN_author = "<strong>Michael S.</strong>" %}
+
+
+{% endcase %}
+{% assign custom_handles = "vital-ring,waterproof-automatic-steel-watch,portable-thermal-printer,m47-tws-waterproof-hi-fi-earbuds,usb-c-hub-dock,magnetic-power-bank,magnetic-power-bank,portable-power-bank,wireless-earbuds,bluetooth-50-earbuds,touch-screen-wireless-earbuds,wireless-speaker,zealot-s51-pro-40w-wireless-speaker,40x60-hd-monocular-scope,wireless-bluetooth-headphones,spiral-phone-holder,luminous-night-light,card-reader-pd-computer-hub,waterproof-action-camera,wireless-speaker" | split: "," %}
+
+
+
+  {% assign has_custom_data = false %}
+  
+  {% for handle in custom_handles %}
+    {% if handle == product.handle %}
+      {% assign has_custom_data = true %}
+    {% endif %}
+  {% endfor %}
+
+
+  {% if has_custom_data %}
+    <div class="multicolumn multicolumn--{{ section.id }} color-{{ section.settings.color_scheme }} gradient{% if section.settings.title == blank %} no-heading{% endif %} content-for-grouping animate-section animate--hidden {{ section.settings.visibility }}">
+      {%- liquid
+        assign has_mobile_slider = false
+        assign has_desktop_slider = false
+        if section.settings.slider_mobile
+          assign has_mobile_slider = true
+        endif
+        if section.settings.slider_desktop
+          assign has_desktop_slider = true
+        endif
+      
+        assign highest_ratio = 0
+        for block in section.blocks
+          if block.settings.video.aspect_ratio > highest_ratio
+            assign highest_ratio = block.settings.video.aspect_ratio
+          elsif block.settings.image.aspect_ratio > highest_ratio
+            assign highest_ratio = block.settings.image.aspect_ratio
+          endif
+        endfor
+        assign bg_diff_class = ' multicolumn--same-bgs'
+        unless section.settings.color_scheme == section.settings.cards_color_scheme
+          assign bg_diff_class = ' multicolumn--diff-bgs'
+        endunless
+      -%}
+      <div class="page-width{% if section.settings.desktop_full_page %} desktop-full-page{% endif %}{% if has_mobile_slider %} mobile-full-page{% endif %} section-{{ section.id }}-padding isolate" style="--columns-desktop: {{ section.settings.columns_desktop }};--columns-mobile:1;--gap-desktop:{{ section.settings.desktop_spacing | divided_by: 10.0 }}rem;--gap-mobile:1.5rem;">
+        <div class='animate-item animate-item--child index-0'>
+          {% assign content_index = 0 %}
+          {%- unless section.settings.title == blank -%}
+            {% assign content_index = 1 %}
+              <h2 class="title center inline-richtext h1 scroll-trigger animate--slide-in {{ section.settings.heading_size }}">
+                  {{ section.settings.title }}
+              </h2>
+   
+          {%- endunless -%}
+          {% if section.settings.text != blank %}
+            {% assign content_index = 1 %}
+            <div class="multicolumn-text">
+              {{ section.settings.text }}
+            </div>
+          {% endif %}
+        </div>
+        {% if has_mobile_slider or has_desktop_slider %}
+          <splide-component
+            data-type='{{ section.settings.type }}'
+            data-autoplay='{{ section.settings.autoplay }}'
+            data-autoplay-speed='{{ section.settings.autoplay_speed }}'
+            data-arrows-color="{{ section.settings.arrows_color_scheme }}"
+            data-dots-color="{{ section.settings.dots_color_scheme }}"
+            data-slides-desktop="{{ section.settings.columns_desktop }}"
+            data-per-move-desktop='{{ section.settings.per_move_desktop }}'
+            data-gap-desktop='{{ section.settings.desktop_spacing }}'
+            data-side-padding-desktop='{{ section.settings.desktop_side_padding }}'
+            data-padding-calc-desktop='{{ section.settings.desktop_padding_calc }}'
+            data-slides-mobile="1"
+            data-gap-mobile='15'
+            {% if section.settings.enable_mobile_preview %}
+              data-side-padding-mobile='24'
+            {% else %}
+              data-side-padding-mobile='15'
+            {% endif %}
+            {% if has_desktop_slider == false %}
+              data-destroy-desktop="true"
+            {% elsif has_mobile_slider == false %}
+              data-destroy-mobile="true"
+            {% endif %}
+          >
+        {% endif %}
+          <div 
+            class='splide splide--desktop-dots-{{ section.settings.desktop_dots_position }} splide--mobile-dots-{{ section.settings.mobile_dots_position }} splide--desktop-arrows-{{ section.settings.desktop_arrows_position }} splide--desktop-arrows-outside splide--mobile-arrows-{{ section.settings.mobile_arrows_position }}{% if section.settings.transparent_arrows %} splide--transparent-arrows{% endif %}{% if section.settings.vertical-alignment == 'center' %} splide--vertically-centered{% endif %}{% if has_desktop_slider == false %} splide--destroy-desktop{% endif %}{% if has_mobile_slider == false %} splide--destroy-mobile{% endif %}' 
+            style="--columns-desktop: {{ section.settings.columns_desktop }};--columns-mobile:1;--gap-desktop:{{ section.settings.desktop_spacing | divided_by: 10.0 }}rem;--gap-mobile:1.5rem;"
+            {% if section.settings.desktop_adaptive_height and section.settings.slides_desktop == 1 and has_desktop_slider %}
+              data-desktop-adaptive-height="true"
+            {% endif %}
+            {% if section.settings.mobile_adaptive_height and has_mobile_slider %}
+              data-mobile-adaptive-height="true"
+            {% endif %}
+          >
+            <div class="splide__track">
+              <ul class="splide__list">
+                {%- for block in section.blocks -%}
+                  {% assign title_var = block.id | append: "_title" %}
+                  {% assign text_var = block.id | append: "_text" %}
+                  {% assign author_var = block.id | append: "_author" %}
+  
+                  
+                  {% assign override_title = self[title_var] | default: block.settings.title %}
+                  {% assign override_text = self[text_var] | default: block.settings.text %}
+                  {% assign override_author = self[author_var] | default: block.settings.author %}
+  
+                  <li class="splide__slide">
+                    <div class="splide__slide__container" style="--index:{{ forloop.index0 | plus: content_index }};" {{ block.shopify_attributes }}>
+                      <div class="multicolumn-card content-container testimonial-card color-{{ section.settings.cards_color_scheme }}{{ bg_diff_class }}{% if section.settings.column_alignment == 'center' %} center{% endif %}{% unless block.settings.author_avatar == blank and block.settings.author == blank %} testimonial-card--has-author{% endunless %} animate-item animate-item--child" style="min-width: 300px;">
+                        {%- if block.settings.image != blank or block.settings.video != blank -%}
+                          {% if section.settings.image_ratio == 'adapt' or section.settings.image_ratio == 'circle' %}
+                            {% assign spaced_image = true %}
+                          {% endif %}
+                          <div class="multicolumn-card__image-wrapper multicolumn-card__image-wrapper--{{ section.settings.image_width }}-width">
+                            <div
+                              class="media media--transparent media--{{ section.settings.image_ratio }}"
+                              {% if section.settings.image_ratio == 'adapt' %}
+                                style="padding-bottom: {{ 1 | divided_by: highest_ratio | times: 100 }}%;"
+                              {% endif %}
+                            >
+                              {% if block.settings.video == blank %}
+                                {%- capture sizes -%}
+                                  (min-width: 990px) {% if section.blocks.size <= 2 %}710px{% else %}550px{% endif %}, (min-width:
+                                  750px) {% if section.blocks.size == 1 %}710px{% else %}550px{% endif %}, calc(100vw - 30px)
+                                {%- endcapture -%}
+                                {{
+                                  block.settings.image
+                                  | image_url: width: 1420
+                                  | image_tag:
+                                    loading: 'lazy',
+                                    sizes: sizes,
+                                    widths: '275, 550, 710, 1420',
+                                    class: 'multicolumn-card__image'
+                                }}
+                              {% else %}
+                                <internal-video class="internal-video">
+                                  {% liquid
+                                    if block.settings.video_thumbnail != blank
+                                      assign thumbnail = block.settings.video_thumbnail
+                                    else
+                                      assign thumbnail = block.settings.video.preview_image
+                                    endif
+                                  %}
+                                  <video 
+                                    width="100%" 
+                                    height="auto" 
+                                    preload='metadata'
+                                    poster="{{ thumbnail | image_url }}"
+                                    playsinline disablepictureinpicture
+                                  >
+                                    {% for source in block.settings.video.sources %}
+                                      <source 
+                                        {% if block.settings.muted_autoplay %}data-{% endif %}src="{{ source.url }}" 
+                                        type="{{ source.mime_type }}"
+                                      >
+                                    {% endfor %}
+                                  </video>
+                                  <button class="internal-video__play">
+                                    <div class="play-button color-accent-1">
+                                      {%- render 'icon-play' -%}
+                                    </div>
+                                  </button>
+                                  <div class='internal-video__timeline'>&nbsp</div>
+                                </internal-video>
+                              {% endif %}
+                            </div>
+                          </div>
+                        {%- endif -%}
+                        <div class="multicolumn-card__info{% if block.settings.image == blank and section.settings.show_stars == false %} testimonial-card__info--no-image-no-stars{% endif %}{% if block.settings.image != blank and section.settings.show_stars == false %} testimonial-card__info--image-no-stars{% endif %}">
+                          {% if block.settings.image and block.settings.image_pos == "above_stars"%}
+                            <img src="{{ block.settings.image | img_url:'large' }}" style="" class="testimonial-image">
+                          {% endif %}
+                          {%- if section.settings.show_stars -%}
+                            <p class="testimonial-card__stars" style='--stars-color:{{ section.settings.stars_color }}'>★★★★★</p>
+                          {%- endif -%}
+                          {%- if section.settings.show_quotes -%}
+                            <div class="testimonial-card__quotes flex-center{% if block.settings.image == blank %} testimonial-card__quotes--image-blank{% endif %} color-{{ section.settings.quotes_color_scheme }}">
+                              <svg viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+                                <path fill="currentColor" d="M119.472 66.59C53.489 66.59 0 120.094 0 186.1c0 65.983 53.489 119.487 119.472 119.487c0 0-0.578 44.392-36.642 108.284c-4.006 12.802 3.135 26.435 15.945 30.418c9.089 2.859 18.653 0.08 24.829-6.389c82.925-90.7 115.385-197.448 115.385-251.8C238.989 120.094 185.501 66.59 119.472 66.59z"/>
+                                <path fill="currentColor" d="M392.482 66.59c-65.983 0-119.472 53.505-119.472 119.51c0 65.983 53.489 119.487 119.472 119.487c0 0-0.578 44.392-36.642 108.284c-4.006 12.802 3.136 26.435 15.945 30.418c9.089 2.859 18.653 0.08 24.828-6.389C479.539 347.2 512 240.452 512 186.1C512 120.094 458.511 66.59 392.482 66.59z"/>
+                              </svg>
+                            </div>
+                          {%- endif -%}
+                          {%- if block.settings.title != blank -%}
+                            <h3>{{ override_title }}</h3>
+                          {%- endif -%}
+                          {%- if block.settings.text != blank -%}
+                            <div class="rte">{{ override_text }}</div>
+                          {%- endif -%}
+  
+                          {% if block.settings.image and block.settings.image_pos == "below_description"%}
+                            <img src="{{ block.settings.image | img_url:'large' }}" style="margin-top:10px;" class="testimonial-image">
+                          {% endif %}
+  
+                          {%- unless block.settings.author_avatar == blank and block.settings.author == blank -%}
+                            <div class="testimonial-card__author-container">
+                              {%- if block.settings.author_avatar != blank -%}
+                                <div class="testimonial-card__avatar">
+                                  {{
+                                    block.settings.author_avatar
+                                    | image_url: width: 150
+                                    | image_tag: loading: 'lazy', width: 100
+                                  }}
+                                </div>
+                              {%- endif -%}
+                              {%- if block.settings.author != blank -%}
+                                <p class="testimonial-card__author">
+                                  {{ override_author }}
+                                </p>
+                              {%- endif -%}
+                            </div>
+                          {%- endunless -%}
+                        </div>
+                      </div>
+                    </div>
+                  </li>
+                {%- endfor -%}
+              </ul>
+            </div>
+            <div class='splide__dots-and-arrows'>
+              <ul class="splide__pagination"></ul>
+              <div class="splide__arrows"></div>
+            </div>
+          </div>
+        {% if has_mobile_slider or has_desktop_slider %}
+          </splide-component>
+        {% endif %}
+      </div>
+    </div>
+  {% endif %}
+                                  
+  <style>
+    .multicolumn--{{ section.id }} .multicolumn-card__info {
+        background-color: {{ section.settings.background_color }};
+    }
+    .testimonial-image {
+      max-width: 100%;
+      border-radius: calc(var(--media-radius) - var(--media-border-width));
+    }
+  </style>
+  
+  {% schema %}
+  {
+    "name": "Testimonials",
+    "class": "section",
+    "tag": "section",
+    "disabled_on": {
+      "groups": ["header", "footer"]
+    },
+    "settings": [
+      {
+        "type": "header",
+        "content": "General"
+      },
+      {
+        "type": "text",
+        "id": "title",
+        "default": "Testimonials",
+        "label": "Heading"
+      },
+      {
+        "type": "checkbox",
+        "id": "show_stars",
+        "default": true,
+        "label": "Show stars"
+      },
+      {
+        "type": "color",
+        "id": "stars_color",
+        "label": "Stars color",
+        "default": "#ffd700"
+      },
+      {
+        "type": "color",
+        "id": "background_color",
+        "label": "Stars color",
+        "default": "#f8f8f9"
+      },
+      {
+        "type": "checkbox",
+        "id": "show_quotes",
+        "default": true,
+        "label": "Show quote marks"
+      },
+      {
+        "type": "range",
+        "id": "padding_top",
+        "min": 0,
+        "max": 100,
+        "step": 4,
+        "unit": "px",
+        "label": "t:sections.all.padding.padding_top",
+        "default": 36
+      },
+      {
+        "type": "range",
+        "id": "padding_bottom",
+        "min": 0,
+        "max": 100,
+        "step": 4,
+        "unit": "px",
+        "label": "t:sections.all.padding.padding_bottom",
+        "default": 36
+      }
+    ],
+    "blocks": [
+      {
+        "type": "column",
+        "name": "Testimonial",
+        "settings": [
+          {
+            "type": "header",
+            "content": "Content"
+          },
+          {
+            "type": "text",
+            "id": "title",
+            "default": "Heading",
+            "label": "t:sections.multicolumn.blocks.column.settings.title.label"
+          },
+          {
+            "type": "richtext",
+            "id": "text",
+            "default": "<p>Share positive thoughts and feedback from your customer..</p>",
+            "label": "t:sections.multicolumn.blocks.column.settings.text.label"
+          },
+          {
+            "type": "header",
+            "content": "Image"
+          },
+          {
+            "type": "image_picker",
+            "id": "image",
+            "label": "Image"
+          },
+          {
+            "type": "select",
+            "id": "image_pos",
+            "label": "Image position",
+            "default": "below_description",
+            "options": [
+              {
+                "value": "above_stars",
+                "label": "Above stars"
+              },
+              {
+                "value": "below_description",
+                "label": "Below description"
+              }
+            ]
+          },
+          {
+            "type": "header",
+            "content": "Author"
+          },
+          {
+            "type": "image_picker",
+            "id": "author_avatar",
+            "label": "Author avatar"
+          },
+          {
+            "type": "inline_richtext",
+            "id": "author",
+            "default": "<em><strong>Author</strong></em>",
+            "label": "Author"
+          }
+        ]
+      }
+    ],
+    "presets": [
+      {
+        "name": "Testimonials",
+        "blocks": [
+          {
+            "type": "column"
+          },
+          {
+            "type": "column"
+          },
+          {
+            "type": "column"
+          }
+        ]
+      }
+    ]
+  }
+  {% endschema %}
+  
+{% comment %}
+
+This file has been rewritten to preserve the original behavior.
+
+---
+Changes:
+- from: "{% assign override_title = [title_var] | default: block.settings.title %}"
+  to: "{% assign override_title = self[title_var] | default: block.settings.title
+    %}"
+  position: 28410..28487
+- from: "{% assign override_text = [text_var] | default: block.settings.text %}"
+  to: "{% assign override_text = self[text_var] | default: block.settings.text %}"
+  position: 28506..28580
+- from: "{% assign override_author = [author_var] | default: block.settings.author
+    %}"
+  to: "{% assign override_author = self[author_var] | default: block.settings.author
+    %}"
+  position: 28599..28679
+{% endcomment %}

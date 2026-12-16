@@ -21,9 +21,29 @@ PROMPT:
 ${prompt}"
 
 log="${out_abs:r}.codex.log"
-codex exec --skip-git-repo-check --sandbox workspace-write \
-  -C "${out_abs:h}" "${refs[@]}" -- "$instructions" > "$log" 2>&1
-code=$?
+# Run Codex in an empty temp folder OUTSIDE the repo, so it doesn't read AGENTS.md and
+# start extra work (Hub uploads etc.) after saving. Return as soon as the PNG is written.
+work=$(mktemp -d /tmp/codex-image.XXXXXX)
+tmp_out="$work/${out_abs:t}"
+instructions="${instructions//${out_abs}/${tmp_out}}"
+codex exec --ephemeral --skip-git-repo-check --sandbox workspace-write \
+  -C "$work" "${refs[@]}" -- "$instructions" < /dev/null > "$log" 2>&1 &
+pid=$!
+last=-1; stable=0
+while kill -0 $pid 2>/dev/null; do
+  sleep 2
+  if [[ -s "$tmp_out" ]]; then
+    size=$(stat -f %z "$tmp_out")
+    if [[ $size == $last ]] && sips -g pixelWidth "$tmp_out" >/dev/null 2>&1; then
+      (( stable++ )); (( stable >= 2 )) && { kill $pid 2>/dev/null; break; }
+    else stable=0; fi
+    last=$size
+  fi
+done
+wait $pid 2>/dev/null
+[[ -s "$tmp_out" ]] && mv -f "$tmp_out" "$out_abs"
+rm -rf "$work"
+code=0; [[ -s "$out_abs" ]] || code=1
 
 if [[ $code -eq 0 && -s "$out_abs" ]]; then
   rm -f "$log"

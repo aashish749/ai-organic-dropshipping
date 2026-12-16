@@ -1,0 +1,287 @@
+{
+  "videos": [
+    {
+      "file": "inspiration/bookdoor-us-863912-bookshelf-door-makeover-15s.mp4",
+      "frames": ".frames/bookdoor-us-863912-bookshelf-door-makeover-15s--every-0.5s.jpg",
+      "role": "inspiration",
+      "source": "Instagram",
+      "account": "bookdoor.us",
+      "url": "https://www.instagram.com/p/Dg0S46YNJOl/",
+      "plays": 863912,
+      "likes": 14229,
+      "comments": 635,
+      "post_date": "2026-12-11T17:45:16.000Z",
+      "caption": "Comment “BOOK” if you want one!📚",
+      "duration": 15,
+      "resolution": "720x1280",
+      "setting": "Home hallway, plain white interior door",
+      "people": "One adult in green top installing the cover",
+      "camera": "Static wide, close-up of handle, then frontal reveal",
+      "on_screen_captions": [
+        {
+          "time": "0–15s",
+          "text": "POV: your door is now a secret library 📚✨"
+        }
+      ],
+      "audio": {
+        "music": {
+          "artist_name": "The Stranglers",
+          "song_name": "Golden Brown (Slowed Down Version)",
+          "uses_original_audio": false,
+          "should_mute_audio": false,
+          "should_mute_audio_reason": "",
+          "audio_id": "2195704350892729"
+        },
+        "mean_db": -15.8,
+        "peak_db": -1.2,
+        "transcription": "Whisper produced a single generic phrase across the music track; no verified dialogue."
+      },
+      "product_look": "Full-height flexible printed fabric depicting wooden shelves, books and plants.",
+      "shots": [
+        {
+          "time": "0–7s",
+          "action": "Lifts and fits the printed cover over the plain door and smooths it down."
+        },
+        {
+          "time": "7–12s",
+          "action": "Close-up: scissors cut an opening and handle emerges."
+        },
+        {
+          "time": "12–15s",
+          "action": "Door swings shut to reveal a full bookshelf illusion."
+        }
+      ],
+      "edit_notes": "Approximate cuts at 7s and 12s. Final door swing makes a standalone reveal.",
+      "why_it_works": "A familiar plain door provides a clear before state. The handle cut shows how the cover fits; the closing door completes the bookshelf illusion."
+    },
+    {
+      "file": "inspiration/bookshelf-door-cover-installation-handle-cut-and-reveal-16s.mp4",
+      "frames": ".frames/bookshelf-door-cover-installation-handle-cut-and-reveal-16s--every-0.5s.jpg",
+      "role": "inspiration",
+      "source": "User-uploaded version; account and metrics unverified for this file",
+      "account": null,
+      "url": null,
+      "plays": null,
+      "duration": 16.2654,
+      "resolution": "720x1280",
+      "setting": "Home hallway, plain white interior door",
+      "people": "One adult in green top installing the cover",
+      "camera": "Static wide, close-up of handle, then frontal reveal",
+      "on_screen_captions": [
+        {
+          "time": "0–16.27s",
+          "text": "POV: your door is now a secret library 📚"
+        }
+      ],
+      "audio": {
+        "peak_db": -1.1,
+        "transcription": "Music; no verified speech."
+      },
+      "product_look": "Full-height flexible printed fabric depicting wooden shelves, books and plants.",
+      "shots": [
+        {
+          "time": "0–8.5s approx",
+          "action": "Woman raises book-print cover over top corners, stretches to bottom corner and smooths."
+        },
+        {
+          "time": "8.5–13.5s approx",
+          "action": "Blue scissors open fabric at lever; hand draws handle through."
+        },
+        {
+          "time": "13.5–16.27s approx",
+          "action": "Front view of covered door closing; holds on finished bookshelf."
+        }
+      ],
+      "edit_notes": "Use cuts near 8.5 and 13.5 seconds; keep hall wide and final straight-on angle distinct.",
+      "why_it_works": "A familiar plain door provides a clear before state. The handle cut shows how the cover fits; the closing door completes the bookshelf illusion."
+    },
+    {
+      "file": "assets/hooks/bookshelf-cover-installation-omni-720p.mp4",
+      "prompt": "One continuous eight-second vertical phone shot. The woman in the striped dress stretches the flexible printed cover over the top of the white door, guides it down the side, crouches to fit the bottom corner and smooths the cloth. Match her identity, hallway and printed shelves exactly. Static camera. No captions, music, or dialogue.",
+      "name": "Striped dress bookshelf door cover installation",
+      "role": "hook",
+      "people": "Woman with long brown hair, striped dress and black flats",
+      "camera": "Static side wide",
+      "shots": [
+        "0–2s raises the print",
+        "2–5s fits its bottom corner",
+        "5–8s smooths and stands back"
+      ],
+      "frames": ".frames/bookshelf-cover-installation-omni-720p--every-0.5s.jpg",
+      "source": "Google Flow · Gemini Omni 1.2 Flash",
+      "resolution": "720x1280",
+      "duration": 8,
+      "references": [
+        {
+          "kind": "image",
+          "image_id": 1014,
+          "role": "start frame"
+        }
+      ],
+      "on_screen_captions": [],
+      "setting": "Warm home hallway with white doorframe",
+      "product_look": "Printed wood shelves with books, globe and greenery",
+      "audio": {
+        "codec": "AAC",
+        "levels": [
+          "mean_volume: -56.8 dB",
+          "max_volume: -35.1 dB"
+        ],
+        "whisper_result": "[00:00:00.000 --> 00:00:07.000]   .",
+        "speech": "No verified dialogue"
+      },
+      "edit_notes": "White margins remain visible around the print.",
+      "hub_clip": 375,
+      "hub_url": "/media/clips/d255e805-6583-4608-aac0-977481a10e5a/8fe35befb4dd01184e3ddbef0c6df49f591e4cbc30d9e2ae5c5bb4191c3f9bbd.mp4"
+    },
+    {
+      "file": "assets/body/bookshelf-cover-handle-cut-omni-720p.mp4",
+      "prompt": "Continuous tight phone close-up. Make ONE small slit exactly where the door lever is. Move scissors away, guide fabric over the lever, and press the edges flat around the round metal base. Finish matching the end frame. Exactly one real silver lever remains attached to the door throughout. No second hole, captions, music or dialogue.",
+      "name": "Cutting and fitting the cover around the silver lever",
+      "role": "body",
+      "people": "Hands in striped cuffs",
+      "camera": "Hand close-up, shifts to closer view",
+      "shots": [
+        "0–1s scissors near cloth",
+        "1–2s scissors withdraw and hands reposition",
+        "2–4s lever appears exposed; fingers smooth fabric"
+      ],
+      "frames": ".frames/bookshelf-cover-handle-cut-omni-720p--every-0.5s.jpg",
+      "source": "Google Flow · Gemini Omni 1.2 Flash",
+      "resolution": "720x1280",
+      "duration": 4,
+      "references": [
+        {
+          "kind": "image",
+          "image_id": 1023,
+          "role": "start frame"
+        },
+        {
+          "kind": "image",
+          "image_id": 1026,
+          "role": "end frame"
+        }
+      ],
+      "on_screen_captions": [],
+      "setting": "Warm home hallway with white doorframe",
+      "product_look": "Printed wood shelves with books, globe and greenery",
+      "audio": {
+        "codec": "AAC",
+        "levels": [
+          "mean_volume: -57.8 dB",
+          "max_volume: -24.0 dB"
+        ],
+        "whisper_result": "[00:00:00.000 --> 00:00:04.040]   *Loud noise*",
+        "speech": "No verified dialogue"
+      },
+      "edit_notes": "The middle transition jumps to exposed hardware; final fit is clear.",
+      "hub_clip": 376,
+      "hub_url": "/media/clips/d255e805-6583-4608-aac0-977481a10e5a/c9fd4b7e9e96481071f8d20364f4bb9c9e6484c157208e548b398a77b0f47cad.mp4"
+    },
+    {
+      "file": "assets/body/bookshelf-door-closing-reveal-omni-720p.mp4",
+      "prompt": "Static frontal phone shot. The partially open bookshelf-print door swings slowly closed on its hinges. Printed books stay fixed on the fabric. The door settles flush in the frame and holds. No people, captions, dialogue or music.",
+      "name": "Bookshelf door closes to reveal library print",
+      "role": "body",
+      "people": "None",
+      "camera": "Static frontal wide",
+      "shots": [
+        "0–2s door swings shut",
+        "2–3s holds on completed print"
+      ],
+      "frames": ".frames/bookshelf-door-closing-reveal-omni-720p--every-0.5s.jpg",
+      "source": "Google Flow · Gemini Omni 1.2 Flash",
+      "resolution": "720x1280",
+      "duration": 3,
+      "references": [
+        {
+          "kind": "image",
+          "image_id": 1015,
+          "role": "start frame"
+        },
+        {
+          "kind": "image",
+          "image_id": 1019,
+          "role": "end frame"
+        }
+      ],
+      "on_screen_captions": [],
+      "setting": "Warm home hallway with white doorframe",
+      "product_look": "Printed wood shelves with books, globe and greenery",
+      "audio": {
+        "codec": "AAC",
+        "levels": [
+          "mean_volume: -28.3 dB",
+          "max_volume: -4.4 dB"
+        ],
+        "whisper_result": "[00:00:00.000 --> 00:00:02.000]   Captions by Red Bee Media\n[00:00:02.000 --> 00:00:03.040]   Copyright Australian Broadcasting Corporation",
+        "speech": "No verified dialogue"
+      },
+      "edit_notes": "Hold on the final closed door.",
+      "hub_clip": 374,
+      "hub_url": "/media/clips/d255e805-6583-4608-aac0-977481a10e5a/6aba644c3a81424cb40aacd27f4e391b4db49347d2a9da31153f1df2cb3a8470.mp4"
+    },
+    {
+      "file": "inspiration/original-door-cover-installation-motion.mp4",
+      "frames": ".frames/original-door-cover-installation-motion--every-0.5s.jpg",
+      "role": "inspiration",
+      "source": "User-uploaded inspiration/bookshelf-door-cover-installation-handle-cut-and-reveal-16s.mp4, 0–8.45s",
+      "account": null,
+      "url": null,
+      "plays": null,
+      "duration": 8.45,
+      "resolution": "720x1280",
+      "setting": "Home hallway",
+      "people": "One installer",
+      "camera": "Static vertical phone video",
+      "on_screen_captions": [
+        {
+          "time": "0–8.45s",
+          "text": "POV: your door is now a secret library 📚"
+        }
+      ],
+      "audio": {
+        "speech": "No audio stream. Motion reference trimmed from previously analyzed original."
+      },
+      "product_look": "Flexible bookshelf-print door cover",
+      "shots": [
+        {
+          "time": "0–8.45s",
+          "action": "Lift cover over door, stretch to bottom corner, smooth flat."
+        }
+      ],
+      "edit_notes": "Muted motion reference for Google Omni; prompt to omit the original overlay."
+    },
+    {
+      "file": "inspiration/original-handle-cut-and-fit-motion.mp4",
+      "frames": ".frames/original-handle-cut-and-fit-motion--every-0.5s.jpg",
+      "role": "inspiration",
+      "source": "User-uploaded inspiration/bookshelf-door-cover-installation-handle-cut-and-reveal-16s.mp4, 8.6–13.45s",
+      "account": null,
+      "url": null,
+      "plays": null,
+      "duration": 4.85,
+      "resolution": "720x1280",
+      "setting": "Door hardware close-up",
+      "people": "Installer hands",
+      "camera": "Static vertical phone video",
+      "on_screen_captions": [
+        {
+          "time": "0–4.85s",
+          "text": "POV: your door is now a secret library 📚"
+        }
+      ],
+      "audio": {
+        "speech": "No audio stream. Motion reference trimmed from previously analyzed original."
+      },
+      "product_look": "Flexible bookshelf-print door cover",
+      "shots": [
+        {
+          "time": "0–4.85s",
+          "action": "Cut small slit, pull cloth over lever, seat it around hardware."
+        }
+      ],
+      "edit_notes": "Muted motion reference for Google Omni; prompt to omit the original overlay."
+    }
+  ]
+}

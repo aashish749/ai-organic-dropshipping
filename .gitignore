@@ -24,3 +24,6 @@ __pycache__/
 editing/remotion/node_modules/
 editing/remotion/out/
 editing/remotion/public/
+
+# wrangler cache
+.wrangler/

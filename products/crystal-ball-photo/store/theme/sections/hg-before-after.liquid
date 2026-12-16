@@ -1,0 +1,40 @@
+{%- comment -%} Auralume: photo ↔ crystal ball drag slider (range input over two stacked images; works with mouse, touch, keyboard). {%- endcomment -%}
+{{ 'hg.css' | asset_url | stylesheet_tag }}
+<section class="hg hg-section {{ section.settings.bg }}">
+  <div class="hg-wrap hg-ba">
+    <div class="hg-ba__text">
+      {%- if section.settings.eyebrow != blank -%}<span class="hg-eyebrow">{{ section.settings.eyebrow }}</span>{%- endif -%}
+      <h2>{{ section.settings.heading }}</h2>
+      {%- if section.settings.text != blank -%}<p class="hg-sub">{{ section.settings.text }}</p>{%- endif -%}
+    </div>
+    <div class="hg-ba__frame" data-hg-ba style="--pos:50%">
+      {%- if section.settings.after != blank -%}{{ section.settings.after | image_url: width: 1100 | image_tag: loading: 'lazy', class: 'hg-ba__after', alt: section.settings.after_label, sizes: '(max-width: 899px) 100vw, 560px' }}{%- endif -%}
+      <div class="hg-ba__before">{%- if section.settings.before != blank -%}{{ section.settings.before | image_url: width: 1100 | image_tag: loading: 'lazy', alt: section.settings.before_label, sizes: '(max-width: 899px) 100vw, 560px' }}{%- endif -%}</div>
+      <span class="hg-ba__tag hg-ba__tag--l">{{ section.settings.before_label }}</span>
+      <span class="hg-ba__tag hg-ba__tag--r">{{ section.settings.after_label }}</span>
+      <span class="hg-ba__line" aria-hidden="true"><span class="hg-ba__knob"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 6l-6 6 6 6zM15 6l6 6-6 6z"/></svg></span></span>
+      <input type="range" min="0" max="100" value="50" aria-label="{{ section.settings.before_label }} / {{ section.settings.after_label }}" data-hg-ba-range>
+    </div>
+  </div>
+</section>
+<script>
+(() => { const f = document.querySelector('#shopify-section-{{ section.id }} [data-hg-ba]'); if (!f) return;
+  const r = f.querySelector('[data-hg-ba-range]'); const set = () => f.style.setProperty('--pos', r.value + '%');
+  r.addEventListener('input', set); set();
+  let drag = false; const go = (e) => { const b = f.getBoundingClientRect(); r.value = Math.max(0, Math.min(100, (e.clientX - b.left) / b.width * 100)); set(); };
+  f.addEventListener('pointerdown', (e) => { drag = true; f.setPointerCapture(e.pointerId); go(e); e.preventDefault(); });
+  f.addEventListener('pointermove', (e) => { if (drag) go(e); });
+  ['pointerup', 'pointercancel'].forEach((t) => f.addEventListener(t, () => { drag = false; })); })();
+</script>
+{% schema %}
+{ "name": "HG before / after", "settings": [
+  { "type": "text", "id": "eyebrow", "label": "Eyebrow", "default": "Photo vs. crystal" },
+  { "type": "text", "id": "heading", "label": "Heading", "default": "From your photo to a glowing keepsake" },
+  { "type": "textarea", "id": "text", "label": "Text", "default": "Drag the slider: the photo you send us on the left, the finished crystal ball on the right." },
+  { "type": "image_picker", "id": "before", "label": "Before (photo)" },
+  { "type": "image_picker", "id": "after", "label": "After (crystal ball)" },
+  { "type": "text", "id": "before_label", "label": "Before label", "default": "Your photo" },
+  { "type": "text", "id": "after_label", "label": "After label", "default": "Crystal ball" },
+  { "type": "select", "id": "bg", "label": "Background", "default": "", "options": [ { "value": "", "label": "Cream" }, { "value": "hg-alt", "label": "Sand" } ] } ],
+  "presets": [{ "name": "HG before / after" }] }
+{% endschema %}

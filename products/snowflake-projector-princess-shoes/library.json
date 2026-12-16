@@ -1,0 +1,51 @@
+[
+  {
+    "shortCode": "DgokISUSXfA",
+    "ownerUsername": "thesnowtwirl",
+    "timestamp": "2026-12-07T04:25:10.000Z",
+    "caption": "Comment “FROZEN” if you need one! 🤩❄️ #girlmom #toddlermom #frozen #elsa #disneyprincess",
+    "musicInfo": {
+      "artist_name": "Idina Menzel, Disney",
+      "song_name": "Let It Go (From \"Frozen\"/Soundtrack Version)",
+      "uses_original_audio": false,
+      "should_mute_audio": false,
+      "should_mute_audio_reason": "",
+      "audio_id": "2016858648615117"
+    },
+    "videoPlayCount": 1303692,
+    "likesCount": 23349,
+    "commentsCount": 3892,
+    "videoDuration": 11.701406,
+    "file": "inspiration/thesnowtwirl-1303692-snowflake-projector-princess-shoes-12s.mp4",
+    "frames": ".frames/thesnowtwirl-1303692-snowflake-projector-princess-shoes-12s--every-0.5s.jpg",
+    "role": "inspiration",
+    "source": "Instagram original via Apify",
+    "account": "thesnowtwirl",
+    "url": "https://www.instagram.com/reels/DgokISUSXfA/",
+    "resolution": "720x1280",
+    "setting": "store aisle, tabletop, tile floor, Christmas tree",
+    "people": "adult hands and child",
+    "camera": "handheld product close-ups and low frontal view",
+    "captions": [
+      [
+        "0–~9s",
+        "DO NOT send this to a FROZEN mom... 🫢❄️"
+      ],
+      [
+        "~9–11.7s",
+        "Comment \"FROZEN\" if you need one! 🫢❄️"
+      ]
+    ],
+    "audio": "Let It Go, sung vocals, -17.5 dB mean and -2.1 dB peak. Whisper recognizes the chorus.",
+    "product_look": "clear sparkly strap shoes with icy blue soles; white snowflake beam",
+    "shots": [
+      "0–3.5s select window box from shelf and place in cart",
+      "3.5–5.5s open tissue around pair",
+      "5.5–7.5s shoes project white snowflake on tile",
+      "7.5–9s foot-level close-up of projected pattern",
+      "9–11.7s child walks on carpet"
+    ],
+    "edit_notes": "5.5–7.5s shows the functional difference most clearly.",
+    "why_it_works": "The floor projection provides a visible payoff after the unboxing."
+  }
+]

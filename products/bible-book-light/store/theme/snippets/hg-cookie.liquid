@@ -1,0 +1,29 @@
+{%- comment -%} Own small cookie banner (replaces Shopify's). Shows only where Shopify says consent is required (EU, UK). {%- endcomment -%}
+<div class="hg-cookie" data-hg-cookie hidden role="dialog" aria-live="polite" aria-label="{{ 'hg.cookie_title' | t }}">
+  <p class="hg-cookie__text"><span aria-hidden="true" style="margin-right:6px">🍪</span>{{ 'hg.cookie_text' | t }} <a href="{{ shop.privacy_policy.url }}">{{ 'hg.cookie_more' | t }}</a></p>
+  <div class="hg-cookie__btns">
+    <button type="button" class="button button--secondary hg-cookie__btn" data-consent="0">{{ 'hg.cookie_decline' | t }}</button>
+    <button type="button" class="button button--primary hg-cookie__btn" data-consent="1">{{ 'hg.cookie_accept' | t }}</button>
+  </div>
+</div>
+<script>
+(function () {
+  if (window.Shopify && Shopify.designMode) return;
+  const box = document.querySelector('[data-hg-cookie]'); if (!box) return;
+  const run = () => window.Shopify.loadFeatures([{ name: 'consent-tracking-api', version: '0.1' }], (err) => {
+    if (err) return;
+    const cp = window.Shopify.customerPrivacy;
+    const c = cp.currentVisitorConsent ? cp.currentVisitorConsent() : {};
+    const decided = c && ['yes', 'no'].includes(c.analytics);
+    if (!cp.shouldShowBanner() || decided) return;
+    box.hidden = false; requestAnimationFrame(() => box.classList.add('is-on'));
+    box.addEventListener('click', (e) => {
+      const b = e.target.closest('[data-consent]'); if (!b) return;
+      const ok = b.dataset.consent === '1';
+      cp.setTrackingConsent({ analytics: ok, marketing: ok, preferences: ok, sale_of_data: ok }, () => {});
+      box.classList.remove('is-on'); setTimeout(() => { box.hidden = true; }, 250);
+    });
+  });
+  if (window.Shopify && Shopify.loadFeatures) run(); else window.addEventListener('load', () => window.Shopify && Shopify.loadFeatures && run());
+})();
+</script>

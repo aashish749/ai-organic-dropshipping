@@ -1,0 +1,42 @@
+[
+  {
+    "file": "inspiration/dietfrostco-358935-car-can-cooler-13s.mp4",
+    "frames": ".frames/dietfrostco-358935-car-can-cooler-13s--every-0.5s.jpg",
+    "role": "inspiration",
+    "source": "Instagram via Apify",
+    "account": "dietfrostco",
+    "url": "https://www.instagram.com/p/Dgw6bk9A23P/",
+    "plays": 358935,
+    "likes": 3542,
+    "comments": 1426,
+    "posted": "2026-12-10T10:15:32.000Z",
+    "caption": "Comment “SODA” if you want one! 🥤\n\n#dietcoke #USA #soda #christmas #40s",
+    "music": {
+      "artist_name": "dietfrostco",
+      "song_name": "Original audio",
+      "uses_original_audio": true,
+      "should_mute_audio": false,
+      "should_mute_audio_reason": "",
+      "audio_id": "28949050364796408"
+    },
+    "duration": 13.033334,
+    "resolution": [
+      1170,
+      2080
+    ],
+    "setting": "Holiday tabletop, then car center console",
+    "people": "Hands, then woman in driver seat",
+    "camera": "Overhead then handheld close-ups and wider driver view",
+    "on_screen_captions": "0–13s: DON’T show this to a DIET COKE mom.... 😱❄️ (punctuation approximate)",
+    "audio": "Original Instagram audio restored. Mean -17.2 dB, peak -2.1 dB. Whisper: [00:00:00.000 --> 00:00:13.000]   *music*",
+    "product_look": "Silver Diet Coke themed cup-holder insert, illuminated circular display",
+    "shots": [
+      "0–3.5s ornamented tabletop, roller and hands open silver package",
+      "3.5–6s can lowered into device in console",
+      "6–10.5s frosted-looking cans lifted out",
+      "10.5–13s driver lifts can and drinks"
+    ],
+    "edit_notes": "Cut from unwrap to in-car demo around 3.5s, widen for sip around 10.5s",
+    "why_it_works": "Names a specific gift recipient and follows the unwrap with a visible before-and-after."
+  }
+]

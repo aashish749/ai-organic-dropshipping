@@ -1,0 +1,279 @@
+From 04ee72f7224b2af1335389e8dab67cc618d0c409 Mon Sep 17 00:00:00 2001
+From: Aashish Chalise <aashishchalise01@gmail.com>
+Date: Wed, 9 Dec 2026 12:32:36 +0000
+Subject: [PATCH] Open Academy video submissions to members and show daily
+ watch goals
+
+---
+ src/app/(app)/academy/[itemId]/page.tsx       |  6 ++-
+ src/app/(app)/academy/actions.ts              |  2 +-
+ src/app/(app)/academy/page.tsx                |  3 ++
+ src/components/academy/academy-add.tsx        |  3 +-
+ src/components/academy/academy-board.tsx      | 21 ++++----
+ .../academy/academy-daily-warning.tsx         | 51 +++++++++++++++++++
+ src/components/academy/academy-item-view.tsx  |  4 +-
+ src/components/academy/academy-player.tsx     |  4 +-
+ src/lib/academy.ts                            |  2 +-
+ 9 files changed, 76 insertions(+), 20 deletions(-)
+ create mode 100644 src/components/academy/academy-daily-warning.tsx
+
+diff --git a/src/app/(app)/academy/[itemId]/page.tsx b/src/app/(app)/academy/[itemId]/page.tsx
+index ff66150..21a0b30 100644
+--- a/src/app/(app)/academy/[itemId]/page.tsx
++++ b/src/app/(app)/academy/[itemId]/page.tsx
+@@ -5,6 +5,7 @@ import { connection } from "next/server"
+ 
+ import { AcademyItemView, type PersonRow } from "@/components/academy/academy-item-view"
+ import { AcademyPlayer } from "@/components/academy/academy-player"
++import { AcademyDailyWarning } from "@/components/academy/academy-daily-warning"
+ import { requireUser } from "@/lib/auth"
+ import { academyTeam, allProgress, getAcademyItem, getProgress, itemState } from "@/lib/academy"
+ import { r2GetUrl } from "@/lib/r2"
+@@ -24,7 +25,7 @@ export default async function AcademyItemPage({ params }: PageProps<"/academy/[i
+   if (admin) {
+     const [team, progress] = await Promise.all([academyTeam(), allProgress()])
+     const byUser = new Map(progress.filter((p) => p.itemId === item.id).map((p) => [p.userId, p]))
+-    people = team.map((u) => {
++    people = team.filter((u) => item.kind !== "video" || item.createdBy !== u.id).map((u) => {
+       const p = byUser.get(u.id) ?? null
+       return {
+         id: u.id,
+@@ -45,6 +46,7 @@ export default async function AcademyItemPage({ params }: PageProps<"/academy/[i
+ 
+   return (
+     <div className="mx-auto max-w-5xl pt-6 pb-16">
++      <AcademyDailyWarning userId={me.id} />
+       <Link href="/academy" className="inline-flex items-center gap-1.5 text-sm text-muted-foreground hover:text-foreground">
+         <ArrowLeft className="size-4" /> Academy
+       </Link>
+@@ -60,7 +62,7 @@ export default async function AcademyItemPage({ params }: PageProps<"/academy/[i
+               startAt={mine?.lastPos ?? 0}
+               watched={mine?.watched ?? []}
+               done={!!mine?.completedAt}
+-              track
++              track={item.createdBy !== me.id}
+             />
+           ) : (
+             <div className="grid aspect-video place-items-center rounded-xl border bg-muted text-sm text-muted-foreground">
+diff --git a/src/app/(app)/academy/actions.ts b/src/app/(app)/academy/actions.ts
+index 8a8e5d7..1b73c1f 100644
+--- a/src/app/(app)/academy/actions.ts
++++ b/src/app/(app)/academy/actions.ts
+@@ -32,7 +32,7 @@ function done() {
+  * server copies it into R2 (Apify); once that's done it plays from our copy, so no YouTube ads.
+  */
+ export async function addVideo(_prev: AcademyFormState, form: FormData): Promise<AcademyFormState> {
+-  const me = await requireAdmin()
++  const me = await requireUser()
+   const id = youtubeId(String(form.get("url") ?? ""))
+   if (!id) return { error: "That doesn't look like a YouTube link." }
+   const info = await youtubeInfo(id)
+diff --git a/src/app/(app)/academy/page.tsx b/src/app/(app)/academy/page.tsx
+index b263b18..3686e7b 100644
+--- a/src/app/(app)/academy/page.tsx
++++ b/src/app/(app)/academy/page.tsx
+@@ -1,6 +1,7 @@
+ import { connection } from "next/server"
+ 
+ import { AcademyBoard, type BoardItem, type TeamCell } from "@/components/academy/academy-board"
++import { AcademyDailyWarning } from "@/components/academy/academy-daily-warning"
+ import { requireUser } from "@/lib/auth"
+ import { academyTeam, allProgress, itemState, listAcademy } from "@/lib/academy"
+ 
+@@ -43,6 +44,7 @@ export default async function AcademyPage() {
+     for (const { item } of rows) {
+       if (item.status !== "ready") continue
+       for (const u of team) {
++        if (item.kind === "video" && item.createdBy === u.id) continue
+         const p = byKey.get(`${item.id}:${u.id}`) ?? null
+         cells.push({
+           itemId: item.id,
+@@ -59,6 +61,7 @@ export default async function AcademyPage() {
+   return (
+     <div className="mx-auto max-w-7xl pt-8 pb-16">
+       <h1 className="text-2xl font-semibold tracking-tight">Academy</h1>
++      <AcademyDailyWarning userId={me.id} />
+       <AcademyBoard items={items} admin={admin} team={team} cells={cells} />
+     </div>
+   )
+diff --git a/src/components/academy/academy-add.tsx b/src/components/academy/academy-add.tsx
+index f34076f..89564fe 100644
+--- a/src/components/academy/academy-add.tsx
++++ b/src/components/academy/academy-add.tsx
+@@ -19,8 +19,9 @@ const KINDS: { key: Kind; label: string; icon: typeof PlayCircle }[] = [
+   { key: "file", label: "File", icon: FolderDown },
+ ]
+ 
+-export function AddPanel({ onDone }: { onDone: () => void }) {
++export function AddPanel({ admin, onDone }: { admin: boolean; onDone: () => void }) {
+   const [kind, setKind] = useState<Kind>("video")
++  if (!admin) return <VideoForm onDone={onDone} />
+   return (
+     <div className="mt-4 rounded-xl border bg-card p-4">
+       <div className="flex flex-wrap gap-1.5">
+diff --git a/src/components/academy/academy-board.tsx b/src/components/academy/academy-board.tsx
+index 0e753ed..ede4580 100644
+--- a/src/components/academy/academy-board.tsx
++++ b/src/components/academy/academy-board.tsx
+@@ -100,14 +100,12 @@ export function AcademyBoard({
+             {t.label} {t.n !== undefined && <span className="tabular-nums opacity-70">{t.n}</span>}
+           </button>
+         ))}
+-        {admin && (
+-          <Button size="sm" className="ml-auto" onClick={() => setAdding((v) => !v)}>
+-            <Plus /> Add
+-          </Button>
+-        )}
++        <Button size="sm" className="ml-auto" onClick={() => setAdding((v) => !v)}>
++          <Plus /> {admin ? "Add" : "Add video"}
++        </Button>
+       </div>
+ 
+-      {adding && admin && <AddPanel onDone={() => setAdding(false)} />}
++      {adding && <AddPanel admin={admin} onDone={() => setAdding(false)} />}
+ 
+       {tab === "team" ? (
+         <TeamGrid items={items.filter((i) => i.status === "ready")} team={team} cells={cells} />
+@@ -191,9 +189,9 @@ function VideoCard({ it, admin }: { it: BoardItem; admin: boolean }) {
+           </span>
+         )}
+         {!ready && <DownloadState it={it} />}
+-        {ready && !it.mine && (
++        {ready && !it.mine && it.state !== "done" && (
+           <div className="absolute inset-x-0 bottom-0 h-1 bg-black/30">
+-            <div className={cn("h-full", it.state === "done" ? "bg-emerald-500" : "bg-amber-500")} style={{ width: `${it.state === "done" ? 100 : p}%` }} />
++            <div className="h-full bg-amber-500" style={{ width: `${p}%` }} />
+           </div>
+         )}
+       </div>
+@@ -336,7 +334,7 @@ function TeamGrid({ items, team, cells }: { items: BoardItem[]; team: Member[];
+         </thead>
+         <tbody>
+           {people.map((u) => {
+-            const mine = required.map((it) => byKey.get(`${it.id}:${u.id}`))
++            const mine = required.flatMap((it) => byKey.get(`${it.id}:${u.id}`) ?? [])
+             const done = mine.filter((c) => c?.state === "done").length
+             const late = mine.some((c) => c?.state === "overdue")
+             return (
+@@ -348,12 +346,13 @@ function TeamGrid({ items, team, cells }: { items: BoardItem[]; team: Member[];
+                   </div>
+                 </td>
+                 <td className="px-3 py-3 whitespace-nowrap">
+-                  <span className={cn("font-medium tabular-nums", late ? "text-rose-600" : done === required.length ? "text-emerald-600" : "")}>
+-                    {done} / {required.length}
++                  <span className={cn("font-medium tabular-nums", late ? "text-rose-600" : done === mine.length ? "text-emerald-600" : "")}>
++                    {done} / {mine.length}
+                   </span>
+                 </td>
+                 {shown.map((it) => {
+                   const c = byKey.get(`${it.id}:${u.id}`)
++                  if (!c) return <td key={it.id} className="px-3 py-3 text-muted-foreground">Added it</td>
+                   const s = STATE_STYLE[c?.state ?? (it.required ? "todo" : "optional")]
+                   const p = it.kind === "video" && it.durationSec ? Math.min(100, Math.round(((c?.watchedSec ?? 0) / it.durationSec) * 100)) : null
+                   return (
+diff --git a/src/components/academy/academy-daily-warning.tsx b/src/components/academy/academy-daily-warning.tsx
+new file mode 100644
+index 0000000..46988c1
+--- /dev/null
++++ b/src/components/academy/academy-daily-warning.tsx
+@@ -0,0 +1,51 @@
++import { createHash } from "node:crypto"
++import { and, desc, eq, sql } from "drizzle-orm"
++
++import { db } from "@/db"
++import { academyItems, academyProgress, users } from "@/db/schema"
++import { TIME_ZONE, todayISO } from "@/lib/ops-dates"
++
++const goal = 3
++const reminders = [
++  "Your daily watch goal is still open.",
++  "The team is counting on you to finish today’s videos.",
++  "You still owe yourself some time in the Academy today.",
++  "Don’t leave today’s learning for tomorrow.",
++  "Your share of today’s Academy work is unfinished.",
++  "Make time for the next video before the day gets away from you.",
++  "There’s still a gap between your watch count and today’s goal.",
++  "Your next video will bring you closer to today’s target.",
++  "Keep your commitment to the team today.",
++  "Set aside time to finish your daily three.",
++  "Today’s watch list still needs your attention.",
++  "Pick up where you left off and finish today’s goal.",
++]
++
++export async function AcademyDailyWarning({ userId }: { userId: string }) {
++  const day = todayISO()
++  const count = sql<number>`count(*)::int`
++  const totals = await db.select({ id: users.id, name: users.name, count })
++    .from(academyProgress)
++    .innerJoin(academyItems, eq(academyItems.id, academyProgress.itemId))
++    .innerJoin(users, eq(users.id, academyProgress.userId))
++    .where(and(
++      eq(users.active, true),
++      eq(academyItems.kind, "video"),
++      sql`${academyItems.createdBy} is distinct from ${users.id}`,
++      sql`(${academyProgress.completedAt} at time zone ${TIME_ZONE})::date = ${day}::date`,
++    ))
++    .groupBy(users.id, users.name)
++    .orderBy(desc(count), users.name, users.id)
++
++  const watched = totals.find((row) => row.id === userId)?.count ?? 0
++  if (watched >= goal) return null
++  const ahead = totals.find((row) => row.id !== userId && row.count > watched)
++  const index = createHash("sha256").update(day + userId).digest().readUInt32BE() % reminders.length
++
++  return (
++    <aside aria-label="Daily Academy goal" className="my-4 rounded-lg border border-red-300 bg-red-50 px-4 py-3 text-sm text-red-900 dark:border-red-800 dark:bg-red-950 dark:text-red-100">
++      <strong>{watched} of {goal} videos completed today.</strong>{" "}{reminders[index]}
++      {ahead && <span> {ahead.name} has already finished {ahead.count} {ahead.count === 1 ? "video" : "videos"} today.</span>}
++    </aside>
++  )
++}
+diff --git a/src/components/academy/academy-item-view.tsx b/src/components/academy/academy-item-view.tsx
+index 58cd693..e3999bf 100644
+--- a/src/components/academy/academy-item-view.tsx
++++ b/src/components/academy/academy-item-view.tsx
+@@ -263,10 +263,10 @@ export function AcademyItemView({
+                     <span className={cn("size-2.5 rounded-full", s.dot)} />
+                     {s.label}
+                   </span>
+-                  {share !== null && (
++                  {share !== null && p.state !== "done" && (
+                     <div className="flex min-w-48 flex-1 items-center gap-2">
+                       <div className="h-1.5 flex-1 overflow-hidden rounded-full bg-muted">
+-                        <div className={cn("h-full", p.state === "done" ? "bg-emerald-500" : "bg-amber-500")} style={{ width: `${share}%` }} />
++                        <div className="h-full bg-amber-500" style={{ width: `${share}%` }} />
+                       </div>
+                       <span className="w-24 text-right text-xs tabular-nums text-muted-foreground">
+                         {share}% · {fmtDur(p.watchedSec)}
+diff --git a/src/components/academy/academy-player.tsx b/src/components/academy/academy-player.tsx
+index 6b0679b..e3ed5bb 100644
+--- a/src/components/academy/academy-player.tsx
++++ b/src/components/academy/academy-player.tsx
+@@ -708,9 +708,9 @@ export function AcademyPlayer({
+               You&apos;ve watched <span className="tabular-nums">{Math.round(share * 100)}%</span>
+             </span>
+           )}
+-          <div className="h-2 min-w-40 flex-1 overflow-hidden rounded-full bg-muted">
++          {!done && <div className="h-2 min-w-40 flex-1 overflow-hidden rounded-full bg-muted">
+             <div className={cn("h-full rounded-full transition-[width]", done || share >= DONE_SHARE ? "bg-emerald-500" : "bg-amber-500")} style={{ width: `${share * 100}%` }} />
+-          </div>
++          </div>}
+         </div>
+       )}
+     </div>
+diff --git a/src/lib/academy.ts b/src/lib/academy.ts
+index 8174ba4..84141d6 100644
+--- a/src/lib/academy.ts
++++ b/src/lib/academy.ts
+@@ -179,7 +179,7 @@ export async function recordWatch(userId: string, itemId: string, input: { range
+     .values({ itemId, userId, watched, watchedSec, lastPos, maxRate: rate, openedAt: now, completedAt: done ? now : null })
+     .onConflictDoUpdate({
+       target: [academyProgress.itemId, academyProgress.userId],
+-      set: { watched, watchedSec, lastPos, maxRate: rate, completedAt: prev?.completedAt ?? (done ? now : null), updatedAt: now },
++      set: { watched, watchedSec, lastPos, maxRate: rate, completedAt: sql`coalesce(${academyProgress.completedAt}, excluded.completed_at)`, updatedAt: now },
+     })
+   if (done && !prev?.completedAt) await notifyLive()
+   return { watchedSec, done: done || !!prev?.completedAt }
+-- 
+2.56.1
+

@@ -1,0 +1,746 @@
+[
+ {
+  "file": "assets/hooks/green-monster-converse-box-unboxing-tissue-reveal-wan3-topaz-1080p-10s.mp4",
+  "raw_file": "assets/hooks/green-monster-converse-box-unboxing-tissue-reveal-wan3-480p-10s.mp4",
+  "frames": ".frames/green-monster-converse-box-unboxing-tissue-reveal-wan3-480p-10s--every-0.5s.jpg",
+  "hub_clip": 449,
+  "role": "hook",
+  "source": "generated: Wan 3.0 480p 10s start+end frame (job 83aad103), Topaz Proteus 1080x1920",
+  "remake_of": "Monster x GTA6 clip 439 (same recipe, only the shoes swapped)",
+  "duration": 10.08,
+  "resolution": "1080x1920 (raw 480x854)",
+  "setting": "top-down, beige table, silver baroque Converse x Monster box, keyrings + pen left, upright black Monster can top right",
+  "people": "one hand, neon green nails, black sleeve",
+  "camera": "top-down phone, slight push-in at end",
+  "captions": "none",
+  "audio": "lid + tissue rustle only, no voice, no music (mean -29 dB)",
+  "product_look": "Green Monster design: black filigree upper, lime claw + MONSTER ENERGY, black laces/tongue/toe cap, black sole with white stripe",
+  "shots": [
+   {
+    "t": "0.0-1.5s",
+    "what": "hand rests/taps on closed lid"
+   },
+   {
+    "t": "1.5-2.5s",
+    "what": "lid lifted off to top right, tissue covers shoes"
+   },
+   {
+    "t": "2.5-5.0s",
+    "what": "hand pats tissue, folds flap right"
+   },
+   {
+    "t": "5.0-6.0s",
+    "what": "last tissue pulled away left, shoes revealed"
+   },
+   {
+    "t": "6.0-10.0s",
+    "what": "hand leaves, hold on the pair in the box"
+   }
+  ],
+  "edit_notes": "one continuous shot; reveal lands ~5.5s; no ghosting at 8fps check",
+  "model": "wan3_0 480p 10s",
+  "references": [
+   "img 1485 start frame (closed box, from Monster x GTA6)",
+   "img 1524 end frame (Green Monster reveal)"
+  ],
+  "prompt_source": "Hub clip 449 prompt (exact)",
+  "credits": 7.5,
+  "images": [
+   {
+    "hub_image": 1523,
+    "file": "assets/images/green-monster-unboxing-reveal-end-frame-v1.png",
+    "note": "variant, not used"
+   },
+   {
+    "hub_image": 1524,
+    "file": "assets/images/green-monster-unboxing-reveal-end-frame-v2.png",
+    "note": "used as end frame",
+    "references": [
+     "img 1455",
+     "Details photo 1"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "inspiration/vampirekicksofficial-707k-tvd-custom-shoes-reel-12s.mp4",
+  "frames": ".frames/vampirekicksofficial-707k-tvd-custom-shoes-reel-12s--every-0.5s.jpg",
+  "role": "inspiration",
+  "source": "Apify instagram-scraper (backup key)",
+  "account": "vampirekicksofficial",
+  "url": "https://www.instagram.com/reels/DgCJYlQp8TV/",
+  "plays": 707329,
+  "likes": 50525,
+  "comments": 296,
+  "posted": "2026-11-22",
+  "caption": "Comment “TVD” if you need one! 🧛  #thevampirediaries",
+  "music": "Lana Del Rey - Salvatore",
+  "duration": 11.68,
+  "resolution": "720x1280",
+  "setting": "dark gothic Vampire Diaries themed room: candles, roses, books, Persian rug",
+  "people": "man's foot in white sock (concept); woman's hands, black nails, rings, lace sleeves",
+  "camera": "handheld phone, floor-level then top-down then close-ups",
+  "captions": [
+   {
+    "t": "0.0-4.0s",
+    "text": "The concept 🤮"
+   },
+   {
+    "t": "4.0-6.5s",
+    "text": "Vs..."
+   },
+   {
+    "t": "6.5-11.7s",
+    "text": "The design 😍"
+   }
+  ],
+  "audio": "music only (Salvatore), no voice, mean -17 dB",
+  "product_look": "custom AF1-style burgundy velvet + black leather, silver swoosh, 'Mystic Falls' script, gem charm",
+  "shots": [
+   {
+    "t": "0.0-2.5s",
+    "what": "foot in white sock in a cardboard DIY sneaker mock-up"
+   },
+   {
+    "t": "2.5-4.0s",
+    "what": "foot stomps, cardboard shoe breaks flat"
+   },
+   {
+    "t": "4.0-5.0s",
+    "what": "top-down themed shoebox held by hands"
+   },
+   {
+    "t": "5.0-6.0s",
+    "what": "side view box, hand on lid opens it"
+   },
+   {
+    "t": "6.0-6.5s",
+    "what": "open box, tissue pulled, pair revealed"
+   },
+   {
+    "t": "6.5-7.5s",
+    "what": "shoe lifted out of the box"
+   },
+   {
+    "t": "7.5-8.5s",
+    "what": "close-up logo/script detail"
+   },
+   {
+    "t": "8.5-9.5s",
+    "what": "close-up laces + charm in hand"
+   },
+   {
+    "t": "9.5-11.7s",
+    "what": "shoe held up in side profile in themed room"
+   }
+  ],
+  "edit_notes": "fast cuts ~0.5-1s after the concept; concept-vs-design contrast is the hook",
+  "why_it_works": "ugly cardboard 'concept' vs a premium themed reveal = instant contrast + fandom theme; comment-bait CTA",
+  "our_images": "img 1525-1540 (Green Monster version, 8 shots x 2 variants)"
+ },
+ {
+  "file": "assets/hooks/tvd-01-cardboard-monster-shoe-stomp-wan3-topaz-1080p-4s.mp4",
+  "raw_file": "assets/hooks/tvd-01-cardboard-monster-shoe-stomp-wan3-480p-4s.mp4",
+  "frames": ".frames/tvd-01-cardboard-monster-shoe-stomp-wan3-480p-4s--every-0.125s.jpg",
+  "hub_clip": 450,
+  "role": "hook",
+  "source": "generated: Wan 3.0 480p 4s (job 706d770a), Topaz Proteus 1080x1920",
+  "concept": "vampirekicksofficial TVD concept-vs-design reel (DgCJYlQp8TV)",
+  "duration": 4.06,
+  "resolution": "1080x1920 (raw 480x854)",
+  "shots": [
+   {
+    "t": "0.0-4.06s",
+    "what": "foot in white sock inside cardboard Monster high-top, lifts and stomps, cardboard flat"
+   }
+  ],
+  "audio": "natural action sound only, no music asked",
+  "edit_notes": "cardboard snaps flat instantly at ~2.3s (no tearing in between); usable as the 'concept' hook",
+  "model": "wan3_0 480p 4s",
+  "references": [
+   "img 1526 start",
+   "img 1541 end"
+  ],
+  "prompt": "Low floor-level phone shot, static. 0.0-1.5s: the man's foot in a white crew sock sits inside the homemade cardboard Monster high-top on the black rug, he wiggles it slightly. 1.5-3.0s: he stomps down hard; the cardboard shoe collapses and splits flat, torn brown cardboard pieces with black marker paint and the hand-drawn lime claw spread on the rug, laces fall loose. 3.0-4.0s: the socked foot stands still on the flat broken cardboard. Ends exactly on the end frame. Sound: cardboard crunch and tear. Raw vertical 9:16 smartphone footage filmed on an iPhone by an ordinary person, everything sharp, ordinary room light only, slight phone compression. LOCK: room, lighting, props and the shoe/box design stay identical; only the described motion happens. No text, no captions, no logos changing, no warping, no morphing, no extra fingers, no scene cuts, no slow motion. AUDIO: only natural action sounds, no voice, no background music, no soundtrack.",
+  "credits": 3
+ },
+ {
+  "file": "assets/body/tvd-03-monster-shoebox-top-down-hands-wan3-topaz-1080p-2s.mp4",
+  "raw_file": "assets/body/tvd-03-monster-shoebox-top-down-hands-wan3-480p-2s.mp4",
+  "frames": ".frames/tvd-03-monster-shoebox-top-down-hands-wan3-480p-2s--every-0.125s.jpg",
+  "hub_clip": 451,
+  "role": "body",
+  "source": "generated: Wan 3.0 480p 2s (job f6d97f57), Topaz Proteus 1080x1920",
+  "concept": "vampirekicksofficial TVD concept-vs-design reel (DgCJYlQp8TV)",
+  "duration": 2.02,
+  "resolution": "1080x1920 (raw 480x854)",
+  "shots": [
+   {
+    "t": "0.0-2.02s",
+    "what": "top-down black Monster shoebox, hands tap lid"
+   }
+  ],
+  "audio": "natural action sound only, no music asked",
+  "edit_notes": "use 0-1.0s only; after that box slides off the bottom of frame and hands vanish",
+  "model": "wan3_0 480p 2s",
+  "references": [
+   "img 1530 start"
+  ],
+  "prompt": "Top-down phone shot, nearly static. 0.0-2.0s: two hands with black nails and silver rings hold the sides of the closed black Monster Energy shoe box on the desk, the fingers tap the lid once and slide it a little toward the camera. Monster cans and controller stay still. Sound: soft cardboard taps. Raw vertical 9:16 smartphone footage filmed on an iPhone by an ordinary person, everything sharp, ordinary room light only, slight phone compression. LOCK: room, lighting, props and the shoe/box design stay identical; only the described motion happens. No text, no captions, no logos changing, no warping, no morphing, no extra fingers, no scene cuts, no slow motion. AUDIO: only natural action sounds, no voice, no background music, no soundtrack.",
+  "credits": 1.5
+ },
+ {
+  "file": "assets/body/tvd-04-monster-shoebox-side-lid-lift-wan3-topaz-1080p-2s.mp4",
+  "raw_file": "assets/body/tvd-04-monster-shoebox-side-lid-lift-wan3-480p-2s.mp4",
+  "frames": ".frames/tvd-04-monster-shoebox-side-lid-lift-wan3-480p-2s--every-0.125s.jpg",
+  "hub_clip": 452,
+  "role": "body",
+  "source": "generated: Wan 3.0 480p 2s (job dc3aaeaf), Topaz Proteus 1080x1920",
+  "concept": "vampirekicksofficial TVD concept-vs-design reel (DgCJYlQp8TV)",
+  "duration": 2.02,
+  "resolution": "1080x1920 (raw 480x854)",
+  "shots": [
+   {
+    "t": "0.0-2.02s",
+    "what": "side view box, hand lifts lid"
+   }
+  ],
+  "audio": "natural action sound only, no music asked",
+  "edit_notes": "use 0-1.0s; lid then turns into a big brown cardboard flap covering the shot",
+  "model": "wan3_0 480p 2s",
+  "references": [
+   "img 1532 start"
+  ],
+  "prompt": "Side phone shot, static. 0.0-2.0s: the hand with black nails resting on the lid of the black Monster shoe box lifts the lid straight up and slightly back, the dark inside of the box becomes visible. The box base does not move. Sound: lid lifting off. Raw vertical 9:16 smartphone footage filmed on an iPhone by an ordinary person, everything sharp, ordinary room light only, slight phone compression. LOCK: room, lighting, props and the shoe/box design stay identical; only the described motion happens. No text, no captions, no logos changing, no warping, no morphing, no extra fingers, no scene cuts, no slow motion. AUDIO: only natural action sounds, no voice, no background music, no soundtrack.",
+  "credits": 1.5
+ },
+ {
+  "file": "assets/body/tvd-05-open-box-tissue-reveal-pair-wan3-topaz-1080p-3s.mp4",
+  "raw_file": "assets/body/tvd-05-open-box-tissue-reveal-pair-wan3-480p-3s.mp4",
+  "frames": ".frames/tvd-05-open-box-tissue-reveal-pair-wan3-480p-3s--every-0.125s.jpg",
+  "hub_clip": 453,
+  "role": "body",
+  "source": "generated: Wan 3.0 480p 3s (job 3cac246c), Topaz Proteus 1080x1920",
+  "concept": "vampirekicksofficial TVD concept-vs-design reel (DgCJYlQp8TV)",
+  "duration": 3.02,
+  "resolution": "1080x1920 (raw 480x854)",
+  "shots": [
+   {
+    "t": "0.0-3.02s",
+    "what": "open box, tissue pulled, pair inside"
+   }
+  ],
+  "audio": "natural action sound only, no music asked",
+  "edit_notes": "use 0-1.6s; a third hand appears from the right after ~1.7s",
+  "model": "wan3_0 480p 3s",
+  "references": [
+   "img 1533 start"
+  ],
+  "prompt": "Phone looking down into the open black shoe box, slight handheld shake. 0.0-1.5s: the hands pull the black tissue paper further aside to the left and right, the pair of Green Monster high-tops lies still inside, claw logos and MONSTER ENERGY text clearly visible. 1.5-3.0s: the right hand reaches in and lightly touches the top shoe's collar. Shoes keep their exact shape and print. Sound: tissue paper rustle. Raw vertical 9:16 smartphone footage filmed on an iPhone by an ordinary person, everything sharp, ordinary room light only, slight phone compression. LOCK: room, lighting, props and the shoe/box design stay identical; only the described motion happens. No text, no captions, no logos changing, no warping, no morphing, no extra fingers, no scene cuts, no slow motion. AUDIO: only natural action sounds, no voice, no background music, no soundtrack.",
+  "credits": 2.25
+ },
+ {
+  "file": "assets/body/tvd-06-claw-logo-close-up-slide-wan3-topaz-1080p-2s.mp4",
+  "raw_file": "assets/body/tvd-06-claw-logo-close-up-slide-wan3-480p-2s.mp4",
+  "frames": ".frames/tvd-06-claw-logo-close-up-slide-wan3-480p-2s--every-0.125s.jpg",
+  "hub_clip": 454,
+  "role": "body",
+  "source": "generated: Wan 3.0 480p 2s (job ec6a051d), Topaz Proteus 1080x1920",
+  "concept": "vampirekicksofficial TVD concept-vs-design reel (DgCJYlQp8TV)",
+  "duration": 2.02,
+  "resolution": "1080x1920 (raw 480x854)",
+  "shots": [
+   {
+    "t": "0.0-2.02s",
+    "what": "claw + MONSTER ENERGY close-up, slow slide"
+   }
+  ],
+  "audio": "natural action sound only, no music asked",
+  "edit_notes": "clean, whole clip usable",
+  "model": "wan3_0 480p 2s",
+  "references": [
+   "img 1536 start"
+  ],
+  "prompt": "Extreme close-up of the shoe's outer side with the lime claw and MONSTER ENERGY text. 0.0-2.0s: the phone slowly slides sideways along the shoe from the claw toward the laces, subtle natural hand shake. The print, filigree and text stay crisp and unchanged. Sound: quiet room. Raw vertical 9:16 smartphone footage filmed on an iPhone by an ordinary person, everything sharp, ordinary room light only, slight phone compression. LOCK: room, lighting, props and the shoe/box design stay identical; only the described motion happens. No text, no captions, no logos changing, no warping, no morphing, no extra fingers, no scene cuts, no slow motion. AUDIO: only natural action sounds, no voice, no background music, no soundtrack.",
+  "credits": 1.5
+ },
+ {
+  "file": "assets/body/tvd-07-laces-toe-close-up-tilt-wan3-topaz-1080p-2s.mp4",
+  "raw_file": "assets/body/tvd-07-laces-toe-close-up-tilt-wan3-480p-2s.mp4",
+  "frames": ".frames/tvd-07-laces-toe-close-up-tilt-wan3-480p-2s--every-0.125s.jpg",
+  "hub_clip": 455,
+  "role": "body",
+  "source": "generated: Wan 3.0 480p 2s (job 048f9bed), Topaz Proteus 1080x1920",
+  "concept": "vampirekicksofficial TVD concept-vs-design reel (DgCJYlQp8TV)",
+  "duration": 2.02,
+  "resolution": "1080x1920 (raw 480x854)",
+  "shots": [
+   {
+    "t": "0.0-2.02s",
+    "what": "shoe in hand, laces/toe close-up, tilt"
+   }
+  ],
+  "audio": "natural action sound only, no music asked",
+  "edit_notes": "use 0-1.0s; later the toe turns to camera and shows an extra claw on the toe bumper (not on product)",
+  "model": "wan3_0 480p 2s",
+  "references": [
+   "img 1538 start"
+  ],
+  "prompt": "Close-up of the shoe held in a hand with black nails, looking down on the black laces, silver eyelets and black toe cap. 0.0-2.0s: the hand slowly tilts the shoe a little toward the camera so the toe cap and the lime claw scratches near the toe come into better view. Laces and print stay unchanged. Sound: quiet room. Raw vertical 9:16 smartphone footage filmed on an iPhone by an ordinary person, everything sharp, ordinary room light only, slight phone compression. LOCK: room, lighting, props and the shoe/box design stay identical; only the described motion happens. No text, no captions, no logos changing, no warping, no morphing, no extra fingers, no scene cuts, no slow motion. AUDIO: only natural action sounds, no voice, no background music, no soundtrack.",
+  "credits": 1.5
+ },
+ {
+  "file": "assets/body/tvd-08-shoe-held-up-gamer-room-turn-wan3-topaz-1080p-3s.mp4",
+  "raw_file": "assets/body/tvd-08-shoe-held-up-gamer-room-turn-wan3-480p-3s.mp4",
+  "frames": ".frames/tvd-08-shoe-held-up-gamer-room-turn-wan3-480p-3s--every-0.125s.jpg",
+  "hub_clip": 456,
+  "role": "body",
+  "source": "generated: Wan 3.0 480p 3s (job 362e1020), Topaz Proteus 1080x1920",
+  "concept": "vampirekicksofficial TVD concept-vs-design reel (DgCJYlQp8TV)",
+  "duration": 3.02,
+  "resolution": "1080x1920 (raw 480x854)",
+  "shots": [
+   {
+    "t": "0.0-3.02s",
+    "what": "shoe held up side profile in gamer room, slight turn"
+   }
+  ],
+  "audio": "natural action sound only, no music asked",
+  "edit_notes": "start and end side-profile fine; mid turn shows toe-on view (check claw on toe), cut around it",
+  "model": "wan3_0 480p 3s",
+  "references": [
+   "img 1540 start"
+  ],
+  "prompt": "Handheld phone shot in the dark gamer room. 0.0-3.0s: the hand with black nails and black lace sleeve holds the single Green Monster high-top up in side profile and slowly turns it a few degrees left then back, showing the big lime claw and MONSTER ENERGY, the lime LED shelves and Monster cans behind stay still. Shoe shape and print stay exactly the same. Sound: quiet room. Raw vertical 9:16 smartphone footage filmed on an iPhone by an ordinary person, everything sharp, ordinary room light only, slight phone compression. LOCK: room, lighting, props and the shoe/box design stay identical; only the described motion happens. No text, no captions, no logos changing, no warping, no morphing, no extra fingers, no scene cuts, no slow motion. AUDIO: only natural action sounds, no voice, no background music, no soundtrack.",
+  "credits": 2.25
+ },
+ {
+  "file": "assets/hooks/tvd-full-remake-copied-motion-wan3-topaz-1080p-12s.mp4",
+  "raw_file": "assets/hooks/tvd-full-remake-copied-motion-wan3-480p-12s.mp4",
+  "frames": ".frames/tvd-full-remake-copied-motion-wan3-480p-12s--every-0.25s.jpg",
+  "hub_clip": 457,
+  "role": "hook",
+  "source": "generated: Wan 3.0 480p 12s, muted competitor reel as video_references + 9 image_references (job 8090c375), Topaz Proteus 1080x1920",
+  "concept": "vampirekicksofficial TVD reel DgCJYlQp8TV",
+  "duration": 12.03,
+  "resolution": "1080x1920 (raw 480x854)",
+  "audio": "ASMR action sounds, mean -30 dB, no music",
+  "captions": "LEAKED from reference: 'The concept 🤮' 0-4.0s, 'Vs...' 4.0-5.5s",
+  "shots": [
+   {
+    "t": "0.0-4.0s",
+    "what": "cardboard shoe stomp - LEAKED competitor burgundy cardboard AF1 with Nike swoosh + red laces; room is ours"
+   },
+   {
+    "t": "4.0-5.5s",
+    "what": "top-down Monster box, hands slide in (ours, but 'Vs...' caption burned in)"
+   },
+   {
+    "t": "5.5-6.4s",
+    "what": "side box, lid lifted off (clean)"
+   },
+   {
+    "t": "6.4-7.0s",
+    "what": "open box, tissue, pair (top shoe's text mirrored/upside down)"
+   },
+   {
+    "t": "7.0-7.75s",
+    "what": "hand lifts shoe out of box (clean)"
+   },
+   {
+    "t": "7.75-8.75s",
+    "what": "claw close-up (clean)"
+   },
+   {
+    "t": "8.75-9.75s",
+    "what": "laces close-up - LEAKED red gem charm on the laces"
+   },
+   {
+    "t": "9.75-12.0s",
+    "what": "shoe held up, turns to heel (clean)"
+   }
+  ],
+  "edit_notes": "motion copied 1:1 incl. cuts. Clean: 5.5-6.4, 7.0-8.75, 9.75-12.0. Swap 0-4.0 with clip 450, 4.0-5.5 with clip 451 0-1.0s, 8.75-9.75 with clip 455 0-1.0s.",
+  "model": "wan3_0 480p 12s",
+  "references": [
+   "competitor reel muted (video ref)",
+   "img 1526",
+   "img 1541",
+   "img 1530",
+   "img 1532",
+   "img 1533",
+   "img 1536",
+   "img 1538",
+   "img 1540",
+   "Details photo 1"
+  ],
+  "prompt": "CONTEXT: Cardboard concept vs real shoe. Copy ONLY motion, camera moves and cut timing of the VIDEO. Sets, props, box and shoe come from the IMAGES. PRODUCT = IMAGE 9 exactly (black canvas high-top, grey filigree, lime claw + MONSTER ENERGY, lime collar band, black laces + tongue + toe cap, black sole, one white stripe).\nSETTING: gamer room exactly as in the images.\nCAMERA: handheld phone, angles and hard cuts as in the VIDEO.\nTIMELINE (12 s):\n0.0-2.5s: IMAGE 1. Socked foot inside the cardboard Monster shoe, small wiggle.\n2.5-4.0s: foot stomps, cardboard bursts flat, ends on IMAGE 2.\n4.0-5.5s: IMAGE 3. Top-down black Monster box, two hands slide in and rest on the lid.\n5.5-6.4s: IMAGE 4. Side view, hand lifts the lid off.\n6.4-7.0s: IMAGE 5. Open box, tissue pulled back, pair inside.\n7.0-7.8s: hand lifts one shoe (IMAGE 9) out of the box.\n7.8-8.8s: IMAGE 6. Claw logo close-up, slow slide.\n8.8-9.8s: IMAGE 7. Laces/toe close-up in the hand.\n9.8-12.0s: IMAGE 8. Shoe held up side-on, slowly turns to show the heel tab claw.\nAUDIO: cardboard crunch, box lid, tissue rustle. No voice. No music.\nAVOID (likely AI mistakes): any Nike swoosh, \"Vampire Diaries\", \"Mystic Falls\", burgundy velvet, red satin laces, charms, candles, the reference room or its captions; extra hands or a third hand; box sliding out of frame; lid turning into a cardboard flap; claw logo on the toe cap or sole; shoe changing shape, colour or print; crumpled or soft shoe; cardboard reappearing after the stomp.\nSTYLE: Raw vertical 9:16 smartphone footage, filmed on an iPhone 14 rear camera by an ordinary person and posted to TikTok. Everything in the frame is in sharp focus, foreground and background equally sharp. Ordinary existing light of the location only. Slight phone compression, natural imperfect exposure, true-to-life colors.\nLOCK: Environment, lighting, clothing, props and the product design stay identical for the whole clip. Only the motion described in the timeline happens; nothing else moves or changes.\nNEGATIVES: no depth of field, no background blur, no bokeh, no cinematic look, no studio or professional lighting, no color grading, no film grain, no DSLR look, no wide-angle or fisheye distortion, no slow motion, no text, captions, logos-as-overlay or watermarks, no warping, no morphing, no extra or malformed fingers, no changes to the product's shape, colors, label or packaging, no extra people entering frame unless specified.",
+  "credits": 18
+ },
+ {
+  "file": "inspiration/monstersneaks-375k-dc-skaters-321-countdown-jump-reveal-13s.mp4",
+  "frames": ".frames/monstersneaks-375k-dc-skaters-321-countdown-jump-reveal-13s--every-0.5s.jpg",
+  "role": "inspiration",
+  "source": "instagram",
+  "account": "monstersneaks",
+  "url": "https://www.instagram.com/reel/Dg587oQse_Q/",
+  "plays": 374860,
+  "likes": 11095,
+  "comments": 306,
+  "posted": "2026-12-13",
+  "post_caption": "Link in bio to get yours! ⚡️💚 #monsterenergy #skate #monster",
+  "music": "Linkin Park - In the End (from ~4.0s)",
+  "duration": 13.2,
+  "resolution": "720x1280",
+  "setting": "0-4.9s DC store front (black facade, glowing DC logo, nested lime neon door frames), overcast, concrete sidewalk, big crowd; 4.9-13.2s wet black asphalt with autumn oak leaves, chain-link fence, STOP sign",
+  "people": "two ~20yo skater guys, long hair, backwards black caps, black short-sleeve work shirts with Monster patch, black pants; crowd of young men in black; later legs only in black baggy pants",
+  "camera": "handheld phone chest height slight low angle (hook); POV top-down (unboxing); ground-level low angle (feet)",
+  "captions": [
+   {
+    "text": "Send this to someone who'd wear these ⚡💚",
+    "start": 0.0,
+    "end": 13.2,
+    "position": "top third"
+   }
+  ],
+  "audio": "0.04-2.0s both guys shout 'Three, two, one!' facing each other over the banner, hyped; 2.0-3.7s 'Let's see how it's going, Sean!' (shouted); ~4.0s on: Linkin Park 'In the End' chorus + crowd cheer",
+  "product_look": "Monster x DC Court Graffik-style skate shoe: black nubuck, lime Monster claw, DC logo, LIME sole; matte black box with Monster wordmark, kraft inside, white tissue",
+  "shots": [
+   "0.0-3.5s two guys hold black banner (DC logo + Monster claw, green filigree, lime border) on a wooden pallet, bouncing and shouting the countdown at each other",
+   "3.5-4.0s they whip the banner up and backwards over the top; lime underside flashes, 6x10 stack of black Monster shoe boxes revealed",
+   "3.75-4.93s both jump, arms up, cheer; crowd cheers",
+   "4.93-6.7s POV: open box on wet asphalt, hands lift lid, white tissue",
+   "6.7-8.03s (jump cut) hands pull tissue back, pair revealed in box",
+   "8.03-10.6s ground-level: right foot on heel, toe up, shows side + lime sole, slight rock",
+   "10.6-11.9s (jump cut) both feet standing flat, STOP sign behind",
+   "11.9-13.2s POV top-down on laces/tongue, foot shifts"
+  ],
+  "edit_notes": "Hook = 0-4.93s (countdown + reveal + jump). Song drop lands on the reveal. Remade for Converse/Green Monster as one gen: keyframes img 1542-1548.",
+  "why_it_works": "Countdown creates a 3-second wait for a payoff; real-looking crowd + store drop = hype/scarcity; huge stack of boxes = 'everyone wants this'; song drop at the reveal; shareable caption 'Send this to someone who'd wear these'."
+ },
+ {
+  "file": "assets/hooks/tvd-full-remake-copied-motion-seedance25-topaz-1080p-12s.mp4",
+  "raw_file": "assets/hooks/tvd-full-remake-copied-motion-seedance25-480p-12s.mp4",
+  "frames": ".frames/tvd-full-remake-copied-motion-seedance25-480p-12s--every-0.25s.jpg",
+  "hub_clip": 458,
+  "role": "hook",
+  "source": "generated: Seedance 2.5 omni_reference 480p draft, bitrate high, 12s (job ec2ecec8), same prompt + refs as clip 457, Topaz Proteus 1080x1920",
+  "concept": "vampirekicksofficial TVD reel DgCJYlQp8TV",
+  "duration": 12.04,
+  "resolution": "1080x1920 (raw 480x854)",
+  "audio": "ASMR action sounds, mean -29 dB, no music",
+  "captions": "none (clean)",
+  "shots": [
+   {
+    "t": "0.0-2.5s",
+    "what": "our cardboard Monster high-top on foot"
+   },
+   {
+    "t": "2.5-4.0s",
+    "what": "stomp, cardboard bursts flat"
+   },
+   {
+    "t": "4.0-5.5s",
+    "what": "top-down Monster box, hands slide in"
+   },
+   {
+    "t": "5.5-6.4s",
+    "what": "side box, lid lifted off"
+   },
+   {
+    "t": "6.4-7.75s",
+    "what": "open box, tissue pulled, pair inside (top shoe lies upside down), hand lifts shoe"
+   },
+   {
+    "t": "7.75-8.75s",
+    "what": "claw close-up"
+   },
+   {
+    "t": "8.75-9.75s",
+    "what": "laces/toe close-up in hand, no charm"
+   },
+   {
+    "t": "9.75-12.0s",
+    "what": "shoe held up, turns to heel"
+   }
+  ],
+  "edit_notes": "clean whole video; only flaw: heel view ~11.0-12.0s shows an invented small emblem above the heel claw and garbled text on the heel tab - cut at ~11.0s if needed",
+  "model": "seedance_2_5 480p 12s",
+  "references": [
+   "competitor reel muted (video ref)",
+   "img 1526",
+   "img 1541",
+   "img 1530",
+   "img 1532",
+   "img 1533",
+   "img 1536",
+   "img 1538",
+   "img 1540",
+   "Details photo 1"
+  ],
+  "prompt": "CONTEXT: Cardboard concept vs real shoe. Copy ONLY motion, camera moves and cut timing of the VIDEO. Sets, props, box and shoe come from the IMAGES. PRODUCT = IMAGE 9 exactly (black canvas high-top, grey filigree, lime claw + MONSTER ENERGY, lime collar band, black laces + tongue + toe cap, black sole, one white stripe).\nSETTING: gamer room exactly as in the images.\nCAMERA: handheld phone, angles and hard cuts as in the VIDEO.\nTIMELINE (12 s):\n0.0-2.5s: IMAGE 1. Socked foot inside the cardboard Monster shoe, small wiggle.\n2.5-4.0s: foot stomps, cardboard bursts flat, ends on IMAGE 2.\n4.0-5.5s: IMAGE 3. Top-down black Monster box, two hands slide in and rest on the lid.\n5.5-6.4s: IMAGE 4. Side view, hand lifts the lid off.\n6.4-7.0s: IMAGE 5. Open box, tissue pulled back, pair inside.\n7.0-7.8s: hand lifts one shoe (IMAGE 9) out of the box.\n7.8-8.8s: IMAGE 6. Claw logo close-up, slow slide.\n8.8-9.8s: IMAGE 7. Laces/toe close-up in the hand.\n9.8-12.0s: IMAGE 8. Shoe held up side-on, slowly turns to show the heel tab claw.\nAUDIO: cardboard crunch, box lid, tissue rustle. No voice. No music.\nAVOID (likely AI mistakes): any Nike swoosh, \"Vampire Diaries\", \"Mystic Falls\", burgundy velvet, red satin laces, charms, candles, the reference room or its captions; extra hands or a third hand; box sliding out of frame; lid turning into a cardboard flap; claw logo on the toe cap or sole; shoe changing shape, colour or print; crumpled or soft shoe; cardboard reappearing after the stomp.\nSTYLE: Raw vertical 9:16 smartphone footage, filmed on an iPhone 14 rear camera by an ordinary person and posted to TikTok. Everything in the frame is in sharp focus, foreground and background equally sharp. Ordinary existing light of the location only. Slight phone compression, natural imperfect exposure, true-to-life colors.\nLOCK: Environment, lighting, clothing, props and the product design stay identical for the whole clip. Only the motion described in the timeline happens; nothing else moves or changes.\nNEGATIVES: no depth of field, no background blur, no bokeh, no cinematic look, no studio or professional lighting, no color grading, no film grain, no DSLR look, no wide-angle or fisheye distortion, no slow motion, no text, captions, logos-as-overlay or watermarks, no warping, no morphing, no extra or malformed fingers, no changes to the product's shape, colors, label or packaging, no extra people entering frame unless specified.",
+  "credits": 36
+ },
+ {
+  "file": "assets/body/tvd-05b-open-box-top-down-tissue-wan3-topaz-1080p-2s.mp4",
+  "raw_file": "assets/body/tvd-05b-open-box-top-down-tissue-wan3-480p-2s.mp4",
+  "frames": ".frames/tvd-05b-open-box-top-down-tissue-wan3-480p-2s--every-0.125s.jpg",
+  "hub_clip": 459,
+  "role": "body",
+  "source": "generated: Wan 3.0 480p 2s, no video ref (job 7c4afe6c), Topaz Proteus 1080x1920",
+  "concept": "vampirekicksofficial TVD reel DgCJYlQp8TV",
+  "duration": 2.02,
+  "resolution": "1080x1920 (raw 480x854)",
+  "audio": "tissue/canvas rustle, no music",
+  "shots": [
+   {
+    "t": "0.0-2.0s",
+    "what": "top-down open box, left hand lifts tissue flap back, right hand on box corner, pair lies still, text correct"
+   }
+  ],
+  "edit_notes": "clean whole clip; replaces 6.4-7.0s of clip 458",
+  "model": "wan3_0 480p 2s",
+  "references": [
+   "img 1554 start"
+  ],
+  "prompt": "CONTEXT: Unboxing reveal: the pair lies in the open box, hands hold the tissue open so the viewer sees the shoes.\nSUBJECT: a young woman's hands only, pale skin, black nails, thin silver rings, black lace sleeves.\nSETTING: dark wood desk in a gamer room, lime LED glow, black Monster can, open black Monster box with the lime lid standing behind it, black tissue.\nPRODUCT: the pair exactly as in the start image: black canvas Converse-style high-tops, grey filigree, lime claw + white MONSTER + lime ENERGY near the heel, lime claw scratches near the toe, lime collar band, black laces, black toe cap, black sole with one thin white stripe. Crisp, stiff, never crumpled.\nCAMERA: handheld phone above the box looking down at about 60 degrees, framing exactly as the start image, subtle natural hand shake.\nTIMELINE (2.0 s):\n0.0-1.0s: the left hand lifts the tissue flap a little higher and folds it back over the left box wall; the right hand stays on the box corner.\n1.0-2.0s: both hands hold still; the shoes stay perfectly still in the box.\nAUDIO: soft tissue paper rustle only. No voice. No music.\nAVOID (likely AI mistakes): shoes moving, turning or flipping upside down, mirrored or upside-down MONSTER text, hands touching or lifting the shoes, tissue covering the logos, a third hand, extra fingers, box or lid moving, can moving.\nSTYLE: Raw vertical 9:16 smartphone footage, filmed on an iPhone 14 rear camera by an ordinary person and posted to TikTok. Everything in the frame is in sharp focus, foreground and background equally sharp. Ordinary existing light of the location only. Slight phone compression, natural imperfect exposure, true-to-life colors.\nLOCK: Environment, lighting, clothing, props and the product design stay identical for the whole clip. Only the motion described in the timeline happens; nothing else moves or changes.\nNEGATIVES: no depth of field, no background blur, no bokeh, no cinematic look, no studio or professional lighting, no color grading, no film grain, no DSLR look, no wide-angle or fisheye distortion, no slow motion, no text, captions, logos-as-overlay or watermarks, no warping, no morphing, no extra or malformed fingers, no changes to the product's shape, colors, label or packaging, no extra people entering frame unless specified, no scene cuts.",
+  "credits": 1.5
+ },
+ {
+  "file": "assets/body/tvd-05c-shoe-lift-from-box-wan3-topaz-1080p-2s.mp4",
+  "raw_file": "assets/body/tvd-05c-shoe-lift-from-box-wan3-480p-2s.mp4",
+  "frames": ".frames/tvd-05c-shoe-lift-from-box-wan3-480p-2s--every-0.125s.jpg",
+  "hub_clip": 460,
+  "role": "body",
+  "source": "generated: Wan 3.0 480p 2s, no video ref (job 00f6b7d7), Topaz Proteus 1080x1920",
+  "concept": "vampirekicksofficial TVD reel DgCJYlQp8TV",
+  "duration": 2.02,
+  "resolution": "1080x1920 (raw 480x854)",
+  "audio": "tissue/canvas rustle, no music",
+  "shots": [
+   {
+    "t": "0.0-0.6s",
+    "what": "hand pinches heel collar"
+   },
+   {
+    "t": "0.6-2.0s",
+    "what": "heel lifted, shoe tilts toe-down and holds there"
+   }
+  ],
+  "edit_notes": "natural heel lift, no ghosting; does NOT reach IMAGE 3 (shoe never fully leaves the box, stays tilted from ~1.0s); replaces 7.0-7.75s of clip 458",
+  "model": "wan3_0 480p 2s",
+  "references": [
+   "img 1555 IMAGE 1",
+   "img 1558 IMAGE 2",
+   "img 1559 IMAGE 3"
+  ],
+  "prompt": "CONTEXT: One shoe is lifted out of the box by its heel so the viewer sees its outer side. IMAGE 1 = first frame, IMAGE 2 = middle frame, IMAGE 3 = last frame.\nSUBJECT: one young woman's right hand only, pale skin, black nails, thin silver rings, black lace sleeve, coming in from the top right.\nSETTING: exactly as in the images.\nPRODUCT: the shoes exactly as in the images, crisp and stiff, never crumpled.\nCAMERA: phone held still at box height in front of the box, framing exactly as IMAGE 1, camera completely static.\nTIMELINE (2.0 s):\n0.0-0.5s: IMAGE 1. The hand pinches the near shoe's heel collar between thumb and two fingers.\n0.5-1.2s: IMAGE 2. The hand lifts the heel straight up, the shoe tilts toe-down, toe cap still at the box rim.\n1.2-2.0s: IMAGE 3. The hand lifts the whole shoe out until it hangs level about 10 cm above the box, outer side facing the camera, toe pointing left; it holds still at the end.\nAUDIO: light canvas and tissue rustle only. No voice. No music.\nAVOID (likely AI mistakes): the box moving, sliding or changing shape, the far shoe moving, disappearing or duplicating, a second or third hand, extra fingers, the hand grabbing the laces or toe, the shoe bending, crumpling, rotating to show the sole or flipping, mirrored or upside-down MONSTER text, claw on the toe cap, the shoe teleporting or crossfading between positions.\nSTYLE: Raw vertical 9:16 smartphone footage, filmed on an iPhone 14 rear camera by an ordinary person and posted to TikTok. Everything in the frame is in sharp focus, foreground and background equally sharp. Ordinary existing light of the location only. Slight phone compression, natural imperfect exposure, true-to-life colors.\nLOCK: Environment, lighting, clothing, props and the product design stay identical for the whole clip. Only the motion described in the timeline happens; nothing else moves or changes.\nNEGATIVES: no depth of field, no background blur, no bokeh, no cinematic look, no studio or professional lighting, no color grading, no film grain, no DSLR look, no wide-angle or fisheye distortion, no slow motion, no text, captions, logos-as-overlay or watermarks, no warping, no morphing, no extra or malformed fingers, no changes to the product's shape, colors, label or packaging, no extra people entering frame unless specified, no scene cuts.",
+  "credits": 1.5
+ },
+ {
+  "file": "assets/hooks/converse-x-monster-321-banner-drop-unboxing-one-take-seedance25-480p-13s.mp4",
+  "frames": ".frames/converse-x-monster-321-banner-drop-unboxing-one-take-seedance25-480p-13s--every-0.5s.jpg",
+  "role": "hook",
+  "hub_clip": 461,
+  "source": "generated",
+  "model": "seedance_2_5 omni_reference 480p bitrate high 13s audio on",
+  "job_id": "6fb21975-8674-4028-8be7-eb447c3b1116",
+  "credits": 39,
+  "prompt": "CONTEXT: Converse x Monster Energy shoe drop. Copy only the MOTION and timing of the reference video, never its logos or shoe.\nSUBJECT: the two guys + crowd exactly as in the start image. Later only hands (black hoodie sleeves) and legs (black baggy pants).\nPRODUCT: our black Converse-style HIGH-TOP exactly like the product photo (image 7): filigree, lime 3-prong claw + MONSTER ENERGY, lime collar band, black sole with one thin white stripe, slim Chuck proportions. Box: matte black, lime claw.\nCAMERA: handheld iPhone, subtle natural shake, hard cuts at the times below.\nTIMELINE (13 s):\n0.0-3.5s: start image. Both guys hold the banner, bounce and SHOUT at each other: \"Three, two, one!\" then \"Let's see how it comes out!\" Huge hype.\n3.5-4.9s: they whip the banner up and backwards over the top, lime back side flashes, revealing the stack of black Monster boxes (image 1); both jump, arms up, crowd cheers.\n4.9-6.7s: CUT. POV top-down: open black box on wet asphalt, shoes wrapped in white tissue (image 2), hands hold the lid.\n6.7-8.0s: CUT. hands open the tissue to both sides, the pair is revealed (image 3).\n8.0-10.6s: CUT. ground-level: right foot on its heel, toe up, small rock (image 4).\n10.6-11.9s: CUT. both feet standing, STOP sign behind (image 5).\n11.9-13.0s: CUT. POV looking down at the laced shoe, foot shifts slightly (image 6).\nAUDIO: two male voices shouting with energy, crowd cheering, street ambience. No music.\nAVOID (likely AI mistakes): DC logo or DC store sign anywhere, captions/text from the reference, lime or green soles, chunky skate-shoe shape, squashed or short shoes, claw with 2 or 4 prongs, extra hands or third person on the banner, guys changing faces or clothes, loose skate laces.\nSTYLE: Raw vertical 9:16 smartphone footage, filmed on an iPhone 14 rear camera by an ordinary person and posted to TikTok. Everything in sharp focus. Ordinary existing light only. Slight phone compression, natural imperfect exposure, true-to-life colors.\nLOCK: Environment, lighting, clothing, props and the product design stay identical within each shot. Only the motion described happens.\nNEGATIVES: no depth of field, no background blur, no bokeh, no cinematic look, no studio lighting, no color grading, no film grain, no fisheye, no slow motion, no text, captions or watermarks, no warping, no morphing, no extra or malformed fingers, no changes to the product's shape, colors or print.\n",
+  "references": [
+   "img 1542 start_image",
+   "img 1544",
+   "img 1549",
+   "img 1550",
+   "img 1551",
+   "img 1547",
+   "img 1560",
+   "Details photo 1",
+   "muted competitor reel Dg587oQse_Q 0-13.2s (video_reference)"
+  ],
+  "duration": 13.04,
+  "resolution": "480x854 24fps",
+  "audio": "0-2.0 'Three, two, one!' 2.3-3.7 'Let's see how it comes out!' 4.4 'Yeah!' + crowd; mean -19.7 dB, no music",
+  "shots": [
+   "0-4.5 Converse store, guys hold banner, countdown (BANNER SHOWS DC LOGO + claw, copied from video ref)",
+   "4.5-6.0 banner flip, lime back flies, box stack revealed, both jump",
+   "6.0-8.2 POV black Monster box, tissue opened, pair revealed (stray flat tissue sheet in foreground ~6.5s)",
+   "8.2-10.9 ground-level feet, right shoe tilting",
+   "10.9-12.0 both feet standing, STOP sign",
+   "12.0-13.0 POV laces"
+  ],
+  "edit_notes": "DEFECT: DC logo on banner 0-4.5s (Seedance copied it from the video reference despite the Converse start image). Body 6.0-13.0 clean, shoes correct. Countdown audio good.",
+  "cut_points": [
+   5.96,
+   8.21,
+   9.67,
+   10.88
+  ]
+ },
+ {
+  "file": "inspiration/monstersneaks-24k-diy-sticker-concept-vs-reality-16s.mp4",
+  "frames": ".frames/monstersneaks-24k-diy-sticker-concept-vs-reality-16s--every-0.5s.jpg",
+  "frames_detail": ".frames/monstersneaks-24k-diy-sticker-concept-vs-reality-16s--hook-0-5.5s--every-0.25s.jpg",
+  "role": "inspiration",
+  "source": "instagram",
+  "account": "monstersneaks",
+  "url": "https://www.instagram.com/reel/Dg3JdoKsExq/",
+  "plays": 24624,
+  "likes": 2564,
+  "comments": 22,
+  "posted": "2026-12-12",
+  "post_caption": "Comment “Monster” if you NEED a pair 💚⚡️ #monsterenergy #skate #monster",
+  "music": "Original audio (monstersneaks)",
+  "duration": 16.0,
+  "resolution": "720x1280",
+  "setting": "0-5s: table covered in sticker-bomb doodle print (skulls, ghost masks, wheels); 5-16s: outdoor graffiti skate bowl, green hill, cloudy sky",
+  "people": "hands only: woman's hand, black nail polish (DIY part); guy in grey/black baggy pants (reality part)",
+  "camera": "handheld iPhone; 0-5s top-down ~45deg on shoe; then POV box on lap, POV feet, low ground-level shots",
+  "captions": [
+   {
+    "text": "Concept 😊",
+    "from": 0.0,
+    "to": 5.0
+   },
+   {
+    "text": "vs........",
+    "from": 5.0,
+    "to": 9.08
+   },
+   {
+    "text": "Reality 🤩💚",
+    "from": 9.08,
+    "to": 16.0
+   }
+  ],
+  "audio": "music only (mean -17.8 dB); whisper returned 'We'll see you next time' stretched over 16 s = hallucination, no speech",
+  "product_look": "Monster x DC low-top skate shoe, black with lime claw, DC logo, pinstripe filigree, lime sole; black Monster x DC box",
+  "shots": [
+   "0.0-1.5s: plain black low-top skate shoe on doodle table, hot glue gun puts a clear glue dot on the toe side; Monster claw sticker lies on table lower-left",
+   "1.5-2.25s: glue gun lifts away, glue dot shines",
+   "2.25-3.25s: black-nailed hand picks up the sticker and presses it on the glue dot",
+   "3.25-4.0s: hand lets go, crooked sticker on shoe",
+   "4.0-5.0s: hand scribbles over the sticker edge with a grey paint marker (sloppy)",
+   "5.0-9.08s: CUT, POV Monster x DC box on lap at graffiti skate bowl, lid opens, shoe lifted out to camera",
+   "9.08-16.0s: cuts at 10.46/11.92/13.46/14.67: POV feet on spray-painted ground, standing shots, close-ups, sole flip"
+  ],
+  "hook": "0-5.0s cheap DIY 'concept' (glue + sticker + marker) = funny low-effort version, then hard cut to the real thing",
+  "why_it_works": "Concept-vs-reality inverts the usual meme: the janky DIY is the 'concept', the real shoe is better than expected; the DIY build gives 5 s of satisfying process before the payoff, and the sticker shows the Monster brand right away",
+  "edit_notes": "Hook cut point 5.0s (scene cut). Our version: plain black high-top DIY (img 1573 start, img 1575 end) then cut to our existing unboxing/reveal clips."
+ },
+ {
+  "file": "assets/hooks/diy-concept-glue-sticker-marker-plain-high-top-wan3-1080p-5s.mp4",
+  "raw_file": "assets/hooks/diy-concept-glue-sticker-marker-plain-high-top-wan3-480p-5s.mp4",
+  "frames": ".frames/diy-concept-glue-sticker-marker-plain-high-top-wan3-480p-5s--every-0.25s.jpg",
+  "role": "hook",
+  "hub_clip": 462,
+  "source": "generated",
+  "model": "wan3_0 480p 5s start+end image, audio on; Topaz Proteus -> 1080x1920",
+  "job_id": "c0fe7f4e-c66e-40a0-ba1e-48ab4b0627d4",
+  "credits": 3.75,
+  "references": [
+   "img 1573 start frame (assets/images/diy-concept-hook/start-frame-plain-black-high-top-glue-gun-v1.png)",
+   "img 1575 end frame (assets/images/diy-concept-hook/end-frame-monster-sticker-glued-grey-marker-scribble-v1.png)"
+  ],
+  "prompt": "see Hub clip 462 (full universal prompt: CONTEXT/SUBJECT/SETTING/PRODUCT/CAMERA/TIMELINE 0-1.5 glue, 1.5-2.2 gun away, 2.2-3.3 sticker on, 3.3-4.0 let go, 4.0-5.0 marker scribble/AUDIO/AVOID + STYLE/LOCK/NEGATIVES)",
+  "copies": "monstersneaks-24k-diy-sticker-concept-vs-reality-16s 0.0-5.0s",
+  "duration": 5.06,
+  "resolution": "1080x1920 (raw 480x854)",
+  "setting": "doodle sticker-bomb table, black spray can right, grey marker",
+  "people": "one hand, pale, black nail polish",
+  "camera": "handheld top-down ~45deg, slight drift",
+  "captions": [],
+  "audio": "no speech, no music (spectrogram): glue/tap clicks 0.5-2.7s, marker scratch 3.7-4.8s; whisper '*sad music*' tag = false",
+  "product_look": "plain all-black Chuck-style high-top (our shape, no print) -> Monster claw sticker glued on side panel + grey marker scribble",
+  "shots": [
+   "0.0-1.0s glue gun dot on side panel behind toe cap",
+   "1.0-1.5s gun gone, hand grabs sticker from table",
+   "1.5-2.0s sticker pressed on (fast, continuous)",
+   "2.0-3.0s hand smooths sticker, lets go",
+   "3.25-5.0s grey marker scribble over sticker corner"
+  ],
+  "edit_notes": "Hard-cut at 5.0s straight into our unboxing/reveal clips ('vs' moment). Small nit: grey marker on table + one in hand briefly at ~3.25s.",
+  "status": "rejected by operator 2026-12-16: glue too small, sticker not on glue, marker not on sticker"
+ },
+ {
+  "file": "assets/hooks/monster-fridge-321-countdown-door-yank-shoebox-reveal-wan3-topaz-1080p-5s.mp4",
+  "frames": ".frames/monster-fridge-321-countdown-door-yank-shoebox-reveal-wan3-480p-5s--every-0.25s.jpg",
+  "role": "hook",
+  "hub_clip": 463,
+  "source": "generated",
+  "model": "wan3_0 480p 5s audio on (start_image + end_image)",
+  "job_id": "c75ea0a2-3460-48a5-9f7d-512e17e834fe",
+  "references": [
+   "img 1562 start_image",
+   "img 1606 end_image"
+  ],
+  "prompt": "see Hub clip 463 (3-2-1 shout, door yank at 2.5s, closed Monster shoeboxes inside, cheering; no music)",
+  "duration": 5.06,
+  "resolution": "480x854 raw, Topaz prob-4 1080x1920 (replaced in Hub 2026-12-16)",
+  "setting": "gas station / convenience store at night, solid black Monster fridge with lime claw",
+  "people": "two ~20yo guys (backwards black caps, black work shirts with Monster patch, black pants, Converse) + friends behind",
+  "camera": "handheld chest height, static framing, no cuts",
+  "captions": [],
+  "audio": "0-2.5 'Three, two, one!' shouted, ~3.0 'Let's go!' + cheering; mean -14.2 dB, no music",
+  "product_look": "no shoes visible; fridge packed with stacked closed black Monster shoeboxes",
+  "shots": "0.0-2.5 both guys shout countdown at each other, door closed; 2.5-3.2 right guy yanks door open, white-lit shelves of boxes; 3.2-5.0 left guy fists up, right guy hands on head, crowd cheers",
+  "edit_notes": "REJECTED by operator 2026-12-16: flat boxes, unclear logo, said 'let's go' instead of 'Let's see how it comes out'. Replaced by clip 464."
+ },
+ {
+  "file": "assets/hooks/monster-fridge-321-lets-see-how-it-comes-out-tall-shoebox-reveal-wan3-topaz-1080p-6s.mp4",
+  "frames": ".frames/monster-fridge-321-lets-see-how-it-comes-out-tall-shoebox-reveal-wan3-480p-6s--every-0.25s.jpg",
+  "role": "hook",
+  "hub_clip": 464,
+  "source": "generated",
+  "model": "wan3_0 480p 6s audio on (start_image + end_image)",
+  "job_id": "bfd0869f-45be-49b1-9b80-1405e1f87d0a",
+  "references": [
+   "img 1562 start_image",
+   "img 1611 end_image"
+  ],
+  "prompt": "see Hub clip 464",
+  "duration": 6.06,
+  "resolution": "480x854 raw, Topaz prob-4 1080x1920 (replaced in Hub 2026-12-16)",
+  "setting": "gas station at night, solid black Monster fridge with lime claw",
+  "people": "same two guys as clip 463 + friends",
+  "camera": "handheld chest height, static framing, no cuts",
+  "captions": [],
+  "audio": "0-3.8 'Three, two, one, let's see how it comes out!' shouted, then screams + cheering; mean -10.9 dB, no music",
+  "product_look": "fridge packed with tall closed black Monster shoeboxes (2x2 per shelf), big readable lime claw; no shoes",
+  "shots": "0-2.0 countdown face to face; 2.0-3.6 'Let's see how it comes out!'; ~3.6-4.2 door yank, lit shelves of boxes; 4.2-6.0 fists up / hands on head, crowd cheers",
+  "edit_notes": "Clean door swing (8fps checked). Follow with unboxing clips (459/460) to show the shoe."
+ },
+ {
+  "file": "assets/hooks/diy-concept-big-glue-sticker-on-glue-marker-over-sticker-wan3-videoref-1080p-5s.mp4",
+  "raw_file": "assets/hooks/diy-concept-big-glue-sticker-on-glue-marker-over-sticker-wan3-videoref-480p-5s.mp4",
+  "frames": ".frames/diy-concept-big-glue-sticker-on-glue-marker-over-sticker-wan3-videoref-480p-5s--every-0.25s.jpg",
+  "role": "hook",
+  "hub_clip": 465,
+  "source": "generated",
+  "model": "wan3_0 480p 5s, video_references + 4 image_references, audio on; Topaz Proteus -> 1080x1920",
+  "job_id": "a1d70a99-ce83-4f95-9a53-733717fcd9f7",
+  "credits": 7.5,
+  "references": [
+   "muted competitor reel Dg3JdoKsExq 0-5.0s (video_references)",
+   "img 1573 start 0.0s",
+   "img 1607 big glue blob 1.0s",
+   "img 1608 sticker on glue 2.75s",
+   "img 1609 marker over sticker 4.9s"
+  ],
+  "prompt": "see Hub clip 465 (full universal prompt with IMAGE 1-4 timeline + AVOID + STYLE/LOCK/NEGATIVES)",
+  "copies": "monstersneaks-24k-diy-sticker-concept-vs-reality-16s 0.0-5.0s",
+  "duration": 5.04,
+  "resolution": "1080x1920 (raw 480x854)",
+  "captions": [],
+  "audio": "no speech, no music: glue/tap clicks, marker scratch 4.1-5.0s (whisper '*claps*')",
+  "shots": [
+   "0.0-0.5s glue gun at side panel",
+   "0.5-1.5s big clear glue blob, gun lifts with glue string",
+   "1.5-1.75s hand picks sticker off table",
+   "2.0-3.25s sticker pressed on top of glue blob",
+   "3.25-3.75s let go, grabs marker",
+   "4.0-5.0s grey marker scribbles across sticker face"
+  ],
+  "edit_notes": "Replaces rejected clip 462. Small artifact ~3.5-3.9s: translucent grey smudge inside sticker before marker starts (reads as glue). Hard-cut at 5.0s into reveal. No caption leak."
+ }
+]

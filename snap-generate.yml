@@ -1,0 +1,114 @@
+- generic [ref=e1]:
+  - link "Skip to main content" [ref=e2] [cursor=pointer]:
+    - /url: "#main-content"
+  - main [ref=e4]:
+    - generic [ref=e122]:
+      - generic [ref=e125]:
+        - generic [ref=e128]:
+          - generic [ref=e129]:
+            - navigation [ref=e131]:
+              - button "Home" [ref=e132] [cursor=pointer]:
+                - img [aria-hidden] [ref=e133]: home
+              - generic [ref=e135]:
+                - heading "Dec 08 - 17:33" [level=1] [ref=e136]
+                - textbox "Editable text" [ref=e140]:
+                  - /placeholder: ""
+                  - text: Dec 08 - 17:33
+            - button "More options for the project" [ref=e141] [cursor=pointer]:
+              - img [aria-hidden] [ref=e142]: more_vert
+          - generic [ref=e146]:
+            - generic [ref=e147]:
+              - button "Search" [ref=e148] [cursor=pointer]:
+                - img [aria-hidden] [ref=e149]: search
+              - textbox "Search" [ref=e151]
+            - button "Filtering and sorting options" [ref=e152] [cursor=pointer]:
+              - img [aria-hidden] [ref=e153]: filter_list
+          - generic [ref=e155]:
+            - generic [ref=e157]:
+              - button "Add media menu" [ref=e158] [cursor=pointer]:
+                - img [aria-hidden] [ref=e159]: add
+              - button "Product help" [ref=e161] [cursor=pointer]:
+                - img [aria-hidden] [ref=e162]: help
+              - button "Settings" [ref=e164] [cursor=pointer]:
+                - img [aria-hidden] [ref=e165]: settings_2
+              - button "More options" [ref=e168] [cursor=pointer]:
+                - img [aria-hidden] [ref=e169]: more_vert
+            - button "Account details" [ref=e173] [cursor=pointer]:
+              - generic:
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - 'button "Google Account: Aashish Chalkse (aashishchalise09@gmail.com), Google membership"'
+        - generic [ref=e174]:
+          - navigation "Project navigation" [ref=e179]:
+            - generic [ref=e180]:
+              - button "All media" [ref=e181] [cursor=pointer]:
+                - img [aria-hidden] [ref=e182]: dashboard
+              - button "Images" [ref=e403] [cursor=pointer]:
+                - img [aria-hidden] [ref=e404]: image
+              - button "Characters" [ref=e184] [cursor=pointer]:
+                - img [aria-hidden] [ref=e185]: accessibility_new
+              - button "Scenes" [ref=e187] [cursor=pointer]:
+                - img [aria-hidden] [ref=e188]: movie
+              - button "Uploads" [ref=e406] [cursor=pointer]:
+                - img [aria-hidden] [ref=e407]: drive_folder_upload
+              - separator [ref=e190]
+              - link [ref=e191] [cursor=pointer]:
+                - /url: /project/58b5442a-72fc-4ec5-b8a6-b13860ad832f
+                - img [aria-hidden] [ref=e192]: folder
+                - generic [ref=e193]: Library
+                - button "Create collection" [ref=e195]:
+                  - img [aria-hidden] [ref=e196]: add
+              - separator [ref=e198]
+              - link [ref=e200] [cursor=pointer]:
+                - /url: /project/58b5442a-72fc-4ec5-b8a6-b13860ad832f/tools
+                - img [aria-hidden] [ref=e201]: apps_spark_2
+                - generic [ref=e202]: Tools
+                - button "Create tool" [ref=e204]:
+                  - img [aria-hidden] [ref=e205]: add
+            - generic [ref=e207]:
+              - link "Trash" [ref=e208] [cursor=pointer]:
+                - /url: /project/58b5442a-72fc-4ec5-b8a6-b13860ad832f/trash
+                - img [aria-hidden] [ref=e209]: delete
+              - button "Collapse" [ref=e212] [cursor=pointer]:
+                - img [aria-hidden] [ref=e213]: left_panel_close
+          - generic [ref=e218]:
+            - generic [ref=e410]:
+              - group "298-start-frame-car-dad-scolds-girl-img551.png":
+                - img "Tile displaying a user's image" [ref=e461] [cursor=pointer]
+            - generic [ref=e231]:
+              - generic [ref=e232]:
+                - generic [ref=e234]:
+                  - button "Image ingredient" [ref=e469] [cursor=pointer]:
+                    - generic [ref=e470]:
+                      - img "Ingredient image"
+                    - img [aria-hidden] [ref=e472]: cancel
+                  - button "Swap first and last frames" [ref=e237] [cursor=pointer]:
+                    - img [aria-hidden] [ref=e238]: swap_horiz
+                  - button "End" [ref=e241] [cursor=pointer]
+                - button "Clear prompt" [ref=e474] [cursor=pointer]:
+                  - img [aria-hidden] [ref=e475]: close
+              - textbox "What do you want to create?" [active] [ref=e244]:
+                - paragraph [ref=e477]: One continuous static shot, phone propped in the back seat, camera completely static. Inside a car driving on a road, overcast daylight.
+                - paragraph [ref=e478]: "THE GIRL (passenger seat, cream cable-knit sweater): head stays bowed, eyes down on her clasped hands the whole clip, silent, hurt, tears in her eyes, she blinks and swallows, never looks at the dad, never looks at the camera."
+                - paragraph [ref=e479]: "THE DAD (driver, about 55, grey hair, navy quarter-zip): keeps his left hand on the wheel, turns his head between the road and the girl, gestures with his open right hand, frustrated and loud. His face stays turned toward the girl or the road, never toward the camera."
+                - paragraph [ref=e480]: "TIMELINE (5s): 0.0-2.5s: the dad says angrily: \"Stop making these stupid crystal balls.\" 2.5-5.0s: he throws his hand up and says: \"Nobody will ever buy them, are you stupid?\" The girl stays still, head down, a tear rolls down."
+                - paragraph [ref=e481]: "AUDIO: only the dad's voice (American male, angry, clear) and quiet car road noise."
+                - paragraph [ref=e482]: "STYLE: Raw vertical 9:16 smartphone footage, filmed on an iPhone 14 rear camera by an ordinary person and posted to TikTok. Everything in the frame is in sharp focus, foreground and background equally sharp. Ordinary existing light of the location only. Slight phone compression, natural imperfect exposure, true-to-life colors."
+                - paragraph [ref=e483]: "LOCK: Environment, lighting, clothing, props and the product design stay identical for the whole clip. Only the motion described in the timeline happens; nothing else moves or changes. One continuous shot, no cuts."
+                - paragraph [ref=e484]: "NEGATIVES: no depth of field, no background blur, no bokeh, no cinematic look, no studio or professional lighting, no color grading, no film grain, no slow motion, no text, captions, subtitles or watermarks, no warping, no morphing, no extra or malformed fingers, no changes to the product's shape, no scene cuts, no background music, no soundtrack."
+              - generic [ref=e247]:
+                - button "Settings trigger" [ref=e248]:
+                  - generic [ref=e250]:
+                    - text: Video · 720p · 5s
+                    - img [aria-hidden] [ref=e251]: crop_9_16
+                    - text: x1
+                - button "Flow Agent" [ref=e254] [cursor=pointer]:
+                  - img [aria-hidden] [ref=e256]: spark_off
+                - button "Start generation" [ref=e485] [cursor=pointer]:
+                  - img [aria-hidden] [ref=e486]: arrow_forward
+      - generic:
+        - paragraph: Google Flow can make mistakes, so double check it

@@ -1,0 +1,17 @@
+{{ 'hg.css' | asset_url | stylesheet_tag }}
+<section class="hg hg-section">
+  <div class="hg-narrow" style="text-align:center">
+    <span class="hg-eyebrow">Order status</span>
+    <h2 style="margin-top:8px">{{ section.settings.heading }}</h2>
+    <p class="hg-sub">{{ section.settings.sub }}</p>
+    <form class="hg-faq" style="padding:26px;display:grid;gap:14px;text-align:left" onsubmit="event.preventDefault();var n=this.n.value.trim();if(n)window.open('https://t.17track.net/en#nums='+encodeURIComponent(n),'_blank');">
+      <label for="hg-track-n" style="font-weight:800;color:var(--hg-navy)">Tracking number</label>
+      <input id="hg-track-n" name="n" required placeholder="e.g. YT2412345678901234" style="min-height:56px;border:2px solid #E4D9C3;border-radius:12px;padding:0 16px;font-size:1.7rem">
+      <button class="hg-btn" type="submit">Track my order</button>
+      <p style="font-size:1.45rem;color:var(--hg-muted)">Your tracking number is in your shipping confirmation email. Can't find it? <a href="/pages/contact" style="color:var(--hg-gold-2);text-decoration:underline">Contact us</a> and we'll help right away.</p>
+    </form>
+  </div>
+</section>
+{% schema %}
+{ "name": "HG track order", "settings": [ { "type": "text", "id": "heading", "label": "Heading", "default": "Track your order" }, { "type": "text", "id": "sub", "label": "Sub", "default": "Enter your tracking number to see where your Holy Glow is." } ], "presets": [{ "name": "HG track order" }] }
+{% endschema %}

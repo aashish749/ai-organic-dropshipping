@@ -1,0 +1,104 @@
+[
+  {
+    "shortCode": "Dg1HeBmiPkn",
+    "ownerUsername": "lawcosy.shop",
+    "timestamp": "2026-12-12T01:25:00.000Z",
+    "caption": "Comment « Law » if you’re obsessed with lawyer stuff 😭\n#lawyerlife #lawschool #cozyvibes #miami #unitedkingdom",
+    "musicInfo": {
+      "artist_name": "lawcosy.shop",
+      "song_name": "Original audio",
+      "uses_original_audio": true,
+      "should_mute_audio": false,
+      "should_mute_audio_reason": "",
+      "audio_id": "29509764275324022"
+    },
+    "videoPlayCount": 16170,
+    "likesCount": 154,
+    "commentsCount": 4,
+    "videoDuration": 12.908844,
+    "file": "inspiration/lawcosy-shop-16170-evidence-bag-heated-lawyer-robe-13s.mp4",
+    "frames": ".frames/lawcosy-shop-16170-evidence-bag-heated-lawyer-robe-13s--every-0.5s.jpg",
+    "role": "inspiration",
+    "source": "Instagram original video with audio downloaded via Apify",
+    "account": "lawcosy.shop",
+    "url": "https://www.instagram.com/reels/Dg1HeBmiPkn/",
+    "resolution": "720x1280",
+    "duration": 12.9,
+    "setting": "Dark wooden desk with gavel, books, documents and evidence bag. Living room and sofa for the try-on.",
+    "people": "Black-gloved hands in white sleeves at the desk. A woman wears the robe indoors.",
+    "camera": "Vertical overhead unboxing, then back and front try-on views, hand close-ups and a seated front view.",
+    "on_screen_captions": [
+      {
+        "start": 0,
+        "end": 11.833,
+        "text": "Do NOT let a lawyer see this!😭⚖️"
+      },
+      {
+        "start": 11.833,
+        "end": 12.9,
+        "text": "Comment \"Law\" if you want yours!😭⚖️"
+      }
+    ],
+    "audio": {
+      "description": "Original audio with sung English lyrics. No spoken product pitch detected.",
+      "mean_dbfs": -16.5,
+      "peak_dbfs": 0.0,
+      "transcription_method": "whisper-cli large-v3-turbo-q5_0, English. Sung lyrics, approximate.",
+      "transcription": [
+        {
+          "time": "0.00–4.56",
+          "text": "Where you on, where I belong"
+        },
+        {
+          "time": "4.56–8.70",
+          "text": "I hope I ain't coming on too strong"
+        },
+        {
+          "time": "8.70–11.92",
+          "text": "Just wanna hold you close, baby"
+        }
+      ]
+    },
+    "product_look": "Long cream plush wrap robe with sleeves, tie belt, burgundy-lined hood, gold scales crest, courtroom motifs and LAW COZY back lettering. White wired digital heat controller.",
+    "shots": [
+      {
+        "time": "0.00–2.30",
+        "action": "Gloved hands trace details of the folded robe through a clear evidence bag."
+      },
+      {
+        "time": "2.30–5.93",
+        "action": "Gloved hands open and remove the folded garment. Red liquid spreads across the desktop."
+      },
+      {
+        "time": "5.93–6.97",
+        "action": "Closer overhead reveal of robe, courtroom details and white temperature controller."
+      },
+      {
+        "time": "6.97–8.00",
+        "action": "Rear try-on and LAW COZY back graphic."
+      },
+      {
+        "time": "8.00–9.00",
+        "action": "Front full-length reveal with the robe held open."
+      },
+      {
+        "time": "9.00–10.00",
+        "action": "Front view of the robe being worn."
+      },
+      {
+        "time": "10.00–10.97",
+        "action": "Close-up of the cable plugging into the garment."
+      },
+      {
+        "time": "10.97–11.83",
+        "action": "Close-up of the digital controller changing temperature."
+      },
+      {
+        "time": "11.83–12.90",
+        "action": "Woman sits on the sofa in the belted robe under the comment prompt."
+      }
+    ],
+    "edit_notes": "The first six seconds work as an unboxing hook. The full-length reveal starts at 8.00s. Use 10.00–11.83s for the heat-control demonstration.",
+    "why_it_works": "The evidence bag and gavel identify the intended recipient immediately. The full-length try-on shows the gift, and the temperature display gives the viewer a second reason to pay attention."
+  }
+]

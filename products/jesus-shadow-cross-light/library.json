@@ -1,0 +1,54 @@
+[
+  {
+    "file": "inspiration/saltstoneart-330900-jesus-shadow-cross-reveal-18s.mp4",
+    "frames": ".frames/jesus-shadow-cross-reveal--every-0.5s.jpg",
+    "role": "inspiration",
+    "source": "Instagram",
+    "account": "saltstoneart",
+    "url": "https://www.instagram.com/p/Dgx0AQCNllz/",
+    "plays": 330900,
+    "likes": 25564,
+    "comments": 1142,
+    "post_date": "2026-12-10T18:38:24.000Z",
+    "caption": "This really soothed my soul🥹\n\nPlace your order using the link in our bio 🙌🏻",
+    "duration": 18.342314,
+    "resolution": "720x1280",
+    "setting": "Home hallway with plain wall",
+    "people": "Two adults",
+    "camera": "Wide frontal view followed by side approach and close-up",
+    "on_screen_captions": [
+      [
+        "0–13s",
+        "I couldn’t think of a better gift than this🥹🎁"
+      ],
+      [
+        "13–18.34s",
+        "Write “AMEN” in the comments and let’s post it❤️"
+      ]
+    ],
+    "audio": {
+      "music": {
+        "artist_name": "Alex Warren",
+        "song_name": "Ordinary",
+        "uses_original_audio": false,
+        "should_mute_audio": false,
+        "should_mute_audio_reason": "",
+        "audio_id": "1134424108051057"
+      },
+      "mean_dBFS": -15.6,
+      "peak_dBFS": -4.3,
+      "speech": "Whisper detected sung lyrics only"
+    },
+    "product_look": "Dark wall cross with small central light. Warm light outlines an open-armed Jesus shadow.",
+    "shots": [
+      "0–2s removes framed art and exchanges it for cross",
+      "2–6s places cross on wall",
+      "6–9s room darkens",
+      "9–13s cross lights and person steps aside",
+      "13–16s camera approaches illuminated cross from side",
+      "16–18.34s frontal close-up of light source"
+    ],
+    "edit_notes": "Use paired wide views around 5s and 11s to compare before/after. Close-up shows how compact the fixture looks.",
+    "why_it_works": "Replacing an ordinary picture sets up a familiar decorating moment before the much larger shadow is revealed."
+  }
+]

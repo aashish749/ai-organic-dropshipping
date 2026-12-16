@@ -1,0 +1,47 @@
+{
+  "videos": [
+    {
+      "file": "inspiration/gracebeam-de-223226-mini-bible-card-taps-at-checkout-15s.mp4",
+      "frames": ".frames/gracebeam-de-223226-mini-bible-card-taps-at-checkout-15s--every-0.5s.jpg",
+      "source": "Instagram",
+      "role": "inspiration",
+      "account": "gracebeam.de",
+      "url": "https://www.instagram.com/p/Dgs2Z_PBKgf/",
+      "plays": 223226,
+      "likes": 9717,
+      "comments": 415,
+      "post_date": "2026-12-08T20:21:53.000Z",
+      "caption": "Comment “Bible” if you want your ✝️🙏\n#Jesus #God #christiantiktok #bible",
+      "duration": 14.65034,
+      "resolution": "1080x1920",
+      "product_look": "Black book-shaped case, gold page edges, cross, border and HOLY BIBLE title. Hinged cover opens onto a recessed card tray with a small access slot. One blue bank card shown. No packaging or personalization visible.",
+      "setting": "Car, drive-through windows, shop counters",
+      "people": "Shopper and checkout workers",
+      "camera": "Handheld close-ups, then reaction shots",
+      "on_screen_captions": "0–3.5s approximately: “It’s just card holder” with crying emoji, and “Me:”. Later one-word captions include work, oh, know, why, cause, paid. Later caption timings approximate.",
+      "audio": {
+        "music": {
+          "artist_name": "Kanye West",
+          "song_name": "God Is",
+          "uses_original_audio": false,
+          "should_mute_audio": false,
+          "should_mute_audio_reason": "",
+          "audio_id": "1141849912836073"
+        },
+        "mean_db": -16.3,
+        "peak_db": -1.0,
+        "whisper_transcript": "You know why? Because Jesus paid it all."
+      },
+      "shots": [
+        "0–3.5s: open cover, fit blue card into recess and close book.",
+        "3.5–7.5s: first drive-through workers react to book at terminal.",
+        "7.5–8.5s: overhead counter tap.",
+        "8.5–10s: second drive-through reader.",
+        "10–10.5s: Dollar Tree terminal.",
+        "10.5–14.65s: checkout reaction and pan to person in baseball cap."
+      ],
+      "edit_notes": "Opening 3.5 seconds isolate the mechanism. Approximate cuts at 3.5, 7.5, 8.5 and 10 seconds.",
+      "why_it_works": "The card insertion explains the trick before checkout workers react to someone paying with a miniature Bible."
+    }
+  ]
+}

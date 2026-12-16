@@ -1,0 +1,60 @@
+{
+  "videos": [
+    {
+      "file": "inspiration/bumcards-3066066-peels-cardboard-skin-and-surprises-cashiers-15s.mp4",
+      "frames": ".frames/bumcards-3066066-peels-cardboard-skin-and-surprises-cashiers-15s--every-0.5s.jpg",
+      "role": "inspiration",
+      "source": "Instagram Reel via Apify",
+      "account": "bumcards_",
+      "url": "https://www.instagram.com/reels/Dgivh1tpA2P/",
+      "plays": 3066066,
+      "likes": 10388,
+      "comments": 201,
+      "post_date": "2026-12-04T22:09:03.000Z",
+      "caption": "Comment “Card” if you want one 😂! #viral #funny #gaggifts #funnyfinds",
+      "music": {
+        "artist_name": "bumcards_",
+        "song_name": "Original audio",
+        "uses_original_audio": true,
+        "should_mute_audio": false,
+        "should_mute_audio_reason": "",
+        "audio_id": "30188436480740267"
+      },
+      "duration": 14.633,
+      "resolution": "720x1280",
+      "setting": "Car, desk, store checkout, bakery, drive-through and outdoor payment counter",
+      "people": "Hands unwrapping and applying the decal, customers and checkout staff",
+      "camera": "Vertical handheld POV, overhead desk close-up, then reaction shots",
+      "on_screen_captions": [
+        {
+          "start": 0,
+          "end": 14.633,
+          "text": "“Babe stop buying stupid stuff...”😂🤣"
+        }
+      ],
+      "audio": {
+        "codec": "AAC",
+        "mean_db": -17.1,
+        "peak_db": -0.7,
+        "whisper_segments": [
+          "0.00–9.72 How did you do that?",
+          "10.18–11.30 Did that just go through?",
+          "13.44–14.44 Wait, what?"
+        ]
+      },
+      "product_look": "Tan faux-corrugated-cardboard face with illustrated portrait, distressed lower edge, OFFICIAL CREDIT CARD (TRUST ME), removable left chip window, white release liner. One sleeved decal shown.",
+      "shots": [
+        "0–3.3 Hands open clear sleeve over jeans in car and display decal.",
+        "3.3–4.4 Desk close-up, chip-window piece lifts out.",
+        "4.4–5.4 White release liner peels away.",
+        "5.4–7.2 Hands position face over bank card and smooth down.",
+        "7.2–9.8 Customer presents card to cashier in orange vest.",
+        "9.8–11.4 Bakery worker looks at card and turns.",
+        "11.4–12.4 Drive-through exchange.",
+        "12.4–14.63 Seated customer holds up card toward outdoor payment terminal."
+      ],
+      "edit_notes": "Use desk sequence for installation and cut to orange vest for first reaction. Times approximate from frame sequence.",
+      "why_it_works": "The peel reveals how the cardboard gag works. Quick checkout reactions give the viewer a reason to watch beyond the reveal."
+    }
+  ]
+}

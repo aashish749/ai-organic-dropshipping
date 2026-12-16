@@ -5,11 +5,7 @@ description: Use when someone wants to upload clips (hooks / body shots) to a pr
 
 # Upload clips to the Hub clip bank
 
-Clips are the final, approved clips we build videos from. Not rejects.
-
-**Upscaled or raw:** on the admin's Mac (has Topaz at `/Applications/Topaz Video.app`), upscale each clip to 1080x1920 first, then upload the upscaled file.
-On any other laptop (no Topaz / too slow): upload the raw clip as is. The Hub reads its size and tags it **Not upscaled**; the editor can use it right away,
-and later the admin's Mac swaps in the upscaled file with the same clip number (skill `hub-upscale-clips`). Never skip the upload to wait for an upscale.
+Upload each generated clip at its original resolution as soon as it finishes, including clips awaiting review. After upload, try Topaz where available. Verify the 1080p dimensions, duration and audio, then use `replace_clip_file` to update the same clip number (see `hub-upscale-clips`). If Topaz fails, the original stays available on the Hub.
 
 1. Find the product: `organic-hub` → `list_products`. Match it to the folder `products/<product>/`.
 2. Which files: what the person names, or `products/<product>/assets/hooks/*` (kind: hook) and `assets/body/*` (kind: body).

@@ -1,0 +1,136 @@
+--- a/background.js
++++ b/background.js
+@@ -1,6 +1,7 @@
+ importScripts('db.js');
+ 
+ const IG = 'https://www.instagram.com/';
++const REEL_LINKS_FILE = 'Outlier/reel-links.txt';
+ 
+ async function inject(tabId) {
+   try { await chrome.scripting.executeScript({ target: { tabId }, files: ['inject.js'], world: 'MAIN' }); } catch {}
+@@ -11,6 +12,7 @@
+ chrome.runtime.onInstalled.addListener(async () => {
+   const tabs = await chrome.tabs.query({ url: IG + '*' });
+   for (const t of tabs) if (t.id) inject(t.id);
++  await updateReelLinksFile().catch((error) => console.warn('Could not export reel links:', error));
+ });
+ 
+ // The side panel is shared by notes and the trim editor; panel.js in both pages follows this.
+@@ -60,6 +62,67 @@
+   }
+ });
+ 
++function waitForDownload(id) {
++  return new Promise((resolve, reject) => {
++    const onChanged = (change) => {
++      if (change.id === id) checkState(change.state?.current);
++    };
++    const finish = (error) => {
++      clearTimeout(timeout);
++      chrome.downloads.onChanged.removeListener(onChanged);
++      if (error) reject(error);
++      else resolve();
++    };
++    const checkState = (state) => {
++      if (state === 'complete') finish();
++      if (state === 'interrupted') finish(new Error('Download interrupted'));
++    };
++    const timeout = setTimeout(async () => {
++      await chrome.downloads.cancel(id).catch(() => {});
++      finish(new Error('Download timed out'));
++    }, 20_000);
++    chrome.downloads.onChanged.addListener(onChanged);
++    // Small text files can finish before the listener is attached.
++    chrome.downloads.search({ id }).then(([download]) => checkState(download?.state), finish);
++  });
++}
++
++async function exportReelLinksFile() {
++  const db = await openDb();
++  let notes;
++  try {
++    notes = await wait(db.transaction('notes').objectStore('notes').getAll());
++  } finally { db.close(); }
++
++  const { burnerReelLinks = [] } = await chrome.storage.local.get('burnerReelLinks');
++  const links = new Set(burnerReelLinks);
++  for (const note of notes) {
++    for (const block of note.lines) {
++      if (block.t !== 'reel') continue;
++      const match = /^https:\/\/www\.instagram\.com\/reel\/([\w-]+)\/?(?:[?#].*)?$/.exec(block.url);
++      if (match) links.add(IG + 'reel/' + match[1] + '/');
++    }
++  }
++  if (!links.size) return;
++  await chrome.storage.local.set({ burnerReelLinks: [...links] });
++  const text = [...links].join('\n') + '\n';
++  const id = await chrome.downloads.download({
++    url: 'data:text/plain;charset=utf-8,' + encodeURIComponent(text),
++    filename: REEL_LINKS_FILE,
++    conflictAction: 'overwrite',
++    saveAs: false,
++  });
++  await waitForDownload(id);
++}
++
++// Wait for each write before taking the next snapshot of the saved links.
++let reelLinksExport = Promise.resolve();
++function updateReelLinksFile() {
++  const next = reelLinksExport.then(exportReelLinksFile);
++  reelLinksExport = next.catch(() => {});
++  return next;
++}
++
+ // "Add to Burner": keeps the reel's video, with a link back, as a note in the Inspiration folder.
+ async function saveReel({ code, url, user, caption }) {
+   const db = await openDb();
+@@ -87,6 +150,14 @@
+ }
+ chrome.runtime.onMessage.addListener((msg, _sender, reply) => {
+   if (msg?.type !== 'burner-save') return;
+-  saveReel(msg).then(reply, (e) => reply({ ok: false, error: e?.message || 'storage error' }));
++  saveReel(msg).then(async (result) => {
++    try {
++      await updateReelLinksFile();
++      reply(result);
++    } catch (error) {
++      console.warn('Could not export reel links:', error);
++      reply({ ...result, linksFileError: true });
++    }
++  }, (e) => reply({ ok: false, error: e?.message || 'storage error' }));
+   return true;
+ });
+--- a/content.js
++++ b/content.js
+@@ -273,7 +273,9 @@
+       const [url, m] = await Promise.all([videoUrl(code), mediaInfo(code)]);
+       if (!url) return toast('Couldn’t get this video — open the reel and try again');
+       const res = await chrome.runtime.sendMessage({ type: 'burner-save', code, url, user: m?.user?.username || state.user, caption: m?.caption?.text || '' });
+-      toast(!res?.ok ? 'Couldn’t save: ' + (res?.error || 'unknown') : res.already ? 'Already in Burner' : `Saved to ${res.folder} ✓`);
++      if (!res?.ok) return toast('Couldn’t save: ' + (res?.error || 'unknown'));
++      const status = res.already ? 'Already in Burner' : 'Saved to ' + res.folder + ' ✓';
++      toast(res.linksFileError ? status + ' · Couldn’t update reel-links.txt' : status);
+     } catch (e) {
+       toast('Couldn’t save: ' + e.message);
+     } finally { downloading.delete('+' + code); }
+--- a/manifest.json
++++ b/manifest.json
+@@ -1,7 +1,7 @@
+ {
+   "manifest_version": 3,
+   "name": "Outlier — Reel Analytics",
+-  "version": "1.2.0",
++  "version": "1.2.1",
+   "description": "Find outlier reels on any Instagram profile: median, average, outlier score, sort & filter.",
+   "permissions": ["storage", "scripting", "downloads", "sidePanel", "clipboardWrite", "unlimitedStorage"],
+   "host_permissions": ["https://www.instagram.com/*", "https://*.cdninstagram.com/*", "https://*.fbcdn.net/*"],
+--- a/README.md
++++ b/README.md
+@@ -22,6 +22,7 @@
+ - Click the extension icon to open your notes in the sidebar. (✂ on a reel opens the trim editor there instead.)
+ - Hover the button at the top left to open the sidebar with your folders and notes. It closes when you move away. Drag a note onto a folder to move it, or use the picker in the header. Deleting a folder keeps its notes.
+ - **Add to Burner:** the bookmark button on a reel (under 🎵) saves its video and link into the *Inspiration* folder.
++- **Reel links file:** saved reel URLs are collected automatically in `Outlier/reel-links.txt` inside your Chrome downloads folder. Open it to select and copy all links at once. The same file updates after each save, with one Instagram URL per line.
+ - Type `/` for blocks: text, headings 1–3, to-do, bulleted and numbered lists, callout, accordion, image, gallery, divider.
+ - Images can also be pasted or dropped in.
+ - Notes save automatically, on this computer only. Removing the extension deletes them.

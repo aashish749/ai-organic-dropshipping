@@ -1,0 +1,66 @@
+{
+  "videos": [
+    {
+      "file": "inspiration/hellosorellan-807k-white-foot-massagers-after-work-13s.mp4",
+      "frames": ".frames/hellosorellan-807k-white-foot-massagers-after-work-13s--every-0.5s.jpg",
+      "role": "inspiration",
+      "source": "Instagram",
+      "account": "hellosorellan",
+      "url": "https://www.instagram.com/reel/De8XDRwTnnb/",
+      "plays": 807100,
+      "likes": 11904,
+      "comments": 996,
+      "date": "2026-10-26T03:55:53.000Z",
+      "caption": "Comment “FEET” If you need this 😭👇\n#usa #footcare #selfcare #footmassage👣 #12hourshift \nIf you are in the United States. USA. USA 🇺🇸 this is for you, We are open to the whole world, get it on our profile 👀",
+      "music": {
+        "artist_name": "hellosorellan",
+        "song_name": "Original audio",
+        "uses_original_audio": true,
+        "should_mute_audio": false,
+        "should_mute_audio_reason": "",
+        "audio_id": "29353259557697134"
+      },
+      "duration": 13,
+      "resolution": "720x1280",
+      "setting": "Seated beside bed, wood floor",
+      "people": "One adult in scrubs with white socks",
+      "camera": "Vertical room view and product close-ups",
+      "on_screen_captions": [
+        [
+          "0–10.5s",
+          "POV: Your feet are begging for this after work... 😩🦶"
+        ],
+        [
+          "10.5–13s",
+          "Find it in our profile 🤍"
+        ]
+      ],
+      "audio": "Sung music, no product narration. Whisper: I don’t need no life to see you shine / It’s your golden… (uncertain lyric). Mean -16.6 dB, peak -3.3 dB.",
+      "product_look": "Two white rigid-shell open-toe units, black padding, four gray top buttons, side hinge, ribbed heel.",
+      "shots": [
+        [
+          "0–3.5",
+          "Opens shell, places socked foot inside and closes it"
+        ],
+        [
+          "3.5–5.5",
+          "Finger presses controls, green light appears"
+        ],
+        [
+          "5.5–8",
+          "Front close-up of foot inside padded opening"
+        ],
+        [
+          "8–10.5",
+          "Side heel detail"
+        ],
+        [
+          "10.5–13",
+          "Wide seated shot wearing both units"
+        ]
+      ],
+      "edit_notes": "Approximate cut times. Opening is useful for showing how the hinged lid works.",
+      "why_it_works": "Scrubs establish the after-shift use case. Opening the shell and pressing the button make the product understandable before the pair reveal."
+    }
+  ]
+}

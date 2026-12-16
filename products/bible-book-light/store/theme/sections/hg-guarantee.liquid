@@ -1,0 +1,28 @@
+{{ 'hg.css' | asset_url | stylesheet_tag }}
+<section class="hg hg-section">
+  <div class="hg-wrap">
+    <div class="hg-promise">
+      <div class="hg-promise__media">{%- if section.settings.image != blank -%}{{ section.settings.image | image_url: width: 900 | image_tag: loading: 'lazy', sizes: '(min-width: 900px) 520px, 100vw', widths: '450, 700, 900' }}{%- endif -%}
+        <div class="hg-promise__badge"><b>{{ section.settings.days }}</b><span>{{ 'hg.nights' | t }}<br>{{ 'hg.risk_free' | t }}</span></div></div>
+      <div class="hg-promise__text">
+        <h2>{{ section.settings.heading }}</h2>
+        <p class="hg-promise__lead">{{ section.settings.text }}</p>
+      </div>
+    </div>
+  </div>
+</section>
+{% schema %}
+{ "name": "HG guarantee", "settings": [
+  { "type": "image_picker", "id": "image", "label": "Image" },
+  { "type": "text", "id": "days", "label": "Days", "default": "30" },
+  { "type": "text", "id": "eyebrow", "label": "Eyebrow", "default": "Our promise" },
+  { "type": "text", "id": "heading", "label": "Heading", "default": "Read with it for 30 nights. Love it, or it's on us." },
+  { "type": "textarea", "id": "text", "label": "Text", "default": "We want every night in the Word to feel peaceful. If Holy Glow doesn't do that for you, you get your money back." },
+  { "type": "text", "id": "p1_t", "label": "Point 1 title", "default": "Full refund. " },
+  { "type": "text", "id": "p1", "label": "Point 1", "default": "Not for you? Tell us within 30 days." },
+  { "type": "text", "id": "p2_t", "label": "Point 2 title", "default": "Damaged? Replaced. " },
+  { "type": "text", "id": "p2", "label": "Point 2", "default": "We send a new one, no hassle." },
+  { "type": "text", "id": "p3_t", "label": "Point 3 title", "default": "Real people. " },
+  { "type": "text", "id": "p3", "label": "Point 3", "default": "Email us and we answer within a day." } ],
+  "presets": [{ "name": "HG guarantee" }] }
+{% endschema %}
