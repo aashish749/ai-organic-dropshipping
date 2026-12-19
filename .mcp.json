@@ -4,21 +4,14 @@
       "type": "http",
       "url": "https://mcp.higgsfield.ai/mcp"
     },
-    "visual-notes": {
-      "type": "stdio",
-      "command": "/usr/local/bin/node",
-      "args": [
-        "/Users/aashischalise/Desktop/notes-mcp/server.js"
-      ]
-    },
     "playwright": {
       "type": "stdio",
-      "command": "/usr/local/bin/npx",
+      "command": "npx",
       "args": [
         "-y",
         "@playwright/mcp@latest",
         "--user-data-dir",
-        "/Users/aashischalise/.playwright-profile"
+        "${HOME}/.playwright-profile"
       ]
     }
   }
