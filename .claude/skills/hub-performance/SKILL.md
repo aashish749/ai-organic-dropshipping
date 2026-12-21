@@ -16,7 +16,7 @@ UI (v5.61.0): product page → "What's working" (folded): number cards, posting 
 4. Problems (marked posted but no reel, duplicate post, wrong file, reel without a Hub video) → that video's **brief**: `write_brief` append `## ⚠️ Needs fixing` + what to do. Not in descriptions, not anywhere else.
 
 ## 2. Notes per video (once per posted video)
-Know the product (`get_product`). Look at the video (reel file / finished file frames + captions + music). Then `save_video_insight` with only what matters: design (often the real driver), format, visual_hook, text_hook, music, person, setting, changed (variation), notes.
+Know the product (`get_product` + open its photos). Look at the video: open the reel's frame sheet (`frames` link in get_product_analysis, a frame every `frames_every` s, 6 per row) and describe only what you SAW. Never write notes from titles/captions alone. Then `save_video_insight` with only what matters: design (often the real driver), format, visual_hook, text_hook, music, person, setting, changed (variation), notes.
 
 ## 3. Answering ("what's working", Ask AI questions)
 `get_product_analysis` → think like the YouTubers' rules, with common sense:
