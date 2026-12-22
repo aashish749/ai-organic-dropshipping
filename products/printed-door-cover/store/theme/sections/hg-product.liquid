@@ -1,0 +1,386 @@
+{%- comment -%} Holy Glow main product: gallery + offer cards + free gifts + ATC + accordions + sticky mobile bar. {%- endcomment -%}
+{{ 'hg.css' | asset_url | stylesheet_tag }}
+{%- liquid
+  assign p = section.settings.product | default: product
+  if p == blank
+    assign p = all_products['pixel-block-door-cover']
+  endif
+  assign current = p.selected_or_first_available_variant
+  if p.selected_variant == blank
+    for var in p.variants
+      if var.option1 contains section.settings.default_version and var.available
+        assign current = var
+        break
+      endif
+    endfor
+  endif
+  assign opt_version = p.options_with_values[0]
+  assign opt_color = p.options_with_values[1]
+  assign review_count = 0
+  assign rating_sum = 0
+  for r in empty
+    assign rv = r.rating.value | default: 5
+    assign rating_sum = rating_sum | plus: rv
+  endfor
+  if review_count > 0
+    assign rating_avg = rating_sum | times: 1.0 | divided_by: review_count | round: 1
+  else
+    assign rating_avg = section.settings.rating_value
+  endif
+-%}
+<div class="hg hg-product" id="hg-product-{{ section.id }}"><span id="hg-buy" style="position:relative;top:-90px;display:block"></span>
+  <div class="hg-wrap hg-product__grid">
+    <div class="hg-gallery" data-hg-gallery>
+      <div class="hg-gallery__main">
+        {%- comment -%} Per-language gallery: product metafield holyglow.gallery_<lang> (list of images) replaces the first media images in order {%- endcomment -%}
+        {%- assign loc_key = 'gallery_' | append: request.locale.iso_code -%}
+        {%- assign loc_gallery = p.metafields.holyglow[loc_key].value -%}
+        {%- for m in p.media -%}
+          {%- assign loc_img = nil -%}
+          {%- assign mi = forloop.index0 -%}{%- if loc_gallery and mi < loc_gallery.size and m.media_type == 'image' -%}{%- for li in loc_gallery offset: mi limit: 1 -%}{%- assign loc_img = li -%}{%- endfor -%}{%- endif -%}
+          <div class="hg-gallery__slide{% if forloop.first %} is-active{% endif %}" data-media-id="{{ m.id }}">
+            {%- if m.media_type == 'video' -%}
+              {{ m | video_tag: autoplay: true, loop: true, muted: true, playsinline: true, controls: false, preload: 'metadata', image_size: '900x' }}
+            {%- else -%}
+              {%- if forloop.first -%}{%- assign ld = 'eager' -%}{%- else -%}{%- assign ld = 'lazy' -%}{%- endif -%}
+              {%- if loc_img -%}
+                {{ loc_img | image_url: width: 1100 | image_tag: loading: ld, sizes: '(min-width: 900px) 600px, 100vw', widths: '500, 700, 900, 1100', alt: loc_img.alt }}
+              {%- else -%}
+                {{ m | image_url: width: 1100 | image_tag: loading: ld, sizes: '(min-width: 900px) 600px, 100vw', widths: '500, 700, 900, 1100', alt: m.alt }}
+              {%- endif -%}
+            {%- endif -%}
+          </div>
+        {%- endfor -%}
+        <button type="button" class="hg-gallery__arrow hg-gallery__arrow--prev" aria-label="Previous" data-hg-prev><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M15 5l-7 7 7 7"/></svg></button>
+        <button type="button" class="hg-gallery__arrow hg-gallery__arrow--next" aria-label="Next" data-hg-next><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M9 5l7 7-7 7"/></svg></button>
+      </div>
+      <div class="hg-gallery__thumbs">
+        {%- for m in p.media -%}
+          {%- assign loc_img = nil -%}
+          {%- assign mi = forloop.index0 -%}{%- if loc_gallery and mi < loc_gallery.size and m.media_type == 'image' -%}{%- for li in loc_gallery offset: mi limit: 1 -%}{%- assign loc_img = li -%}{%- endfor -%}{%- endif -%}
+          <button type="button" class="hg-gallery__thumb{% if forloop.first %} is-active{% endif %}" data-hg-thumb="{{ forloop.index0 }}" aria-label="Show media {{ forloop.index }}">
+            {%- if loc_img -%}{{ loc_img | image_url: width: 160 | image_tag: loading: 'lazy', alt: '' }}{%- else -%}{{ m.preview_image | image_url: width: 160 | image_tag: loading: 'lazy', alt: '' }}{%- endif -%}
+            {%- if m.media_type == 'video' -%}<span class="hg-play">▶</span>{%- endif -%}
+          </button>
+        {%- endfor -%}
+      </div>
+    </div>
+
+    <div class="hg-info">
+      {%- if review_count > 0 -%}<a href="#reviews" class="hg-rating"><span class="hg-stars">★★★★★</span><span>{{ rating_avg }}/5 · {{ review_count }} {{ 'hg.reviews' | t }}</span></a>{%- endif -%}
+      <h1 class="hg-title">{{ p.title }}</h1>
+      <div class="hg-price">
+        <span data-hg-price>{{ current.price | money }}</span>
+        <s data-hg-compare>{% if current.compare_at_price > current.price %}{{ current.compare_at_price | money }}{% endif %}</s>
+        {%- if current.compare_at_price > current.price -%}{%- assign pct = current.compare_at_price | minus: current.price | times: 100 | divided_by: current.compare_at_price -%}<span class="hg-price__save" data-hg-save data-tpl="{{ 'hg.save' | t: pct: '#' | escape }}">{{ 'hg.save' | t: pct: pct }}</span>{%- endif -%}
+      </div>
+      <ul class="hg-benefits">
+        {%- assign benefit_lines = section.settings.benefits | newline_to_br | split: '<br />' -%}
+        {%- for line in benefit_lines -%}{%- assign l = line | strip -%}{%- if l != blank -%}<li><svg class="hg-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>{{ l }}</span></li>{%- endif -%}{%- endfor -%}
+      </ul>
+
+      <form class="hg-form" data-hg-form action="{{ routes.cart_add_url }}" method="post">
+        <input type="hidden" name="id" value="{{ current.id }}" data-hg-variant-input>
+        <input type="hidden" name="quantity" value="{{ section.settings.bundle_default | default: 1 }}" data-hg-qty>
+        {%- if opt_version.values.size > 2 -%}
+        {%- comment -%} Many styles: compact picture tiles instead of big offer cards {%- endcomment -%}
+        <div class="hg-label">{{ opt_version.name }}: <b data-hg-style-label>{{ current.option1 }}</b></div>
+        <div class="hg-styles" role="radiogroup" aria-label="{{ opt_version.name }}">
+          {%- for v in opt_version.values -%}
+            {%- liquid
+              assign first_v = nil
+              for var in p.variants
+                if var.option1 == v and first_v == nil
+                  assign first_v = var
+                endif
+              endfor
+              assign simg = first_v.featured_image | default: p.featured_image
+            -%}
+            <label class="hg-style{% if current.option1 == v %} is-selected{% endif %}" data-hg-offer="{{ v | escape }}" title="{{ v | escape }}">
+              <input type="radio" name="hg-version" value="{{ v | escape }}" {% if current.option1 == v %}checked{% endif %}>
+              <span class="hg-style__img">{{ simg | image_url: width: 240 | image_tag: loading: 'lazy', alt: v }}</span>
+              <span class="hg-style__name">{{ v }}</span>
+            </label>
+          {%- endfor -%}
+        </div>
+        {%- elsif opt_version.values.size > 1 -%}
+        <div class="hg-label">{{ 'hg.version' | t }}</div>
+        <div class="hg-offers" role="radiogroup" aria-label="Choose your version">
+          {%- for v in opt_version.values -%}
+            {%- liquid
+              assign first_v = nil
+              for var in p.variants
+                if var.option1 == v and first_v == nil
+                  assign first_v = var
+                endif
+              endfor
+              if forloop.index == 1
+                assign desc = section.settings.offer_1_desc
+                assign flag = section.settings.offer_1_flag
+              else
+                assign desc = section.settings.offer_2_desc
+                assign flag = section.settings.offer_2_flag
+              endif
+              assign is_sel = false
+              if current.option1 == v
+                assign is_sel = true
+              endif
+            -%}
+            <label class="hg-offer{% if is_sel %} is-selected{% endif %}" data-hg-offer="{{ v | escape }}">
+              <input type="radio" name="hg-version" value="{{ v | escape }}" {% if is_sel %}checked{% endif %}>
+              <span class="hg-offer__dot"></span>
+              <span class="hg-offer__main">
+                <span class="hg-offer__name">{{ v | remove: ' Version' }}{%- if flag != blank -%}<span class="hg-offer__flag">{{ flag }}</span>{%- endif -%}</span>
+                <span class="hg-offer__desc">{{ desc }}</span>
+              </span>
+              <span class="hg-offer__price">{{ first_v.price | money }}{%- if first_v.compare_at_price > first_v.price -%}<s>{{ first_v.compare_at_price | money }}</s>{%- endif -%}</span>
+              <span class="hg-offer__extra">
+              {%- if opt_color -%}
+                <div class="hg-label hg-label--icon"><svg class="hg-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 100 18c1.1 0 1.6-.8 1.6-1.6 0-.5-.2-.8-.4-1.1-.3-.3-.4-.6-.4-1 0-.9.7-1.6 1.6-1.6H16a5 5 0 005-5C21 6.4 17 3 12 3z"/><circle cx="7.5" cy="11" r="1"/><circle cx="10" cy="7" r="1"/><circle cx="14.5" cy="7" r="1"/></svg>{{ 'hg.color' | t }}: <span data-hg-color-label>{{ current.option2 }}</span></div>
+                <div class="hg-swatches">
+                  {%- for c in opt_color.values -%}
+                    {%- liquid
+                      assign hexes = '#1d1d1f,#f7f7f5,#f3b9c8,#cccccc,#cccccc' | split: ','
+                      assign hex = hexes[forloop.index0]
+                    -%}
+                    <button type="button" class="hg-swatch{% if current.option2 == c %} is-active{% endif %}" data-hg-color="{{ c | escape }}"><i style="background:{{ hex }}"></i>{{ c }}</button>
+                  {%- endfor -%}
+                </div>
+              {%- endif -%}
+
+              {%- if v contains section.settings.gifts_version and section.settings.gift_1_image != blank -%}
+                <div class="hg-label hg-label--icon" style="margin-top:12px"><svg class="hg-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 12.3l2.7 2.7L16 9.5"/></svg>{{ section.settings.gifts_title }}</div>
+                <div class="hg-gifts">
+                  {%- if section.settings.gift_1_image != blank -%}
+                    <div class="hg-gift">{{ section.settings.gift_1_image | image_url: width: 100 | image_tag: loading: 'lazy', alt: section.settings.gift_1_name }}<span><b>{{ section.settings.gift_1_name }}</b><small>{{ 'hg.included' | t }}</small></span></div>
+                  {%- endif -%}
+                  {%- if section.settings.gift_2_image != blank -%}
+                    <div class="hg-gift">{{ section.settings.gift_2_image | image_url: width: 100 | image_tag: loading: 'lazy', alt: section.settings.gift_2_name }}<span><b>{{ section.settings.gift_2_name }}</b><small>{{ 'hg.included' | t }}</small></span></div>
+                  {%- endif -%}
+                </div>
+              {%- endif -%}
+
+              </span>
+            </label>
+          {%- endfor -%}
+        </div>
+        {%- endif -%}
+
+        {%- liquid
+          assign bqty = section.settings.bundle_qtys | default: '1,2,3' | split: ','
+          assign bdef = section.settings.bundle_default | default: 1 | plus: 0
+          assign thumb = current.featured_image | default: p.featured_image
+        -%}
+        <div class="hg-bundles" role="radiogroup" aria-label="{{ 'hg.offer_heading' | t }}">
+          <div class="hg-bundles__head"><span>{{ 'hg.offer_heading' | t }}</span></div>
+          {%- for q in bqty -%}
+            {%- liquid
+              assign n = q | strip | plus: 0
+              assign total = current.price | times: n
+              assign total_cmp = current.compare_at_price | default: 0 | times: n
+              assign tkey = 'hg.bundle_desc_' | append: n
+              assign free = false
+              if n >= section.settings.free_ship_qty
+                assign free = true
+              endif
+            -%}
+            <label class="hg-bundle{% if n == bdef %} is-selected{% endif %}" data-hg-bundle="{{ n }}" data-total="{{ total }}" data-total-cmp="{{ total_cmp }}">
+              <input type="radio" name="hg-bundle" value="{{ n }}"{% if n == bdef %} checked{% endif %}>
+              {%- if n == section.settings.popular_qty -%}<span class="hg-bundle__tag">{{ 'hg.most_popular' | t }}</span>{%- elsif n == section.settings.family_qty -%}<span class="hg-bundle__tag">{{ 'hg.family_pack' | t }}</span>{%- endif -%}
+              <span class="hg-bundle__img hg-bundle__img--{{ n | at_most: 3 }}">
+                {%- if thumb -%}{%- for i in (1..n) limit: 3 -%}{{ thumb | image_url: width: 120 | image_tag: loading: 'lazy', alt: '' }}{%- endfor -%}{%- endif -%}
+              </span>
+              <span class="hg-bundle__main">
+                <span class="hg-bundle__name">{{ 'hg.buy_n' | t: n: n }}{%- if free -%}<span class="hg-bundle__pill hg-bundle__pill--free">{{ 'hg.free_shipping' | t }}</span>{%- else -%}<span class="hg-bundle__pill">{%- assign unit = current.price | money -%}{{ 'hg.per_door' | t: price: unit }}</span>{%- endif -%}</span>
+                <span class="hg-bundle__desc">{{ tkey | t }}</span>
+              </span>
+              <span class="hg-bundle__price">{{ total | money }}{%- if total_cmp > total -%}<s>{{ total_cmp | money }}</s>{%- endif -%}</span>
+            </label>
+          {%- endfor -%}
+        </div>
+
+        <button type="submit" class="button button--primary hg-atc" style="margin-top:18px" data-hg-atc><span data-hg-atc-label>{{ 'hg.add_to_cart' | t }}</span></button>
+      </form>
+
+      <div class="hg-trust">
+        <div><svg class="hg-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v5.5c0 4.4-3 8.2-7 9.5-4-1.3-7-5.1-7-9.5V6l7-3z"/><path d="M8.8 12l2.2 2.2 4.2-4.4"/></svg>{{ section.settings.trust_1 }}</div>
+        <div><svg class="hg-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h11v9H3zM14 9h4l3 3v3h-7"/><circle cx="7" cy="17.5" r="1.8"/><circle cx="17.5" cy="17.5" r="1.8"/></svg>{{ section.settings.trust_2 }}</div>
+        <div><svg class="hg-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10.5" width="14" height="10" rx="2"/><path d="M8 10.5V7.5a4 4 0 018 0v3"/></svg>{{ section.settings.trust_3 }}</div>
+      </div>
+
+      {%- if review_count > 0 -%}
+        <div class="hg-testis" data-hg-testis>
+          {%- assign shown = 0 -%}
+          {%- for r in shop.metaobjects.hg_review.values -%}
+            {%- if r.featured.value == true and shown < 3 -%}
+              {%- assign shown = shown | plus: 1 -%}
+              <div class="hg-testi">
+                {%- if r.photo.value != blank -%}{%- assign alt = 'Photo from ' | append: r.name.value -%}{{ r.photo.value | image_url: width: 120 | image_tag: loading: 'lazy', alt: alt }}{%- endif -%}
+                <div><div class="hg-testi__who">{{ r.name.value }} <span class="hg-stars">★★★★★</span> <span class="hg-ver"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.4 2.1 3.2-.3.9 3.1 2.8 1.6-1.1 3 1.1 3-2.8 1.6-.9 3.1-3.2-.3L12 22l-2.4-2.1-3.2.3-.9-3.1-2.8-1.6 1.1-3-1.1-3 2.8-1.6.9-3.1 3.2.3z"/><path d="M8.5 12.2l2.3 2.3 4.7-4.8" fill="none" stroke="#fff" stroke-width="2"/></svg> {{ 'hg.verified_buyer' | t }}</span></div><p>{{ r.body.value }}</p></div>
+              </div>
+            {%- endif -%}
+          {%- endfor -%}
+        </div>
+        {%- if shown > 1 -%}<div class="hg-dots" data-hg-dots>{%- for i in (1..shown) -%}<button type="button" aria-label="Review {{ i }}"{% if forloop.first %} class="is-on"{% endif %}></button>{%- endfor -%}</div>{%- endif -%}
+      {%- endif -%}
+
+      <div class="hg-acc">
+        <details open><summary><span class="hg-sum">{%- case 'book' -%}{%- when 'book' -%}<svg class="hg-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 016.5 3H20v15H6.5A2.5 2.5 0 004 20.5z"/><path d="M4 20.5A2.5 2.5 0 016.5 18H20v3H6.5"/></svg>{%- when 'truck' -%}<svg class="hg-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h11v9H3zM14 9h4l3 3v3h-7"/><circle cx="7" cy="17.5" r="1.8"/><circle cx="17.5" cy="17.5" r="1.8"/></svg>{%- when 'shield' -%}<svg class="hg-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v5.5c0 4.4-3 8.2-7 9.5-4-1.3-7-5.1-7-9.5V6l7-3z"/><path d="M8.8 12l2.2 2.2 4.2-4.4"/></svg>{%- when 'gift' -%}<svg class="hg-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M5 12v9h14v-9M12 8v13M12 8c-1.5-3-5-3.5-5-1.2S10 8 12 8zm0 0c1.5-3 5-3.5 5-1.2S14 8 12 8z"/></svg>{%- endcase -%}{{ 'hg.description' | t }}</span></summary><div class="hg-acc__body">{{ p.description }}</div></details>
+        {%- for block in section.blocks -%}
+          <details {{ block.shopify_attributes }}><summary><span class="hg-sum">{%- case block.settings.icon -%}{%- when 'book' -%}<svg class="hg-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 016.5 3H20v15H6.5A2.5 2.5 0 004 20.5z"/><path d="M4 20.5A2.5 2.5 0 016.5 18H20v3H6.5"/></svg>{%- when 'truck' -%}<svg class="hg-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h11v9H3zM14 9h4l3 3v3h-7"/><circle cx="7" cy="17.5" r="1.8"/><circle cx="17.5" cy="17.5" r="1.8"/></svg>{%- when 'shield' -%}<svg class="hg-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v5.5c0 4.4-3 8.2-7 9.5-4-1.3-7-5.1-7-9.5V6l7-3z"/><path d="M8.8 12l2.2 2.2 4.2-4.4"/></svg>{%- when 'gift' -%}<svg class="hg-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M5 12v9h14v-9M12 8v13M12 8c-1.5-3-5-3.5-5-1.2S10 8 12 8zm0 0c1.5-3 5-3.5 5-1.2S14 8 12 8z"/></svg>{%- endcase -%}{{ block.settings.title }}</span></summary><div class="hg-acc__body">{{ block.settings.body }}</div></details>
+        {%- endfor -%}
+      </div>
+    </div>
+  </div>
+
+  <div class="hg-sticky" data-hg-sticky>
+    <div class="hg-sticky__info"><b>{{ p.title }}</b><span data-hg-sticky-price>{{ current.price | money }}</span><s data-hg-sticky-compare>{% if current.compare_at_price > current.price %}{{ current.compare_at_price | money }}{% endif %}</s></div>
+    <button type="button" class="button button--primary" data-hg-sticky-btn>{{ 'hg.add_to_cart' | t }}</button>
+  </div>
+</div>
+
+<script type="application/json" data-hg-variants>
+  {{ p.variants | json }}
+</script>
+<script>
+(() => {
+  const root = document.getElementById('hg-product-{{ section.id }}');
+  if (!root) return;
+  const variants = JSON.parse(root.parentElement.querySelector('[data-hg-variants]').textContent);
+  const mf = {{ shop.money_format | json }};
+  const money = (c) => mf.replace(/\{\{\s*(\w+)\s*\}\}/, (_, k) => { const x = (c / 100).toFixed(2); return k.includes('comma') ? x.replace('.', ',') : x; });
+  const media = [...root.querySelectorAll('.hg-gallery__slide')];
+  const thumbs = [...root.querySelectorAll('[data-hg-thumb]')];
+  let idx = 0;
+  const show = (i) => {
+    idx = (i + media.length) % media.length;
+    media.forEach((m, k) => {
+      m.classList.toggle('is-active', k === idx);
+      const v = m.querySelector('video'); if (v) { k === idx ? v.play().catch(() => {}) : v.pause(); }
+    });
+    thumbs.forEach((t, k) => t.classList.toggle('is-active', k === idx));
+  };
+  thumbs.forEach((t) => t.addEventListener('click', () => show(+t.dataset.hgThumb)));
+  root.querySelector('[data-hg-prev]').addEventListener('click', () => show(idx - 1));
+  root.querySelector('[data-hg-next]').addEventListener('click', () => show(idx + 1));
+  let sx = null; const main = root.querySelector('.hg-gallery__main');
+  main.addEventListener('touchstart', (e) => { sx = e.touches[0].clientX; }, { passive: true });
+  main.addEventListener('touchend', (e) => { if (sx === null) return; const dx = e.changedTouches[0].clientX - sx; if (Math.abs(dx) > 40) show(idx + (dx < 0 ? 1 : -1)); sx = null; });
+
+  const state = { version: null, color: null };
+  const input = root.querySelector('[data-hg-variant-input]');
+  const cur = variants.find((v) => String(v.id) === input.value) || variants[0];
+  state.version = cur.option1; state.color = cur.option2;
+  const update = () => {
+    const v = variants.find((x) => x.option1 === state.version && (!state.color || x.option2 === state.color));
+    if (!v) return;
+    input.value = v.id;
+    root.querySelectorAll('[data-hg-offer]').forEach((o) => {
+      const on = o.dataset.hgOffer === state.version;
+      o.classList.toggle('is-selected', on); o.querySelector('input').checked = on;
+    });
+    root.querySelectorAll('[data-hg-color]').forEach((s) => s.classList.toggle('is-active', s.dataset.hgColor === state.color));
+    root.querySelectorAll('[data-hg-color-label]').forEach((l) => { l.textContent = state.color; });
+    root.querySelectorAll('[data-hg-style-label]').forEach((l) => { l.textContent = state.version; });
+    if (v.featured_image) root.querySelectorAll('.hg-bundle__img img').forEach((i) => { i.removeAttribute('srcset'); i.src = v.featured_image.src + (v.featured_image.src.includes('?') ? '&' : '?') + 'width=120'; });
+    root.querySelector('[data-hg-price]').textContent = money(v.price);
+    root.querySelector('[data-hg-compare]').textContent = v.compare_at_price > v.price ? money(v.compare_at_price) : '';
+    const sv = root.querySelector('[data-hg-save]'); if (sv) sv.textContent = v.compare_at_price > v.price ? (sv.dataset.tpl || 'SAVE #%').replace('#', Math.floor((v.compare_at_price - v.price) * 100 / v.compare_at_price)) : '';
+    const sp = root.querySelector('[data-hg-sticky-price]'); if (sp) sp.textContent = money(v.price);
+    const sc = root.querySelector('[data-hg-sticky-compare]'); if (sc) sc.textContent = v.compare_at_price > v.price ? money(v.compare_at_price) : '';
+    if (v.featured_media) { const k = media.findIndex((m) => m.dataset.mediaId == v.featured_media.id); if (k > -1) show(k); }
+    const u = new URL(location.href); u.searchParams.set('variant', v.id); history.replaceState(null, '', u);
+  };
+  root.querySelectorAll('[data-hg-offer]').forEach((o) => o.addEventListener('click', (e) => {
+    if (e.target.closest('[data-hg-color]')) return;
+    if (state.version !== o.dataset.hgOffer) { state.version = o.dataset.hgOffer; update(); }
+  }));
+  const qty = root.querySelector('[data-hg-qty]');
+  const setBundle = (b) => {
+    qty.value = b.dataset.hgBundle;
+    root.querySelectorAll('[data-hg-bundle]').forEach((o) => { const on = o === b; o.classList.toggle('is-selected', on); o.querySelector('input').checked = on; });
+    const sp = root.querySelector('[data-hg-sticky-price]'); if (sp) sp.textContent = money(+b.dataset.total);
+    const sc = root.querySelector('[data-hg-sticky-compare]'); if (sc) sc.textContent = +b.dataset.totalCmp > +b.dataset.total ? money(+b.dataset.totalCmp) : '';
+  };
+  const bSel = root.querySelector('[data-hg-bundle].is-selected'); if (bSel) setBundle(bSel);
+  root.querySelectorAll('[data-hg-bundle]').forEach((b) => b.addEventListener('click', () => setBundle(b)));
+  root.querySelectorAll('[data-hg-color]').forEach((s) => s.addEventListener('click', (e) => {
+    e.preventDefault(); state.color = s.dataset.hgColor; update();
+  }));
+
+  const tw = root.querySelector('[data-hg-testis]'), dots = root.querySelectorAll('[data-hg-dots] button');
+  if (tw && dots.length) {
+    const cards = [...tw.children];
+    dots.forEach((d, i) => d.addEventListener('click', () => tw.scrollTo({ left: cards[i].offsetLeft - tw.offsetLeft, behavior: 'smooth' })));
+    tw.addEventListener('scroll', () => { const i = Math.round(tw.scrollLeft / (cards[0].offsetWidth + 10)); dots.forEach((d, k) => d.classList.toggle('is-on', k === i)); }, { passive: true });
+    let ti = 0; setInterval(() => { if (tw.matches(':hover')) return; ti = (ti + 1) % cards.length; tw.scrollTo({ left: cards[ti].offsetLeft - tw.offsetLeft, behavior: 'smooth' }); }, 6000);
+  }
+  const form = root.querySelector('[data-hg-form]');
+  const btn = root.querySelector('[data-hg-atc]');
+  const addToCart = async () => {
+    btn.disabled = true;
+    try {
+      const drawer = document.querySelector('cart-drawer');
+      const res = await fetch('{{ routes.cart_add_url }}.js', {
+        method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+        body: JSON.stringify({ items: [{ id: +input.value, quantity: +(qty ? qty.value : 1) || 1 }], sections: 'cart-drawer,cart-icon-bubble', sections_url: location.pathname })
+      });
+      const data = await res.json();
+      if (!res.ok) throw new Error(data.description || 'Could not add');
+      const bubble = document.getElementById('cart-icon-bubble');
+      if (bubble && data.sections && data.sections['cart-icon-bubble']) {
+        const d = new DOMParser().parseFromString(data.sections['cart-icon-bubble'], 'text/html').querySelector('.shopify-section');
+        if (d) bubble.innerHTML = d.innerHTML;
+      }
+      if (drawer && data.sections && data.sections['cart-drawer']) { drawer.classList.remove('is-empty'); drawer.renderContents(data); }
+      else location.href = '{{ routes.cart_url }}';
+    } catch (err) { form.submit(); }
+    finally { btn.disabled = false; }
+  };
+  form.addEventListener('submit', (e) => { e.preventDefault(); addToCart(); });
+  root.querySelector('[data-hg-sticky-btn]').addEventListener('click', addToCart);
+  const sticky = root.querySelector('[data-hg-sticky]');
+  new IntersectionObserver(([en]) => sticky.classList.toggle('is-visible', !en.isIntersecting && en.boundingClientRect.top < 0)).observe(btn);
+})();
+</script>
+
+{% schema %}
+{
+  "name": "Holy Glow product",
+  "tag": "section",
+  "settings": [
+    { "type": "product", "id": "product", "label": "Product (empty = current page product)" },
+    { "type": "text", "id": "rating_value", "label": "Rating", "default": "4.9" },
+    { "type": "textarea", "id": "benefits", "label": "Benefits (one per line)", "default": "Read at night without waking anyone\nSoft, even glow, gentle on tired eyes\nFits any Bible or devotional\nRechargeable, no cords" },
+    { "type": "text", "id": "default_version", "label": "Version selected by default", "default": "GlowMax+ Version" },
+    { "type": "text", "id": "offer_1_desc", "label": "Offer 1 description", "default": "1 white light tone" },
+    { "type": "text", "id": "offer_1_flag", "label": "Offer 1 flag" },
+    { "type": "text", "id": "offer_2_desc", "label": "Offer 2 description", "default": "3 light tones, dimmer + timer" },
+    { "type": "text", "id": "offer_2_flag", "label": "Offer 2 flag", "default": "Most popular" },
+    { "type": "text", "id": "gifts_version", "label": "Version that gets the free gifts", "default": "GlowMax+ Version" },
+    { "type": "text", "id": "gifts_title", "label": "Gifts title", "default": "Included with GlowMax+" },
+    { "type": "image_picker", "id": "gift_1_image", "label": "Gift 1 image" },
+    { "type": "text", "id": "gift_1_name", "label": "Gift 1 name", "default": "Adjustable Brightness" },
+    { "type": "text", "id": "gift_1_value", "label": "Gift 1 value", "default": "$2.95" },
+    { "type": "image_picker", "id": "gift_2_image", "label": "Gift 2 image" },
+    { "type": "text", "id": "gift_2_name", "label": "Gift 2 name", "default": "Crystal EyeShield" },
+    { "type": "text", "id": "gift_2_value", "label": "Gift 2 value", "default": "$1.95" },
+    { "type": "text", "id": "bundle_qtys", "label": "Bundle quantities (comma list)", "default": "1,2,3" },
+    { "type": "number", "id": "bundle_default", "label": "Bundle selected by default", "default": 2 },
+    { "type": "number", "id": "free_ship_qty", "label": "Free shipping from quantity", "default": 2 },
+    { "type": "number", "id": "popular_qty", "label": "'Most popular' tag on quantity", "default": 2 },
+    { "type": "number", "id": "family_qty", "label": "'Family pack' tag on quantity", "default": 3 },
+    { "type": "text", "id": "trust_1", "label": "Trust 1", "default": "30-day guarantee" },
+    { "type": "text", "id": "trust_2", "label": "Trust 2", "default": "Tracked shipping" },
+    { "type": "text", "id": "trust_3", "label": "Trust 3", "default": "Secure checkout" }
+  ],
+  "blocks": [
+    { "type": "tab", "name": "Accordion tab", "settings": [
+      { "type": "text", "id": "title", "label": "Title", "default": "Shipping" },
+      { "type": "select", "id": "icon", "label": "Icon", "default": "truck", "options": [ { "value": "none", "label": "None" }, { "value": "truck", "label": "Truck" }, { "value": "shield", "label": "Shield" }, { "value": "book", "label": "Book" }, { "value": "gift", "label": "Gift" } ] },
+      { "type": "richtext", "id": "body", "label": "Text" }
+    ] }
+  ],
+  "presets": [{ "name": "Holy Glow product" }]
+}
+{% endschema %}
