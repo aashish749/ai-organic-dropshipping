@@ -132,18 +132,6 @@
         "compare_4"
       ]
     },
-    "story2": {
-      "type": "hg-story",
-      "settings": {
-        "dark": false,
-        "flip": true,
-        "eyebrow": "Fits your handle",
-        "heading": "One small cut and the handle pops through",
-        "text": "<p>Cut a small slit where your handle is.</p><p>Push the handle through.</p><p>The door opens and closes like before, now as a pixel block door.</p>",
-        "button": "",
-        "video": "shopify://files/videos/door-cover-handle-cut-and-reveal.mp4"
-      }
-    },
     "faq": {
       "type": "hg-faq",
       "settings": {
@@ -238,7 +226,6 @@
     "ticker",
     "story1",
     "compare",
-    "story2",
     "faq",
     "guarantee"
   ]
