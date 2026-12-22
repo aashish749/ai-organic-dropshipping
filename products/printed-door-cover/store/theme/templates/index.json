@@ -1,0 +1,245 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "hg-product",
+      "settings": {
+        "rating_value": "",
+        "benefits": "Turns any plain door into a pixel block door\nSlips on in 2 minutes, no tools, no glue\nStretchy fabric with elastic edges, fits most doors\nWashable, removable, leaves no marks",
+        "default_version": "Birch Door",
+        "offer_1_desc": "Full-door print, fits most interior doors",
+        "offer_1_flag": "Bestseller",
+        "offer_2_desc": "Full-door print, fits most interior doors",
+        "offer_2_flag": "",
+        "gifts_version": "none",
+        "gifts_title": "",
+        "gift_1_name": "",
+        "gift_2_name": "",
+        "gift_1_value": "",
+        "gift_2_value": "",
+        "trust_1": "30-day guarantee",
+        "trust_2": "Tracked shipping",
+        "trust_3": "Secure checkout",
+        "product": "pixel-block-door-cover"
+      },
+      "blocks": {
+        "main_0": {
+          "type": "tab",
+          "settings": {
+            "title": "How to install",
+            "icon": "book",
+            "body": "<p>1. Pull the cover over the top of the door like a fitted sheet.</p><p>2. Stretch it down the sides and tuck the bottom edge.</p><p>3. Make one small cut at the handle and push the handle through. Done.</p>"
+          }
+        },
+        "main_1": {
+          "type": "tab",
+          "settings": {
+            "title": "Shipping",
+            "icon": "truck",
+            "body": "<p><strong>Buy 2 to get free shipping.</strong> Orders with 2 or more items ship free. A single item ships for $5.</p><p>Every order ships with tracking, sent to you by email.</p>"
+          }
+        },
+        "main_2": {
+          "type": "tab",
+          "settings": {
+            "title": "30-day guarantee",
+            "icon": "shield",
+            "body": "<p>Don't love it, or it arrives damaged? Tell us within 30 days and we refund or replace it.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "main_0",
+        "main_1",
+        "main_2"
+      ]
+    },
+    "ticker": {
+      "type": "hg-ticker",
+      "settings": {
+        "items": "Pixel block door in 2 minutes|No tools, no glue|Fits most doors|Buy 2, free shipping"
+      }
+    },
+    "story1": {
+      "type": "hg-story",
+      "settings": {
+        "dark": true,
+        "eyebrow": "2-minute makeover",
+        "heading": "Pull it over. That's it.",
+        "text": "<p>The stretch fabric slips over your door like a fitted sheet.</p><p>Elastic edges grip all four sides, so it sits tight and flat.</p>",
+        "button": "Shop now",
+        "video": "shopify://files/videos/door-cover-install-pull-over-door.mp4"
+      }
+    },
+    "compare": {
+      "type": "hg-compare",
+      "settings": {
+        "eyebrow": "Why Door Cover USA",
+        "heading": "The easiest room upgrade",
+        "us": "Door Cover USA",
+        "them": "Paint & stickers"
+      },
+      "blocks": {
+        "compare_0": {
+          "type": "row",
+          "settings": {
+            "label": "Done in 2 minutes",
+            "them": false
+          }
+        },
+        "compare_1": {
+          "type": "row",
+          "settings": {
+            "label": "No tools, no mess",
+            "them": false
+          }
+        },
+        "compare_2": {
+          "type": "row",
+          "settings": {
+            "label": "Comes off without a mark",
+            "them": false
+          }
+        },
+        "compare_3": {
+          "type": "row",
+          "settings": {
+            "label": "Machine washable",
+            "them": false
+          }
+        },
+        "compare_4": {
+          "type": "row",
+          "settings": {
+            "label": "Makes the room look cooler",
+            "them": true
+          }
+        }
+      },
+      "block_order": [
+        "compare_0",
+        "compare_1",
+        "compare_2",
+        "compare_3",
+        "compare_4"
+      ]
+    },
+    "story2": {
+      "type": "hg-story",
+      "settings": {
+        "dark": false,
+        "flip": true,
+        "eyebrow": "Fits your handle",
+        "heading": "One small cut and the handle pops through",
+        "text": "<p>Cut a small slit where your handle is.</p><p>Push the handle through.</p><p>The door opens and closes like before, now as a pixel block door.</p>",
+        "button": "",
+        "video": "shopify://files/videos/door-cover-handle-cut-and-reveal.mp4"
+      }
+    },
+    "faq": {
+      "type": "hg-faq",
+      "settings": {
+        "heading": "Frequently asked questions",
+        "contact": "Still wondering about something?",
+        "contact_link": "Write to us"
+      },
+      "blocks": {
+        "faq_0": {
+          "type": "qa",
+          "settings": {
+            "q": "Will it fit my door?",
+            "a": "<p>It fits most standard interior doors. The stretchy fabric and elastic edges adjust to small differences in size and thickness.</p>"
+          }
+        },
+        "faq_1": {
+          "type": "qa",
+          "settings": {
+            "q": "How do I install it?",
+            "a": "<p>Pull it over the top of the door, stretch it down the sides, tuck the bottom and cut a small slit for the handle. No tools, no glue.</p>"
+          }
+        },
+        "faq_2": {
+          "type": "qa",
+          "settings": {
+            "q": "Will it damage my door?",
+            "a": "<p>No. Nothing sticks to the door, so it comes off without leaving a mark.</p>"
+          }
+        },
+        "faq_3": {
+          "type": "qa",
+          "settings": {
+            "q": "Does the door still close?",
+            "a": "<p>Yes. The fabric is thin, so the door opens and closes as usual.</p>"
+          }
+        },
+        "faq_4": {
+          "type": "qa",
+          "settings": {
+            "q": "Can I wash it?",
+            "a": "<p>Yes, machine wash cold on a gentle cycle and hang to dry.</p>"
+          }
+        },
+        "faq_5": {
+          "type": "qa",
+          "settings": {
+            "q": "What if I don't like it?",
+            "a": "<p>You're covered by our 30-day guarantee. Just contact us and we'll make it right.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "faq_0",
+        "faq_1",
+        "faq_2",
+        "faq_3",
+        "faq_4",
+        "faq_5"
+      ]
+    },
+    "guarantee": {
+      "type": "hg-guarantee",
+      "settings": {
+        "image": "shopify://shop_images/door-cover-kid-opening-door.png",
+        "heading": "30 days to love your new door",
+        "text": "Try it for 30 days. If it isn't for you, you get a full refund. Arrived damaged? We replace it.",
+        "days": "30",
+        "eyebrow": "Our promise",
+        "p1_t": "Full refund. ",
+        "p1": "Not for you? Tell us within 30 days.",
+        "p2_t": "Damaged? Replaced. ",
+        "p2": "We send a new one, no hassle.",
+        "p3_t": "Real people. ",
+        "p3": "Email us and we answer within 2 business days."
+      }
+    },
+    "designs": {
+      "type": "hg-designs",
+      "settings": {
+        "product": "pixel-block-door-cover",
+        "eyebrow": "Pick your door",
+        "heading": "Shop all designs",
+        "sub": "Every door, same easy 2-minute install.",
+        "button": "Choose this door",
+        "bg": "hg-alt"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "designs",
+    "ticker",
+    "story1",
+    "compare",
+    "story2",
+    "faq",
+    "guarantee"
+  ]
+}

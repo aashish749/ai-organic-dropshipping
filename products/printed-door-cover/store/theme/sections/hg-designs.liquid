@@ -1,0 +1,58 @@
+{%- comment -%} Shop-all grid: one card per door style (every variant of the product), new styles show up by themselves. Click = select it in the buy box above (or open the product page). {%- endcomment -%}
+{{ 'hg.css' | asset_url | stylesheet_tag }}
+{%- assign p = section.settings.product | default: all_products['pixel-block-door-cover'] -%}
+<section class="hg hg-section {{ section.settings.bg }}" id="hg-designs-{{ section.id }}">
+  <div class="hg-wrap">
+    {%- if section.settings.eyebrow != blank -%}<div style="text-align:center"><span class="hg-eyebrow">{{ section.settings.eyebrow }}</span></div>{%- endif -%}
+    <h2>{{ section.settings.heading }}</h2>
+    {%- if section.settings.sub != blank -%}<p class="hg-sub">{{ section.settings.sub }}</p>{%- endif -%}
+    <div class="hg-dgrid">
+      {%- for v in p.variants -%}
+        {%- assign img = v.featured_media | default: p.featured_media -%}
+        <a class="hg-dcard" href="{{ p.url }}?variant={{ v.id }}" data-hg-pick="{{ v.option1 | escape }}">
+          <span class="hg-dcard__img">
+            {{ img | image_url: width: 600 | image_tag: loading: 'lazy', sizes: '(min-width: 900px) 25vw, 50vw', widths: '300, 450, 600', alt: v.option1 }}
+            {%- if v.compare_at_price > v.price -%}<span class="hg-dcard__tag">-{{ v.compare_at_price | minus: v.price | times: 100 | divided_by: v.compare_at_price }}%</span>{%- endif -%}
+          </span>
+          <span class="hg-dcard__name">{{ v.option1 }}</span>
+          <span class="hg-dcard__price">{{ v.price | money }}{%- if v.compare_at_price > v.price -%} <s>{{ v.compare_at_price | money }}</s>{%- endif -%}</span>
+          <span class="hg-dcard__btn">{{ section.settings.button }}</span>
+        </a>
+      {%- endfor -%}
+    </div>
+  </div>
+</section>
+<style>
+#hg-designs-{{ section.id }} .hg-dgrid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; margin-top: 28px; }
+@media (max-width: 899px) { #hg-designs-{{ section.id }} .hg-dgrid { grid-template-columns: repeat(2, 1fr); gap: 12px; } }
+#hg-designs-{{ section.id }} .hg-dcard { display: flex; flex-direction: column; gap: 6px; text-decoration: none; color: var(--hg-ink); }
+#hg-designs-{{ section.id }} .hg-dcard__img { position: relative; display: block; aspect-ratio: 3 / 4; overflow: hidden; border-radius: var(--hg-radius, 12px); background: var(--hg-paper); }
+#hg-designs-{{ section.id }} .hg-dcard__img img { width: 100%; height: 100%; object-fit: cover; object-position: center 40%; transition: transform .35s ease; }
+#hg-designs-{{ section.id }} .hg-dcard:hover .hg-dcard__img img { transform: scale(1.04); }
+#hg-designs-{{ section.id }} .hg-dcard__tag { position: absolute; top: 10px; left: 10px; background: var(--hg-sale, #d33); color: #fff; font-size: 12px; font-weight: 700; padding: 3px 8px; border-radius: 99px; }
+#hg-designs-{{ section.id }} .hg-dcard__name { font-weight: 700; font-size: 16px; margin-top: 4px; }
+#hg-designs-{{ section.id }} .hg-dcard__price { font-size: 15px; }
+#hg-designs-{{ section.id }} .hg-dcard__price s { color: var(--hg-muted); margin-left: 4px; font-size: 13px; }
+#hg-designs-{{ section.id }} .hg-dcard__btn { margin-top: 4px; text-align: center; padding: 10px 8px; border-radius: 99px; background: var(--hg-ink); color: var(--hg-paper, #fff); font-weight: 700; font-size: 14px; }
+</style>
+<script>
+(() => {
+  const s = document.getElementById('hg-designs-{{ section.id }}'); if (!s) return;
+  s.querySelectorAll('[data-hg-pick]').forEach((a) => a.addEventListener('click', (e) => {
+    const offer = [...document.querySelectorAll('[data-hg-offer]')].find((o) => o.dataset.hgOffer === a.dataset.hgPick);
+    if (!offer) return;
+    e.preventDefault(); offer.click();
+    const t = document.getElementById('hg-buy'); if (t) t.scrollIntoView({ behavior: 'smooth' });
+  }));
+})();
+</script>
+{% schema %}
+{ "name": "HG all designs grid", "settings": [
+  { "type": "product", "id": "product", "label": "Product" },
+  { "type": "text", "id": "eyebrow", "label": "Eyebrow", "default": "Pick your door" },
+  { "type": "text", "id": "heading", "label": "Heading", "default": "Shop all designs" },
+  { "type": "text", "id": "sub", "label": "Sub text" },
+  { "type": "text", "id": "button", "label": "Button", "default": "Choose this door" },
+  { "type": "select", "id": "bg", "label": "Background", "default": "", "options": [ { "value": "", "label": "Cream" }, { "value": "hg-alt", "label": "Sand" }, { "value": "hg-dark", "label": "Navy" } ] } ],
+  "presets": [{ "name": "HG all designs grid" }] }
+{% endschema %}
