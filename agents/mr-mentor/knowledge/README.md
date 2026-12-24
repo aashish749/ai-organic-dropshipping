@@ -2,7 +2,8 @@
 
 Rules pulled from the last 6 months of YouTube videos by **TTP Ant** (TTPAnt channel, incl. guests and students) and
 **Kane Ecom** (incl. his student case studies). Range: 2026-06-24 → 2026-12-23. 119 videos (batches b1-b8).
-Built 2026-12-24. Batch b9 (17 Whisper-transcribed videos) is not in yet.
+Built 2026-12-24. Not in yet: 17 videos YouTube blocked captions for (16 TTP/Kane + TTP's 2026-12-24 video); Whisper
+transcripts weren't accurate enough, so they wait for real captions (list: "Missing" at the end of sources.md).
 
 ## The big rule: fast-changing, newest wins
 AI organic dropshipping changes very fast (Kane: "something major changes every ~6 months"). What they do NOW matters.

@@ -123,3 +123,22 @@ Add new videos at the top of the list.
 - 2026-06-30 | TTP Ant | How to scale products to $35,000 days | https://www.youtube.com/watch?v=zAx0e-EcfcQ | method | when to scale, 4-5 own accounts vs posters
 - 2026-06-25 | TTP Ant | how to make $100,000 bringing products to the market using AI | https://www.youtube.com/watch?v=BHdLTUUeOwQ | method | product types + ratios, 15 passionate niches, AI custom designs, Claude product finder
 - 2026-06-24 | Kane Ecom | How He Made 45,000 In 30 days After Starting Organic Dropshipping 5 Months Ago | https://www.youtube.com/watch?v=1eMtmJMGy4c | case study | product to new passionate niche, 30-50 products tested
+
+## Missing (captions blocked by YouTube on 2026-12-24, add when real captions come in)
+- 2026-12-24 | TTP Ant | Leaking how I make Ai Organic Dropshipping Videos in 15 minutes...(sauce) | https://youtu.be/DSVVOd-FDqg
+- 2026-12-05 | TTP Ant | The content strategy I used to make over $1M in ai organic dropshipping.. | https://youtu.be/S45klqCC_JQ
+- 2026-12-01 | TTP Ant | How to source Any custom product in Ai Organic Dropshipping... | https://youtu.be/iLKNSaqaiSs
+- 2026-10-13 | TTP Ant | How to find winning products using Amazon...(AI Organic Dropshipping) | https://youtu.be/OknFolGecwE
+- 2026-09-25 | TTP Ant | Finding winning products on the burner so you don't have to...(organic Dropshipping | https://youtu.be/U7rhWY7Xp9M
+- 2026-09-13 | TTP Ant | How to make AI videos that print $10k days in 5 minutes (NOT CLICKBAIT) | https://youtu.be/CaVESwkZkG8
+- 2026-07-14 | TTP Ant | How to ACTUALLY scale ORGANIC dropshipping products to $200k months in organic dropshipping..(Sauce) | https://youtu.be/IXFPuE0f6r8
+- 2026-12-02 | Kane Ecom | Leaking 5&6 Figure Products And Exactly Why Ai Organic Dropshipping | https://youtu.be/-zYnb_qHqzM
+- 2026-11-10 | Kane Ecom | How He Went From $40k/M To $42k/Day AI Organic Dropshipping | https://youtu.be/FB014EEwyJE
+- 2026-10-26 | Kane Ecom | How He Went From $5k/M To $65k/M With AI Organic Dropshipping | https://youtu.be/0l4mkkhK8nk
+- 2026-10-17 | Kane Ecom | How This Kid Just Went From $13k/M To $52k/M Ai Organic Dropshipping | https://youtu.be/AhlKFTz_Ems
+- 2026-10-16 | Kane Ecom | How He Made $10k In A Week At 16 AI Organic Dropshipping | https://youtu.be/A2NEYuTYOZE
+- 2026-09-15 | Kane Ecom | 16 RECENT Winning Products That Made Over $50,000 (Organic Dropshipping) | https://youtu.be/IRnrHssBRIo
+- 2026-09-04 | Kane Ecom | Leaking How I Test Products To Go Viral EVEYRTIME (Organic Dropshipping) | https://youtu.be/ElH3W-UkYHM
+- 2026-07-10 | Kane Ecom | The Product Formula Behind $100K/Month Organic Stores | https://youtu.be/jxzJZOON0wc
+- 2026-07-04 | Kane Ecom | Easiest Way To Bring Products To The Market Organic Dropshipping | https://youtu.be/6GxsCu2gYOM
+- 2026-06-28 | Kane Ecom | How I Actually Scroll My Burner Account to Find Winning Products | https://youtu.be/90zGBanerBg
