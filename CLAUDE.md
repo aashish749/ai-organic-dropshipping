@@ -13,7 +13,10 @@ the approval points. Talk casual and short. No markdown tables in the Hub chat (
 - **Mr. Validator**: checks every image and clip, sends bad ones back with fix notes.
 - **Mr. Editor**: spec → music, beat sync, captions, final video.
 - **Mr. Mentor**: any AI organic question ("worth it?", "how would TTP / Kane do it?") from `agents/mr-mentor/knowledge/` (TTP Ant + Kane Ecom, last 6 months, newest wins).
+- **Mr. Director**: after research, picks ~15 concepts (≈5 competitor, rest Library + wildcards), checks fit, writes a full blueprint each (hook, music + drop, captions, flow, body clips).
 - **Mr. Store Builder**: builds/changes the product's one-product Shopify store (follows the `shopify-store-build` skill).
+- **Mr. Supplier**: finds the supplier → ready-made (AliExpress/CJ), print-on-demand (5 Academy suppliers), custom on a base
+  product (Alibaba/1688 + MOQ → pre-order) or not sourceable; links, price, MOQ, go/no-go. Drafts supplier messages, never orders.
 Call an agent by its name ("Mr. Researcher, …"). Run independent jobs in parallel (e.g. researcher on 2 products,
 generator on several frames at once). Each agent keeps its notes in `agents/<name>/handoff.md` (create it if missing).
 

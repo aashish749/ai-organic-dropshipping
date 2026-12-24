@@ -3,7 +3,7 @@ name: supplier
 description: Use /supplier or a supplier-check request with a Reel, photo, link, or product description to identify the item and research exact and similar catalog matches.
 ---
 
-Use the operator's intended reference, including any corrections. For Instagram download the original Reel with audio via the project's Apify workflow first. If the download fails, follow the Instagram download recovery rule in AGENTS.md and continue the supplier check using the Reel in Playwright. Inspect the entire frame sequence and zoom or step through transitions to identify materials, dimensions if visible, moving parts, personalization and what comes in the box. Follow AGENTS.md for archiving and transcription. For photos inspect the original directly.
+Use the operator's intended reference, including any corrections. For Instagram download the original Reel with audio via the project's Apify workflow first. If the download fails, open the Reel in Playwright and continue the supplier check using the Reel in Playwright. Inspect the entire frame sequence and zoom or step through transitions to identify materials, dimensions if visible, moving parts, personalization and what comes in the box. Archive and transcribe as Mr. Researcher does. For photos inspect the original directly.
 
 Use this saved Academy supplier list for every search. Read the Academy document again only when the operator requests a refresh. Source: https://organichub.agency/academy/bff7ade6-8cd5-441b-a3ce-a5882f55e3fc
 
