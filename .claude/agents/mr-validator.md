@@ -42,7 +42,7 @@ The Hub **Details** photos (`get_product`, read the notes), the approved referen
    Make it so the human can see each mistake in a few seconds without scrubbing.
 3. Free fixes (a new start/end frame, a better keyframe) → you may make them right away with Codex, so they're ready.
 4. Paid redo → NEVER start it yourself. Tell the Operator what's wrong, the planned fix, model and credit cost, and wait
-   for a yes. Then Mr. Cameraman runs it.
+   for a yes. Then Mr. Clipmaker runs it.
 
 ## Always
 - New kind of mistake → one line in `brain/mistakes.md`. Product-specific → `products/<product>/product.md`.
