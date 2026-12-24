@@ -12,7 +12,7 @@ the approval points. Talk casual and short. No markdown tables in the Hub chat (
 - **Mr. Generator**: references, start frames, clips. Uploads everything to the Hub.
 - **Mr. Validator**: checks every image and clip, sends bad ones back with fix notes.
 - **Mr. Editor**: spec → music, beat sync, captions, final video.
-- **Mr. Mentor**: answers "is this product / idea worth it?" from `agents/mr-mentor/knowledge/`.
+- **Mr. Mentor**: any AI organic question ("worth it?", "how would TTP / Kane do it?") from `agents/mr-mentor/knowledge/` (TTP Ant + Kane Ecom, last 6 months, newest wins).
 Call an agent by its name ("Mr. Researcher, …"). Run independent jobs in parallel (e.g. researcher on 2 products,
 generator on several frames at once). Each agent keeps its notes in `agents/<name>/handoff.md` (create it if missing).
 

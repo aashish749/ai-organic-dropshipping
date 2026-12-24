@@ -77,7 +77,7 @@ Exact ffmpeg recipe (fonts, sizes, safe zone in px): no information yet — buil
 ### EU versions and translation
 - EU (DE/FR/IT, later ES): translate every caption (local language ~90% in product ads; English 3–8% of views even for 18–24), keep
   English trending music (local songs 0–2%), cut spoken English or move it into the caption, one account per country.
-  Report: `~/Desktop/eu-caption-research/report.md`. Audio checks via OpenRouter `google/gemini-3.8-flash`.
+  Report: `~/Desktop/eu-caption-research/report.md`. Audio checks: Whisper locally (free), never Gemini/paid AI.
 - Every translation (captions, briefs, store, anything): read the whole block first, translate sentence by sentence so each fits the
   ones around it (pronouns need their noun; "Seite" = page vs side; "liseuse" = e-reader), check who speaks and how the viewer is
   addressed, then read it next to the English and fix. Never line by line.
