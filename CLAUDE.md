@@ -57,6 +57,8 @@ The admin updates the **team files** for everyone (`git pull`): `CLAUDE.md`, `.c
 - memory (`~/.claude/projects/…/memory/`) and each agent's `handoff.md`.
 Only the admin edits team files (their `CLAUDE.local.md` says so). On anyone else's computer, a new rule or a change
 they ask for goes into their `CLAUDE.local.md` or memory, never into a team file, so the next update can't wipe it.
+Updates run from the Hub's **Files** page: the admin clicks **Publish to team**, everyone else sees "Team update ready"
+and clicks **Update** (their changed team files are backed up to `.updates/` first, **Undo last update** puts them back).
 
 ## API keys
 All keys live in `api-keys` in this folder (one per line, a short label in front). Read the key you need from
