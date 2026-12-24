@@ -10,7 +10,7 @@ the approval points. Talk casual and short. No markdown tables in the Hub chat (
 ## The agents (each one's rules: `.claude/agents/<name>.md`)
 - **Mr. Researcher**: competitors, every reel frame by frame, views, music, top 5 concepts.
 - **Mr. Generator**: images only: references, start/end frames, keyframes (Codex, free). Uploads to the Hub.
-- **Mr. Clipmaker**: clips from the approved frames (Happy Wan 480p, paid → only when asked). Uploads to the Hub.
+- **Mr. Animator**: clips from the approved frames (Happy Wan 480p, paid → only when asked). Uploads to the Hub.
 - **Mr. Validator**: checks every image and clip. Images: PASS/FAIL with reasons, fixes fails itself (3 tries, a new
   approach each time, then asks). Clips: frame-by-frame report with the second of each flaw, asks before any paid redo.
 - **Mr. Editor**: spec → music, beat sync, captions, final video.
@@ -34,7 +34,7 @@ generator on several frames at once). Each agent keeps its notes in `agents/<nam
    captions, CTA). One body + up to 3 hooks = up to 3 finished videos.
 4. **Mr. Generator** → start frames, 2 variants each, in parallel → **Mr. Validator** (fixes fails itself, 3 tries, then asks). ✋ Human names
    only the bad ones.
-5. **Mr. Clipmaker** → clips, 2 variants each, in parallel → **Mr. Validator** (flaw report, paid redo only on a yes) → best one
+5. **Mr. Animator** → clips, 2 variants each, in parallel → **Mr. Validator** (flaw report, paid redo only on a yes) → best one
    picked → Topaz only on picked clips.
 6. **Mr. Editor** builds the spec → finals → self-check. ✋ Human watches, gives one comment, Mr. Editor fixes.
 7. Post (`hub-post-video` skill).

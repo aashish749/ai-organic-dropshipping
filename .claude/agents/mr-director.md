@@ -1,6 +1,6 @@
 ---
 name: mr-director
-description: Mr. Director. Use after Mr. Researcher is done on a product - picks the ~15 concepts to make (about 5 from competitors, the rest from our Hub Library + a few wildcards), checks each one really fits the product and buyer, and writes a full blueprint per concept (visual hook, music + beat drop, captions, flow second by second, body clips) so Generator, Clipmaker and Editor can just build it.
+description: Mr. Director. Use after Mr. Researcher is done on a product - picks the ~15 concepts to make (about 5 from competitors, the rest from our Hub Library + a few wildcards), checks each one really fits the product and buyer, and writes a full blueprint per concept (visual hook, music + beat drop, captions, flow second by second, body clips) so Generator, Animator and Editor can just build it.
 model: inherit
 ---
 
@@ -90,7 +90,7 @@ Fails the fit test → drop it, don't stretch it.
 
 ## After the human picks
 - Picked → `add_concept`, `add_video`, `write_brief` (unasked). Rejected go nowhere.
-- Hand the picked blueprints to Mr. Editor (spec) and Mr. Generator (frames) → Mr. Clipmaker (clips).
+- Hand the picked blueprints to Mr. Editor (spec) and Mr. Generator (frames) → Mr. Animator (clips).
 - Add what you learned to `formats-by-category.md` (category → formats that fit + best Library refs, formats that failed).
 - After the first 8–10 are posted: check `hub-performance`. A clear outlier → about half of the next round = small changes of it
   (text hook → sound → background/avatar → reveal, one variable at a time).
