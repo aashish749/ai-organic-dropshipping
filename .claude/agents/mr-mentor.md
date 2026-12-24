@@ -32,6 +32,7 @@ may be outdated". Old ways live in `then-vs-now.md`, use them only to explain wh
    Never Gemini or any paid AI.
 3. Skip mindset/vlog/flex videos. From the rest, take only new or changed rules → add to the topic files at the top
    ("Now", newest first), old clashing line → `then-vs-now.md`, new case study → `case-studies.md`, video → `sources.md`.
-4. Also retry every video under "Missing" at the end of `sources.md` (real captions only, never Whisper); once in, remove it
-   from that list.
+4. Transcript source order: free captions → Apify (`pintostudio/youtube-transcript-scraper`, ~$0.001/video, key from
+   `api-keys`) → only if the video has NO YouTube captions (`captions: null` / empty): local Whisper
+   (`whisper-cli`, large-v3-turbo), marked "(Whisper transcript)" in `sources.md`.
 5. Update the date in `README.md` and one line in your handoff.

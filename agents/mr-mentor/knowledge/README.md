@@ -1,9 +1,9 @@
 # Mr. Mentor knowledge
 
 Rules pulled from the last 6 months of YouTube videos by **TTP Ant** (TTPAnt channel, incl. guests and students) and
-**Kane Ecom** (incl. his student case studies). Range: 2026-06-24 → 2026-12-23. 119 videos (batches b1-b8).
-Built 2026-12-24. Not in yet: 17 videos YouTube blocked captions for (16 TTP/Kane + TTP's 2026-12-24 video); Whisper
-transcripts weren't accurate enough, so they wait for real captions (list: "Missing" at the end of sources.md).
+**Kane Ecom** (incl. his student case studies). Range: 2026-06-24 → 2026-12-24. 136 videos (batches b1-b9).
+Built 2026-12-24. 14 videos have no YouTube captions and come from local Whisper transcripts (names/wording may be
+slightly off; marked in sources.md); everything else is real captions.
 
 ## The big rule: fast-changing, newest wins
 AI organic dropshipping changes very fast (Kane: "something major changes every ~6 months"). What they do NOW matters.
@@ -11,7 +11,7 @@ AI organic dropshipping changes very fast (Kane: "something major changes every 
 - When an older and a newer rule clash, the newer one is the rule; the old one goes to then-vs-now.md.
 - "TTP: … / Kane: …" = the two disagree right now; say both.
 - Rule format: `- <rule> — <Creator> <YYYY-MM-DD> [mm:ss](link)`. Always name the source video and date when answering.
-- Garbled names are marked "(probably)": WAP = Whop, Clone = Kling, One 3.0 = Wan 3.0.
+- Garbled names are marked "(probably)": WAP = Whop, Clone = Kling, One 3.0 = Wan 3.0; in Whisper transcripts Hicksfield = Higgsfield, Cling = Kling.
 - Left out on purpose (fraud / against platform or payment rules): fake tracking numbers, self/friend/free orders to
   dilute chargeback rates, fake AI reviews, telling customers an order shipped when it didn't, hiding refund terms,
   getting around AI-tool copyright/NSFW filters, stripping AI markers from files, re-posting others' videos to get

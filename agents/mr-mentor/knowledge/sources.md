@@ -4,6 +4,7 @@ Format: date | creator | title | link | verdict | what's useful. Kane Ecom dates
 Add new videos at the top of the list.
 
 ## Videos (newest first)
+- 2026-12-24 | TTP Ant | Leaking how I make Ai Organic Dropshipping Videos in 15 minutes...(sauce) | https://www.youtube.com/watch?v=DSVVOd-FDqg | method (Whisper transcript, no YouTube captions) | Claude + Higgsfield agent team (manager, generator, editor, researcher) that checks and fixes itself; "AI Ant" clone; 6 videos in 15-20 min
 - 2026-12-23 | Kane Ecom | How He Made $29,000 His First Month First Product With Ai Organic Dropshipping | https://www.youtube.com/watch?v=Y7npl7TbW14 | case study | soccer → NFL niche, Facebook best, 6-7K day from one video
 - 2026-12-20 | Kane Ecom | $22k In 2 Years To $29,000 In 3 Weeks With AI Organic Dropshipping | https://www.youtube.com/watch?v=hezA65-bo1E | case study | kept split-testing an outlier others dropped: 15 variants, 250M IG views
 - 2026-12-18 | Kane Ecom | How He Made $57,000 In 1 Month With Ai Organic Dropshipping (FULL BREAKDOWN) | https://www.youtube.com/watch?v=PivHNNw0rWo | case study | proven item to new audience, site work 0.4% → 1%+ CVR
@@ -21,9 +22,12 @@ Add new videos at the top of the list.
 - 2026-12-05 | Kane Ecom | How He Made $31,000 In 30 Days With Ai Organic Dropshipping | https://www.youtube.com/watch?v=o1BF_MI-JG8 | mostly filler | 31K across 3 stores, almost all IG
 - 2026-12-05 | TTP Ant | How he made $125,000 after switching from paid ads to AI Organic Dropshipping | https://www.youtube.com/watch?v=X96nxRfAhZI | case study | 1:1 as 2nd seller, 6-video test, 40 videos/day scaling, speed
 - 2026-12-05 | TTP Ant | How I helped him make $130,000 in 2 months with ai organic dropshipping..(product leaked) | https://www.youtube.com/watch?v=govVh39D5A8 | case study | resin lamps revived into 4 niches, "products don't die, concepts do"
+- 2026-12-05 | TTP Ant | The content strategy I used to make over $1M in ai organic dropshipping.. | https://www.youtube.com/watch?v=S45klqCC_JQ | method (Whisper transcript, no YouTube captions) | 6-10 different formats day 1, 10-15 formats from 3 sources, 5-variable split-test rounds, kill at 15 videos <5K
 - 2026-12-03 | Kane Ecom | The Strategy Behind Him Making $70k His First 2 Months In AI Organic Dropshipping | https://www.youtube.com/watch?v=FLAYsrGxiHc | case study | HP robe → goth robe, FB = virality / IG = conversion
 - 2026-12-03 | Kane Ecom | How He Made $15,000 In 30 Days Product Leaked | https://www.youtube.com/watch?v=jkHgu6C9A04 | case study | 20 concepts day one, 4 variants per outlier
+- 2026-12-02 | Kane Ecom | Leaking 5&6 Figure Products And Exactly Why Ai Organic Dropshipping | https://www.youtube.com/watch?v=-zYnb_qHqzM | method (Whisper transcript, no YouTube captions) | 5-figure vs 6-figure products; broad + "WTF" wow + passionate audience
 - 2026-12-01 | Kane Ecom | How He Went From $10k/M To $30k/M Ai Organic Dropshipping | https://www.youtube.com/watch?v=3yswgRyjvqQ | case study | proven product to untargeted audience, mass-post 4 at once, trial reels need edits
+- 2026-12-01 | TTP Ant | How to source Any custom product in Ai Organic Dropshipping... | https://www.youtube.com/watch?v=iLKNSaqaiSs | method (Whisper transcript, no YouTube captions) | ask 10-15 suppliers, sales-screenshot leverage, price matching, MOQ per design, pre-order wait for never-made products
 - 2026-11-29 | TTP Ant | Claude Runs My $100K/Month Dropshipping Store (I Just Pick the Products) | https://www.youtube.com/watch?v=pdcwXljck_E | method | burner setup, criteria, Claude theme zip, Higgsfield models via Claude, email agent
 - 2026-11-26 | TTP Ant | Breaking down Exactly how he made $125,000 in 1 month in Ai Organic Dropshipping | https://www.youtube.com/watch?v=UMKHILKmiuA | case study | ~5 products solo, revived product with better design + unused sound
 - 2026-11-24 | TTP Ant | How I helped him make $80,000 in 2 weeks in Ai Organic Dropshipping | https://www.youtube.com/watch?v=SdSJ8M1uhYE | mostly filler | fixed a badly marketed variant; new concepts on other accounts scaled it
@@ -35,6 +39,7 @@ Add new videos at the top of the list.
 - 2026-11-13 | TTP Ant | How he made $35,000 the first month (product leaked) | https://www.youtube.com/watch?v=UHT2W1SLJv8 | case study | ~30 products, comment-section pain points, Germany failed
 - 2026-11-12 | Kane Ecom | How These Siblings Made $10,000/Week | https://www.youtube.com/watch?v=WNvmkk7VUtU | mostly filler | India fix: age 25+, #USA
 - 2026-11-11 | TTP Ant | I Made $100K in 5 Days at 20, Here's What I learned | https://www.youtube.com/watch?v=0YjmYnT6V78 | mostly filler | board of 10 proven winners drill
+- 2026-11-10 | Kane Ecom | How He Went From $40k/M To $42k/Day AI Organic Dropshipping | https://www.youtube.com/watch?v=FB014EEwyJE | case study (Whisper transcript, no YouTube captions) | Genjutsu variant spam, 10/day + trial reels, ~4M views at 10-15K/mil, creators, Shopify ban + reused old store
 - 2026-11-08 | TTP Ant | The strategy I used to generate $100,000 in 5 days | https://www.youtube.com/watch?v=pxIPlDsT16o | method | goal math, insane content + controversy hook, scale to all niches/countries
 - 2026-11-07 | Kane Ecom | How He Went From $38k/M To $60k In 3 Weeks | https://www.youtube.com/watch?v=RULhLuF73E8 | case study | $22K day from 30-35M views, text change 1M → 2M
 - 2026-11-06 | Kane Ecom | How He Made $110,000 In 30 Days | https://www.youtube.com/watch?v=oIvfMQZ23wI | case study | Facebook converts best, Meta Business Suite auto-DM, competitor comments
@@ -51,12 +56,16 @@ Add new videos at the top of the list.
 - 2026-10-27 | TTP Ant | How I took him from $0-$10k in 8 days (product leaked) | https://www.youtube.com/watch?v=CP_mRqDestU | mostly filler | flapping hat, ~30% CVR
 - 2026-10-26 | TTP Ant | How to make $100k/month Shopify stores using AI (fully automated) | https://www.youtube.com/watch?v=2xXLX9RIDI8 | method | Codex theme zip, offer/urgency/reviews/GIFs, Whop vs Shopify
 - 2026-10-26 | TTP Ant | How he made $100k in 4 months doing Ai Organic Marketing (AMA Case Study) | https://www.youtube.com/watch?v=mepZeVo6JAI | method | 5 untapped concepts, targeting, trial reels, CTAs, pre-orders, phones, Claude Code
+- 2026-10-26 | Kane Ecom | How He Went From $5k/M To $65k/M With AI Organic Dropshipping | https://www.youtube.com/watch?v=0l4mkkhK8nk | case study (Whisper transcript, no YouTube captions) | $65.9K CAD/30 days across 11 stores, 4 winners, dropped TikTok, "proven product + something new"
 - 2026-10-23 | Kane Ecom | $100,000 Instagram Trial Reel Strategy | https://www.youtube.com/watch?v=IRZMNfwmAj8 | method | full trial-reels how-to
 - 2026-10-23 | TTP Ant | 3 ways to find Viral Ad Formats that print you $100k days | https://www.youtube.com/watch?v=f8gQ5oLBsZo | method | where to find formats, copy bar for bar, only the hook changes
 - 2026-10-20 | Kane Ecom | How He Went From $40k/M To $104k/M | https://www.youtube.com/watch?v=Zu9gvy2Fulw | case study | ChatGPT variant: 15K/mil vs 2K
 - 2026-10-19 | Kane Ecom | How He Made $160,000 In A Month (Trial Reels Method) | https://www.youtube.com/watch?v=Ei2ODAEdYKg | case study | half from trial reels, 15 videos/day at 1-3 am
 - 2026-10-18 | Kane Ecom | How He Made $107,000 In A Month | https://www.youtube.com/watch?v=-uyrhJKUaXM | case study | demand-comment check, "new" badge, 100K-product criteria
 - 2026-10-17 | TTP Ant | How to use Influencer Marketing to make $100,000 in organic dropshipping...(Real Sauce) | https://www.youtube.com/watch?v=vv0Z4DSSwGE | method + case study | niche brand accounts, fan-page promos, celebrity seeding
+- 2026-10-17 | Kane Ecom | How This Kid Just Went From $13k/M To $52k/M Ai Organic Dropshipping | https://www.youtube.com/watch?v=AhlKFTz_Ems | case study (Whisper transcript, no YouTube captions) | $52K in 25 days from Japan targeting US, new variants, ~7 AI videos/hour, new store held 120 days
+- 2026-10-16 | Kane Ecom | How He Made $10k In A Week At 16 AI Organic Dropshipping | https://www.youtube.com/watch?v=A2NEYuTYOZE | case study (lots of filler) (Whisper transcript, no YouTube captions) | pug hoodie ~12K copying competitor angles 1:1; same testing for AI as filming; don't be stingy with credits
+- 2026-10-13 | TTP Ant | How to find winning products using Amazon...(AI Organic Dropshipping) | https://www.youtube.com/watch?v=OknFolGecwE | method (Whisper transcript, no YouTube captions) | new variants of proven winners on Amazon (not on AliExpress), proven quality = fewer chargebacks
 - 2026-10-12 | Kane Ecom | How He Made $58,000 In 8 Days At 17 | https://www.youtube.com/watch?v=QZ6OS4ILA9A | case study | test-order section variants, split-test recipe
 - 2026-10-11 | Kane Ecom | How He went from $34k/M To Back To Back $40k+/M | https://www.youtube.com/watch?v=mZ3y6t_ResQ | case study | 1-2 products with 10-15 planned videos/day
 - 2026-10-10 | Kane Ecom | Copy This Sh*t & PRINT $50K–$100K+/Month | https://www.youtube.com/watch?v=dEjJ6aJa78M | method | proven product + new passionate design, custom MOQ/pre-order steps
@@ -70,6 +79,7 @@ Add new videos at the top of the list.
 - 2026-09-29 | Kane Ecom | How This 16 Yearold Made $35,000 | https://www.youtube.com/watch?v=6irsvEnuC5I | case study | winning-concepts doc, split-test rounds, brand setup
 - 2026-09-27 | Kane Ecom | How She Made $27,400 In 30 Days | https://www.youtube.com/watch?v=XPXAO6ZKOuU | case study | one-variable change 15K → 400K, all Facebook
 - 2026-09-25 | Kane Ecom | How He Went 10k Month To 11k In 1 Week | https://www.youtube.com/watch?v=YVvq8xqF07E | case study | buyer-identity avatars; leak killed it
+- 2026-09-25 | TTP Ant | Finding winning products on the burner so you don't have to...(organic Dropshipping | https://www.youtube.com/watch?v=U7rhWY7Xp9M | method (Whisper transcript, no YouTube captions) | live burner scroll: view:comment/like ratios, ManyChat halving, saturation >3, per-mil + monthly ranges per product type
 - 2026-09-23 | Kane Ecom | How He Made $35,000 in 5 Days Product Leaked | https://www.youtube.com/watch?v=5y7z_azTtjE | case study | HP robe, quality first, site fix, Whop
 - 2026-09-22 | Kane Ecom | How He Made $12,500 His First Month (PRODUCT LEAKED) | https://www.youtube.com/watch?v=jW6HcAt8w4o | case study | trial reels, factory-reset lockout, chargeback lock
 - 2026-09-20 | Kane Ecom | How He Made $18,000 In 30 Days From Spain | https://www.youtube.com/watch?v=nHgykUghH7I | case study | pay a US person to post
@@ -78,12 +88,15 @@ Add new videos at the top of the list.
 - 2026-09-17 | Kane Ecom | How He Made $31,000 In 30 Days | https://www.youtube.com/watch?v=InwNX3Kk0x0 | case study | winner into untouched niche
 - 2026-09-16 | Kane Ecom | How He Went 0-$700,000 In ONLY 10 Months | https://www.youtube.com/watch?v=oijZ6gR2qcc | case study | long-term broad product, 20-30 posts/day, CTA stories, ripping
 - 2026-09-15 | TTP Ant | How to make $50k a month only working 4 hours a day...(Organic Dropshipping) | https://www.youtube.com/watch?v=Mgxh9Ot1tS0 | method | scaling ladder: VAs, creators (commission vs retainer), manager role
+- 2026-09-15 | Kane Ecom | 16 RECENT Winning Products That Made Over $50,000 (Organic Dropshipping) | https://www.youtube.com/watch?v=IRnrHssBRIo | case study (Whisper transcript, no YouTube captions) | 16 recent 5-6 figure products; passionate + broad + wow + seasonal; same product, new audience
 - 2026-09-13 | Kane Ecom | How He Made $22,000 In A Week At 16 | https://www.youtube.com/watch?v=FaK2RcJnFcw | case study | Nano Banana Pro 2K + Seedance fast, 10/day
+- 2026-09-13 | TTP Ant | How to make AI videos that print $10k days in 5 minutes (NOT CLICKBAIT) | https://www.youtube.com/watch?v=CaVESwkZkG8 | method (Whisper transcript, no YouTube captions) | Higgsfield Genjutsu walkthrough (motion transfer + object swap) to copy a viral video 1:1
 - 2026-09-11 | Kane Ecom | How He Made $35,000 In 30 Days | https://www.youtube.com/watch?v=kJZzXsAbIJk | case study | custom design, FB re-upload = 10K day, payout hold
 - 2026-09-10 | Kane Ecom | How He Made $35,000 In A Month After Almost Getting Evicted | https://www.youtube.com/watch?v=JvwVKKDlx2c | mostly filler | competitor/sound/text doc, different angle beats 1:1
 - 2026-09-08 | Kane Ecom | How He Made $42,000 In 2 Weeks At 17 | https://www.youtube.com/watch?v=YPwjegDSR9Q | case study | borrowed concepts beat 1:1, split-test order
 - 2026-09-07 | Kane Ecom | How He Made $70,000 In A Month At 17 | https://www.youtube.com/watch?v=uBW43KKQvIU | case study | clip screenshots → Claude → Higgsfield; first trial reel 300K
 - 2026-09-07 | TTP Ant | Answering Every Question you need to make 6 figures in organic dropshipping...(Free AMA) | https://www.youtube.com/watch?v=TCDINQrdaTk | method | trends two steps ahead, trial reels, retention cut, offers, country fit
+- 2026-09-04 | Kane Ecom | Leaking How I Test Products To Go Viral EVEYRTIME (Organic Dropshipping) | https://www.youtube.com/watch?v=ElH3W-UkYHM | method (Whisper transcript, no YouTube captions) | 1:1 copies day 1 → 10-20 all-different videos → variations; text rewording; IG 100-300 views = spam ~10/day
 - 2026-09-02 | Kane Ecom | How He Made $88,000 In 30 Days and Bought a M3!!! | https://www.youtube.com/watch?v=ojU8s5OQOqg | case study | 5 competitors, copied concept with new AI clips, 70% IG
 - 2026-09-01 | Kane Ecom | How He Consistently Makes $10K-$30K/Month With Organic Dropshipping | https://www.youtube.com/watch?v=vtYf7MGqv-Y | case study | 2 accounts per platform, 6/day, kill ~5 days, 8 products/month
 - 2026-08-31 | TTP Ant | $600,000 worth of organic dropshipping sauce in 1 hr and 20 mins...(AMA) | https://www.youtube.com/watch?v=Q6iukzuxEi4 | method | 15-video rule, 5/day, Codex + Claude, targeting, store bans, spend
@@ -116,29 +129,14 @@ Add new videos at the top of the list.
 - 2026-07-19 | TTP Ant | Breaking down every income level | https://www.youtube.com/watch?v=ah_AWJVS3xY | method | product tiers, per-mil x views per income level
 - 2026-07-16 | Kane Ecom | How to Make Consistent Money With Organic Dropshipping | https://www.youtube.com/watch?v=7BJzTBXAjVY | method | platform signals, blend into the feed, primed accounts rotate products
 - 2026-07-14 | Kane Ecom | From reselling to $23,000 In 3 weeks With His first Organic Dropshipping Product EVER | https://www.youtube.com/watch?v=KZnrYwuyVWk | case study | brought unsold "where to buy" product to market, niche fonts
+- 2026-07-14 | TTP Ant | How to ACTUALLY scale ORGANIC dropshipping products to $200k months in organic dropshipping..(Sauce) | https://www.youtube.com/watch?v=IXFPuE0f6r8 | method (Whisper transcript, no YouTube captions) | 100K-month criteria (big audience, extreme wow, use case), problem products, 3-5 accounts per winner
+- 2026-07-10 | Kane Ecom | The Product Formula Behind $100K/Month Organic Stores | https://www.youtube.com/watch?v=jxzJZOON0wc | method | broad low-converting super-viral products beat high per-mil; two wow types; spam posts when it goes viral easily
 - 2026-07-09 | Kane Ecom | How He Made $42,873 In 30 Days With Ai Organic Dropshipping | https://www.youtube.com/watch?v=3P1F-DlgHrU | case study | competitor-outlier doc, winning-text doc, emoji swaps
 - 2026-07-07 | TTP Ant | if I were to go back to $0 ... $100k again | https://www.youtube.com/watch?v=YFjWi4UxYWo | method | live build: competitor → Claude frames, avatar ref, run-to-IKEA edit
 - 2026-07-06 | Kane Ecom | How He Made $22,000 in 30 days with organic Dropshipping (He Quit His Full Time Job) | https://www.youtube.com/watch?v=PzMPz1o3_Bo | case study | UGC product with no dropshippers, ripping, $15 mystery gift
+- 2026-07-04 | Kane Ecom | Easiest Way To Bring Products To The Market Organic Dropshipping | https://www.youtube.com/watch?v=6GxsCu2gYOM | method | ride trends/seasons/big topics; ask an AI what's coming out; seasonal/trend = "cheat code" now
 - 2026-07-01 | Kane Ecom | He Bought A Corvette After Making $180,000 In A Month With Organic Dropshipping | https://www.youtube.com/watch?v=PW-AFK4Ci_I | case study | one proven concept reused, 3-way split test
 - 2026-06-30 | TTP Ant | How to scale products to $35,000 days | https://www.youtube.com/watch?v=zAx0e-EcfcQ | method | when to scale, 4-5 own accounts vs posters
+- 2026-06-28 | Kane Ecom | How I Actually Scroll My Burner Account to Find Winning Products | https://www.youtube.com/watch?v=90zGBanerBg | method | burner training, reading comments (bottom, likes, who), "stopped posting" ≠ bad, low-converting viral math
 - 2026-06-25 | TTP Ant | how to make $100,000 bringing products to the market using AI | https://www.youtube.com/watch?v=BHdLTUUeOwQ | method | product types + ratios, 15 passionate niches, AI custom designs, Claude product finder
 - 2026-06-24 | Kane Ecom | How He Made 45,000 In 30 days After Starting Organic Dropshipping 5 Months Ago | https://www.youtube.com/watch?v=1eMtmJMGy4c | case study | product to new passionate niche, 30-50 products tested
-
-## Missing (captions blocked by YouTube on 2026-12-24, add when real captions come in)
-- 2026-12-24 | TTP Ant | Leaking how I make Ai Organic Dropshipping Videos in 15 minutes...(sauce) | https://youtu.be/DSVVOd-FDqg
-- 2026-12-05 | TTP Ant | The content strategy I used to make over $1M in ai organic dropshipping.. | https://youtu.be/S45klqCC_JQ
-- 2026-12-01 | TTP Ant | How to source Any custom product in Ai Organic Dropshipping... | https://youtu.be/iLKNSaqaiSs
-- 2026-10-13 | TTP Ant | How to find winning products using Amazon...(AI Organic Dropshipping) | https://youtu.be/OknFolGecwE
-- 2026-09-25 | TTP Ant | Finding winning products on the burner so you don't have to...(organic Dropshipping | https://youtu.be/U7rhWY7Xp9M
-- 2026-09-13 | TTP Ant | How to make AI videos that print $10k days in 5 minutes (NOT CLICKBAIT) | https://youtu.be/CaVESwkZkG8
-- 2026-07-14 | TTP Ant | How to ACTUALLY scale ORGANIC dropshipping products to $200k months in organic dropshipping..(Sauce) | https://youtu.be/IXFPuE0f6r8
-- 2026-12-02 | Kane Ecom | Leaking 5&6 Figure Products And Exactly Why Ai Organic Dropshipping | https://youtu.be/-zYnb_qHqzM
-- 2026-11-10 | Kane Ecom | How He Went From $40k/M To $42k/Day AI Organic Dropshipping | https://youtu.be/FB014EEwyJE
-- 2026-10-26 | Kane Ecom | How He Went From $5k/M To $65k/M With AI Organic Dropshipping | https://youtu.be/0l4mkkhK8nk
-- 2026-10-17 | Kane Ecom | How This Kid Just Went From $13k/M To $52k/M Ai Organic Dropshipping | https://youtu.be/AhlKFTz_Ems
-- 2026-10-16 | Kane Ecom | How He Made $10k In A Week At 16 AI Organic Dropshipping | https://youtu.be/A2NEYuTYOZE
-- 2026-09-15 | Kane Ecom | 16 RECENT Winning Products That Made Over $50,000 (Organic Dropshipping) | https://youtu.be/IRnrHssBRIo
-- 2026-09-04 | Kane Ecom | Leaking How I Test Products To Go Viral EVEYRTIME (Organic Dropshipping) | https://youtu.be/ElH3W-UkYHM
-- 2026-07-10 | Kane Ecom | The Product Formula Behind $100K/Month Organic Stores | https://youtu.be/jxzJZOON0wc
-- 2026-07-04 | Kane Ecom | Easiest Way To Bring Products To The Market Organic Dropshipping | https://youtu.be/6GxsCu2gYOM
-- 2026-06-28 | Kane Ecom | How I Actually Scroll My Burner Account to Find Winning Products | https://youtu.be/90zGBanerBg
