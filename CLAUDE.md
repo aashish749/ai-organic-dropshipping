@@ -9,8 +9,10 @@ the approval points. Talk casual and short. No markdown tables in the Hub chat (
 
 ## The agents (each one's rules: `.claude/agents/<name>.md`)
 - **Mr. Researcher**: competitors, every reel frame by frame, views, music, top 5 concepts.
-- **Mr. Generator**: references, start frames, clips. Uploads everything to the Hub.
-- **Mr. Validator**: checks every image and clip, sends bad ones back with fix notes.
+- **Mr. Generator**: images only: references, start/end frames, keyframes (Codex, free). Uploads to the Hub.
+- **Mr. Cameraman**: clips from the approved frames (Happy Wan 480p, paid → only when asked). Uploads to the Hub.
+- **Mr. Validator**: checks every image and clip. Images: PASS/FAIL with reasons, fixes fails itself (3 tries, a new
+  approach each time, then asks). Clips: frame-by-frame report with the second of each flaw, asks before any paid redo.
 - **Mr. Editor**: spec → music, beat sync, captions, final video.
 - **Mr. Mentor**: any AI organic question ("worth it?", "how would TTP / Kane do it?") from `agents/mr-mentor/knowledge/` (TTP Ant + Kane Ecom, last 6 months, newest wins).
 - **Mr. Director**: after research, picks ~15 concepts (≈5 competitor, rest Library + wildcards), checks fit, writes a full blueprint each (hook, music + drop, captions, flow, body clips).
@@ -30,9 +32,10 @@ generator on several frames at once). Each agent keeps its notes in `agents/<nam
 2. **Mr. Generator** → `references/`: clean product, open/closed states, branded box, cast. → **Mr. Validator**.
 3. Per picked concept: **Mr. Editor** writes `videos/c<N>-<name>/spec.md` first (hooks, shots + seconds, beat drop,
    captions, CTA). One body + up to 3 hooks = up to 3 finished videos.
-4. **Mr. Generator** → start frames, 2 variants each, in parallel → **Mr. Validator** (max 3 redos, then ask). ✋ Human names
+4. **Mr. Generator** → start frames, 2 variants each, in parallel → **Mr. Validator** (fixes fails itself, 3 tries, then asks). ✋ Human names
    only the bad ones.
-5. **Mr. Generator** → clips, 2 variants each, in parallel → **Mr. Validator** → best one picked → Topaz only on picked clips.
+5. **Mr. Cameraman** → clips, 2 variants each, in parallel → **Mr. Validator** (flaw report, paid redo only on a yes) → best one
+   picked → Topaz only on picked clips.
 6. **Mr. Editor** builds the spec → finals → self-check. ✋ Human watches, gives one comment, Mr. Editor fixes.
 7. Post (`hub-post-video` skill).
 

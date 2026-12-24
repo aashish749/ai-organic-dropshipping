@@ -13,8 +13,12 @@
 - [ ] Unchanged objects keep the same outline + position between start and end frame (else ghosting)
 - [ ] Product keeps OUR real shape vs Details photo (zoom-check proportions), not the competitor's product type
 - [ ] Every text/logo crop-checked: no garbled text, logos aligned, on the right side
-- [ ] Person/feet poses look natural (no crooked "disabled" legs); wrong twice → tell Generator: background plate + words
+- [ ] Person/feet poses look natural (no crooked "disabled" legs); wrong twice → background plate + words (try 3 route)
 - [ ] Hand-held product fills the stated share of the frame width, room visible around it
+
+## Every image verdict
+- [ ] PASS or FAIL written WITH the reasons and which source it was checked against
+- [ ] FAIL → fixed by me, max 3 tries, each a different approach; still bad → stop, show best + what's wrong
 
 ## Every clip
 - [ ] Motion matches the spec/competitor timing (frame grid 8–10 fps)
@@ -27,6 +31,8 @@
 - [ ] Audio: no music, no soundtrack; action sounds present; spoken line correct (exact word, by ear/Whisper)
 - [ ] Length = only what the action needs
 - [ ] Hub upload has prompt, model + settings and every reference (no "References (0)")
+- [ ] Report: every flaw with its second + a frame/crop image, likely cause, fix; variants ranked
+- [ ] Paid redo → cost + plan to the Operator, wait for a yes
 
 ## Per product
 Product-specific checks live in `products/<product>/product.md` under "Rules for this product" (e.g. printed-door-cover:
