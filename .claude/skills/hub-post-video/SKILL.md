@@ -15,4 +15,7 @@ description: Use when a finished video is exported/posted, e.g. "post #168 https
 4. Upload: `shasum -a 256`, `stat -f%z`, `ffprobe` duration → `start_upload` (kind: "finished", product, sha256, ext: mp4, size)
    → run the `curl` → `finish_upload` (kind: "finished", product, url, sha256, size, duration_s, video_id, recipe, post_url if given).
    With a `post_url`, the video is marked **posted**.
+   **Language versions:** if `get_video` shows more than one language (`languages`, e.g. `["en","es"]`), say which account it went out on:
+   `update_video` with `posted_langs` (e.g. `["es"]` for the Spanish account only). Not sure which? Ask. The Hub then shows
+   "Posted · ES" and lists the video under **Partly posted** until every language is out. Linked reels add their account's language by themselves.
 5. Reply: "#168 uploaded and marked posted" (or "uploaded, not posted yet — send me the link when it's live").

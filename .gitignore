@@ -27,3 +27,22 @@ editing/remotion/public/
 
 # wrangler cache
 .wrangler/
+
+# personal, per computer: never pushed, a git pull never touches them
+CLAUDE.local.md
+agents/*/handoff.md
+
+# AI Organic 2.0 product folders: media stays on the Mac / in the Hub, only the .md notes go to git
+products/*/references/**
+products/*/research/reels/**
+products/*/research/.frames/
+products/*/videos/**
+!products/*/videos/**/
+!products/*/videos/**/spec.md
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
+*.pdf
+.updates/

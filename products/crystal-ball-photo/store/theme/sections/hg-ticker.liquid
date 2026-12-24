@@ -1,8 +1,0 @@
-{{ 'hg.css' | asset_url | stylesheet_tag }}
-{%- assign items = section.settings.items | split: '|' -%}
-<div class="hg hg-ticker"><div class="hg-ticker__track">
-  {%- for n in (1..2) -%}{%- for i in items -%}<span class="hg-ticker__item">{{ i | strip }}</span>{%- endfor -%}{%- for i in items -%}<span class="hg-ticker__item">{{ i | strip }}</span>{%- endfor -%}{%- endfor -%}
-</div></div>
-{% schema %}
-{ "name": "HG ticker", "settings": [ { "type": "text", "id": "items", "label": "Items (separate with |)", "default": "Read His Word at night|Gentle on tired eyes|Won’t wake your husband|Tracked shipping" } ], "presets": [{ "name": "HG ticker" }] }
-{% endschema %}

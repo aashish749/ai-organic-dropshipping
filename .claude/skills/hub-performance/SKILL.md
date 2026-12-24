@@ -5,7 +5,7 @@ description: Use when someone asks how videos are doing, "update the links/views
 
 # Video performance: what's working
 
-Background: `workflow/scaling-double-down-research.md` (how TTP Ant, Kevin, notmanii, smith judge + double down).
+Background: `.claude/skills/hub-performance/scaling-double-down-research.md` (how TTP Ant, Kevin, notmanii, smith judge + double down).
 Hub tools: `get_product_analysis` (everything, all statuses), `refresh_reels`, `link_reel`, `add_post_account`, `save_post_stats`, `save_video_insight`, `write_brief` (+ `get_video`, `get_media`, `get_timeline`).
 UI (v5.61.0): product page → "What's working" (folded): number cards, posting accounts + who runs each, grid of every #video with filters; Refresh; **Ask AI** = an analysis tab in the chat panel. Credits page → Apify keys (anyone adds them).
 
@@ -24,5 +24,5 @@ Know the product (`get_product` + open its photos). Look at the video: open the 
 - A pattern needs ~3+ videos; one hit = "promising, test again". Say how sure you are.
 - Separate the real driver (design, format, hook, music, person) from coincidence (same account, posting minutes apart, duplicates).
 - Team questions are answerable too: who runs which account, posts per account / last 3 days, edited but not posted, posted without a link.
-- Product health: ~15 videos with no outlier → say drop it. Outliers → split-test (`workflow/split-testing-sop.md`).
+- Product health: ~15 videos with no outlier → say drop it. Outliers → split-test (`.claude/skills/hub-performance/split-testing-sop.md`).
 Answer in chat only: short, plain words, lists (Hub chat shows tables as raw pipes). No saved text report (the operator dislikes text walls; the page shows the grid + numbers).

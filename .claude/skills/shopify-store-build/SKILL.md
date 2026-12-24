@@ -5,7 +5,7 @@ description: Use when building or changing a one-product Shopify store (theme se
 
 # Build a one-product store (Holy Glow pattern)
 
-Reference build: `products/bible-book-light/store/`. Design rules = memory `store-design-rules` (read it first, follow it exactly).
+Reference build: `products/printed-door-cover/store/` (the Holy Glow store, now Door Cover USA; the old `products/bible-book-light/store/` folder is gone). Design rules = "Design rules" in the Learned rules section at the end (read it first, follow it exactly).
 
 ## 0. Fast start for a new store (learned on Auralume)
 - Copy the newest live theme from the last store: `pull_theme.py /tmp/x` (download `.url` assets), zip it, upload the zip as a File to the NEW store (`upload.py` staged FILE + fileCreate), `themeCreate(source: <cdn url>, role: UNPUBLISHED)`, then `fileDelete` the zip. Rebrand: hg.css `:root` vars, palette #1 in hg-topbar, settings_data colors/logo/favicon/brand text, footer-group CSS colors, `theme_name` in settings_schema.
@@ -58,7 +58,7 @@ PATH=/tmp/shopify-open-shim:$PATH shopify store auth -s <permanent>.myshopify.co
 - Screenshot only the section you changed (scrollIntoView + viewport shot), 390px wide first, then 1440px.
 - Full-page shots only once at the end: slice with ffmpeg crop into 1500px parts, read only the parts that changed.
 - Test markets with `?country=DE` / `?country=US` + `fetch('/cart/add.js')`. Clear the cart after (`/cart/clear.js`).
-- Never mention the old dropshipping app or Meta Ads (memory `store-no-zendrop-no-meta-ads`).
+- Never mention the old dropshipping app or Meta Ads (see Learned rules).
 
 ## 6. Launch checklist (show this to the operator at the start, tick it off at the end)
 Every line = done by me via API unless marked **(operator)**. Report it back as this list with ✅ / ❌.
@@ -100,3 +100,74 @@ Every line = done by me via API unless marked **(operator)**. Report it back as 
 - [ ] Console: no errors from our code
 - [ ] Clear the test cart
 - [ ] Report the checklist with ✅ / ❌, and give the operator a list of anything still open
+
+## Learned rules
+
+### Principles
+- One branded store PER product, never multi-product stores (don't suggest again). Target ~15 min per store via the master theme +
+  scripts (Shopify CLI + Admin API). English first, then /de /fr /it /es via Shopify's built-in subfolders; each language IG/TikTok
+  account links to its subfolder. We translate once ourselves (`translationsRegister`), no paid/live translation apps. Product images
+  with text get remade per language with Codex.
+- Operator uses a NEW email/account per store ($1 / 3-month deal), so no org-wide app. The claude.ai Shopify connector is one store at
+  a time and can't edit theme/settings/payments/domains: use the CLI (`shopify store auth` + `shopify store execute --allow-mutations`).
+- Operator ONLY opens the store, picks the domain, activates Shopify Payments and clicks the one approve link. I do everything else via
+  API and list only what the API truly can't do, saying why. Trigger phrase: "New store: xxxx.myshopify.com, connect with full access".
+- Store name has no Admin API mutation: change it in Playwright at admin.shopify.com/store/<handle>/settings/general → store name → Save
+  (the Operator is usually signed in), don't hand it back.
+- Never: Zendrop (never mention it, even though the base theme came from it), Meta Ads / pixel / Conversions API in to-do lists, fake
+  review counts, nulled themes (refused the nulled Shrine Pro zip: malware/ToS risk), dark mode (reverted, don't suggest).
+  Supplier = AliExpress, the Operator handles fulfillment.
+
+### Defaults (reuse unless told otherwise)
+- Product: 2 versions (basic + premium "+", premium selected by default); premium features shown as "Included with …", never fake gifts.
+  Compare-at about +$10.
+- Markets: US + "UK, Canada & Australia" in USD; all 27 EU countries in EUR; same numbers everywhere, no conversion; EU VAT included
+  (`priceInclusions INCLUDES_TAXES_IN_PRICE`).
+- Shipping: $5 / €5 rate made free by an automatic discount (crossed out at checkout) + second bar "Free shipping on all orders".
+- Sale timer follows the real sale calendar: Christmas → New Year (1/4) → Winter (1/31) → Valentine's (2/14) → Spring (3/31).
+- Policies: delivery 5–9 business days after dispatch, processing 1–3 days, replies within 2 business days, returns case by case + EU
+  14-day withdrawal; privacy policy = Shopify's own, English only. Contact: Holy Glow address in Bragança, Portugal + the store email.
+- Languages de/fr/it/es + first-visit auto redirect by country in hg-topbar (DE/AT/LU→de, FR/BE→fr, IT→it, ES→es; localStorage
+  `hgLangSet`, never overrides a manual switch). Reviews translated (hg_review definition made translatable, `translations_reviews.py`,
+  METAOBJECT in register_translations.py). Checkout branding default is fine.
+
+### Design rules (every store)
+- Very minimalist + premium like Shrine, never "landing page vibe": no gradient/pill/shadow/uppercase giant buttons, no wave dividers, no
+  tacky badges. Fonts Poppins (bold) headings + Harmonia Sans body. Shopify default theme buttons. Emojis sparing.
+- Announcement bar: countdown "Sale ends in Xd Xh Xm Xs", clearly visible, tied to a real end date (no fake resetting timer).
+- Palette switcher: 15 presets + "Custom" pickers (background, buttons, text, dark bands, stars), preview only via `?palettes=1`
+  (`?palettes=0` off, localStorage only), hidden from customers.
+- Product page top: no Bestseller / "Made for…" badges, no tagline under the title. Rating line = stars + score + "18 reviews" (no
+  "verified", no "Loved by…"). 3–4 benefit bullets, 1 line each (max 2).
+- Buy box: premium selected by default; color picker + included extras INSIDE the selected version card (extras only in the premium
+  card); NO payment icons; trust row = SVG icons (not emojis); then ~3 short testimonials with photos that look like the buyer, as a swipe
+  carousel with dots. Real SVG icons on Description/Shipping/Guarantee tabs and Color/Gifts labels.
+- Collapsibles max ~4–5 lines (never over 8). FAQ = rounded cards with +/− and a contact line, no emoji questions. Comparison = clean
+  "Us vs Others" 2-column table (wide first column, no single-word wrapping). Guarantee = promise card (image + 30-night badge + 3 icon
+  points). Home = same layout as the product page (buy box first, no hero); explanations lower down.
+- Mobile first (Operator checks mobile): small gallery arrows, thumbnails ONE row (horizontal scroll, aligned 20px with text), video
+  wall starts with the 2nd card centered and neighbours peeking; product-page video wall = mostly customer-style clips (1–2 of ours).
+- Reviews: Loox-style masonry photo cards, name + Verified Buyer check + stars; "Show more" adds 4 at a time (hg-reviews `more_step`).
+- Transforming products: add a before/after drag slider (hg-before-after, Operator loves it) and a "How we make it" 3-step strip (hg-steps).
+  Scraped competitor media OK as placeholders until ours exist.
+- Cookie banner: own small card (snippet `hg-cookie.liquid`, theme colors/buttons, equal Decline/Accept, privacy link), bottom-left on
+  desktop, full-width bottom on mobile, `hg.cookie_*` keys; Shopify's banner off (`privacyFeaturesDisable COOKIE_BANNER`); Customer
+  Privacy API so it shows only where consent is required (EU + UK) and hides after a choice. Never faint/delayed/hidden.
+- QA: look at the site yourself (mobile + desktop) before saying done; never hand over something that looks bad.
+
+### Technical gotchas
+- Reviews from the supplier/competitor of the SAME product may be imported (`tools/import_reviews.py`, e.g. 99 from misesferas Loox):
+  drop machine-stitched/duplicate texts, test entries, other shop names, off-market countries; imported ones `verified=false` (badge only
+  for real buyers). Wrap hg_review loops in `{% paginate shop.metaobjects.hg_review.values by 250 %}` (else only 50 load, wrong average).
+  Handles `r-NNN-…` set the wall order. ReadGlow's Loox reviews were ~220/240 machine-generated: check before importing.
+- Translated gallery images: product metafields `<ns>.gallery_<lang>` (list.file_reference, namespace ≥3 chars) replace media 1–4 by
+  position in hg-product.liquid. `list[index]` on a metafield list returns nothing → `for li in list offset: i limit: 1`. og:image stays English.
+- Product templateSuffix set to a Zendrop Atlas AI page = mess → reset templateSuffix to "".
+- `codex exec` from a subprocess needs stdin=DEVNULL (`< /dev/null`) or it hangs on "Reading additional input from stdin".
+- Storefront password-protected → can't preview without the password. Shopify CLI 5.2.0 via Homebrew; the shim at
+  `/tmp/shopify-open-shim` is a fake `open` that saves the authorize URL.
+- Past store states (Holy Glow → now Door Cover USA: `products/printed-door-cover/product.md`; Auralume crystal ball: permanent
+  domain mywvrg-kv.myshopify.com, sizes 6/8 cm, photo upload as line-item property).- Holy Glow Bible light (product deleted 2026-12-21): Starter $22.95 / GlowMax+ $24.95, compare $34.95, Black/White/Pink; Starter =
+  1 WHITE light tone (not warm). Markets: Market/67621716117 "UK, Canada & Australia", Europe catalog 148995702933, location
+  Location/94770593941, free-ship DiscountAutomaticNode/1691777237141. Operator has a Portuguese NIF, no atividade yet; VAT status →
+  told to ask an accountant.

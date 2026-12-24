@@ -626,7 +626,19 @@
   ],
   "hook": "0-5.0s cheap DIY 'concept' (glue + sticker + marker) = funny low-effort version, then hard cut to the real thing",
   "why_it_works": "Concept-vs-reality inverts the usual meme: the janky DIY is the 'concept', the real shoe is better than expected; the DIY build gives 5 s of satisfying process before the payoff, and the sticker shows the Monster brand right away",
-  "edit_notes": "Hook cut point 5.0s (scene cut). Our version: plain black high-top DIY (img 1573 start, img 1575 end) then cut to our existing unboxing/reveal clips."
+  "edit_notes": "Hook cut point 5.0s (scene cut). Our version: plain black high-top DIY (img 1573 start, img 1575 end) then cut to our existing unboxing/reveal clips. Body shots 5.0-16s remade for the WHITE variant (2026-12-19), keyframes in assets/images/white-variant/gen/.",
+  "frames_body": ".frames/monstersneaks-24k-diy-sticker-concept-vs-reality-16s--body-5-16s--every-0.25s.jpg",
+  "body_shots": [
+   "5.0-5.5s: POV seated, closed black Monster x DC box on lap, graffiti bowl + green hill + cloudy sky behind",
+   "5.5-6.25s: lid lifted and folded back, shoe lying in white tissue",
+   "6.25-7.0s: hand grabs shoe, lifts it out",
+   "7.0-9.08s: shoe held close to lens, side profile fills frame",
+   "9.08-10.46s: POV seated on painted concrete (yellow-red circle), legs out, ankles crossed, white socks",
+   "10.46-11.92s: phone on asphalt path, low angle, sky + grass; hand pulls trouser up at knee, feet step together",
+   "11.92-13.46s: close-up foot 3/4 front, walking, graffiti building behind",
+   "13.46-14.67s: POV top-down on own foot, laces + tongue on dirt",
+   "14.67-16.0s: close side view, foot lifts to show the sole tread"
+  ]
  },
  {
   "file": "assets/hooks/diy-concept-glue-sticker-marker-plain-high-top-wan3-1080p-5s.mp4",
@@ -742,5 +754,964 @@
    "4.0-5.0s grey marker scribbles across sticker face"
   ],
   "edit_notes": "Replaces rejected clip 462. Small artifact ~3.5-3.9s: translucent grey smudge inside sticker before marker starts (reads as glue). Hard-cut at 5.0s into reveal. No caption leak."
+ },
+ {
+  "file": "inspiration/monstaclava-780k-giant-white-monster-can-reveal-13s.mp4",
+  "frames": ".frames/monstaclava-780k-giant-white-monster-can-reveal-13s--every-0.5s.jpg",
+  "role": "inspiration",
+  "source": "competitor",
+  "account": "monstaclava",
+  "url": "https://www.instagram.com/reel/Dd7uopwsQga/",
+  "plays": 780065,
+  "likes": 47010,
+  "comments": 251,
+  "posted": "2026-10-01",
+  "post_caption": "you weren't supposed to find this (read it before it gets taken down) ... Comment WHITE and we'll send it to you",
+  "product_sold": "Monster-claw balaclava (white, reflective claws), not shoes",
+  "duration": 13.28,
+  "resolution": "720x1280",
+  "setting": "warehouse store energy-drink aisle (Monster Ultra white cases), then snowy mountains",
+  "people": "one guy, POV hands only in store (tattooed right hand); later on-camera in white ski suit",
+  "camera": "handheld POV iPhone, walking; mountain part = stylised fashion shots",
+  "captions": [
+   {
+    "text": "Did I Just Hit The Jackpot?!",
+    "time": "0.0-7.0s",
+    "pos": "top, white small sans"
+   },
+   {
+    "text": "Link in Bio 🤍",
+    "time": "11.0-13.0s"
+   }
+  ],
+  "audio": "0-4.3s voiceover over quiet store: 'Here's the Monster Energy... wait, what is that? Wait, is this thing real? This is awesome!' (fast, ~9 words in 2s, questions stacked, 'awesome' stretched ~0.7s; voice ~-21dB, conversational not shouting). From ~4.5s song kicks in louder (-12.6dB) with lyric 'show me your friends, I'll tell you who you are'; voice ends.",
+  "shots": [
+   "0.0-1.5s POV walking aisle, finger points at giant white Monster can sitting on bottom shelf among normal cases",
+   "1.5-2.75s grabs giant can off shelf with both hands, lifts",
+   "2.75-4.5s holds can to camera, walking aisle (MONSTACLAVA printed on side)",
+   "4.5-5.0s top-down: hand on the pull-tab lid",
+   "5.0-5.75s lid off, dry-ice fog pours out of the can",
+   "6.0-7.0s pulls the balaclava out of the fog, mini cans visible inside",
+   "7.0-11.0s hard cut: snowy mountain, guy pulls balaclava on, close-ups of claws",
+   "11.0-13.0s night shot, reflective claws glow, 'Link in Bio'; last frame = first shot (loop)"
+  ],
+  "why_it_works": "Fake 'found it in the store' discovery: giant branded can hidden among real cases feels like a real secret drop; stacked disbelief lines + 'jackpot' caption; fog reveal is the payoff at 5s; product link to Monster fans is instant; seamless loop.",
+  "edit_notes": "Hook = 0-5s (store + can grab). Reusable for us: giant Monster-style can on shelf -> open -> fog -> our shoes/box come out. Voice ends 4.3s, music drop at ~4.5s = natural cut point."
+ },
+ {
+  "file": "inspiration/starcups.us-12k-girls-rush-store-wall-of-pink-cup-warmer-boxes-12s.mp4",
+  "frames": ".frames/starcups.us-12k-girls-rush-store-wall-of-pink-cup-warmer-boxes-12s--every-0.5s.jpg",
+  "role": "inspiration",
+  "source": "instagram",
+  "account": "starcups.us",
+  "url": "https://www.instagram.com/reel/Dg_cvUzB9sB/",
+  "plays": 12701,
+  "likes": 168,
+  "comments": 43,
+  "posted": "2026-12-16",
+  "duration": 12.33,
+  "resolution": "720x1280",
+  "setting": "Starbucks store with a long wall of wooden shelves packed with pink gift boxes, Christmas garland; then a car cup holder",
+  "people": "4 young women (white puffer, cream sweater, green sweatshirt, pink bow)",
+  "camera": "high-angle handheld from a corner, wall runs diagonally from the left",
+  "captions": [
+   {
+    "text": "Starbucks girlies, RUN to Starbucks RN!!! 🥹☕",
+    "time": "0.0–9.5s"
+   },
+   {
+    "text": "Comment \"COFFE\" if you want one..☕👇",
+    "time": "9.5–12.3s"
+   }
+  ],
+  "audio": "Wham! - Last Christmas (licensed track), no speech",
+  "post_caption": "Comment “COFFE” If you want one🇺🇸☕️ #christmasgiftidea #starbucks #coffelover #losangeles",
+  "product_look": "pink/green Starbucks-style heated + cooling car cup holder with a temperature display",
+  "shots": [
+   {
+    "t": "0.0–3.5",
+    "what": "HOOK: girls lunge at the wall of pink boxes, grab armfuls, screaming happily, one hugs boxes in front"
+   },
+   {
+    "t": "3.5–4.5",
+    "what": "hand holds the cup warmer up in a car"
+   },
+   {
+    "t": "4.5–9.5",
+    "what": "Starbucks cup dropped into the holder in the cup holder, finger taps, 140°F shows"
+   },
+   {
+    "t": "9.5–12.3",
+    "what": "latte top-down at 140°F, then a Pepsi can goes in, cooling mode (blue snowflake)"
+   }
+  ],
+  "edit_notes": "Hook = 'store rush / limited drop' frenzy 0–3.5s, then hard cut to the product demo. Reuse: our version = guys rushing a wall of closed Monster shoeboxes (img 1613–1616).",
+  "why_it_works": "Instant FOMO: a crowd fighting over a wall of the same box says 'everyone wants this, it's selling out' before you even see the product; the big repeated pattern of boxes stops the scroll; the caption speaks straight to the niche ('Starbucks girlies')."
+ },
+ {
+  "file": "assets/hooks/gas-station-coolers-monster-shoebox-rush-four-guys-wan3-topaz-1080p-4s.mp4",
+  "raw_file": "assets/hooks/gas-station-coolers-monster-shoebox-rush-four-guys-wan3-480p-4s.mp4",
+  "frames": ".frames/gas-station-coolers-monster-shoebox-rush-four-guys-wan3-480p-4s--every-0.25s.jpg",
+  "hub_clip": 466,
+  "role": "hook",
+  "source": "generated: Wan 3.0 480p 4s, refs img 1615 + Details photo 1 + muted starcups.us reel 0-3.5s as video ref (job 2d7ec848), Topaz Proteus 1080x1920, 6 credits",
+  "prompt": "REFERENCES: Image 1 = the exact scene, people, boxes and camera angle (gas station, cooler wall of black Monster shoeboxes, four guys). Image 2 = the sneaker inside the boxes (boxes stay closed, sneaker never shown). Video 1 = MOTION ONLY: copy the camera angle and the exact rush motion of the people (lunging at the shelves, arms stretched out grabbing, pulling boxes off, hugging armfuls). Take NOTHING else from video 1: no store, no pink boxes, no women, no garland, no Starbucks logo, and remove the captions completely.\nCONTEXT: Hook. Limited drop frenzy: four guys storm a gas station whose drink coolers are packed with Monster shoeboxes and grab as many as they can.\nSUBJECT: The four different guys from image 1, same faces, hair and clothes: front stocky guy with buzz cut and black hoodie; skinny guy with long dark hair, glasses, grey hoodie; Black guy with short twists, dark green hoodie; blond guy with mullet, backwards black cap, black tee.\nSETTING: Exactly image 1: American gas station at night, wall of glass-door coolers on the left with doors open, every shelf full of closed black shoeboxes with a big lime Monster claw, coffee station and chip racks in back, cashier counter back right, white tile floor, fluorescent light.\nPRODUCT: Closed matte black shoeboxes, 34 x 21 x 13 cm, big lime claw + MONSTER ENERGY on the long side. Lids stay on, boxes keep their shape and logo.\nCAMERA: Phone held up high in the corner, same high angle as image 1, subtle natural hand shake, no camera move.\nTIMELINE (4.0 s):\n0.0-1.0s: All four lunge at the coolers at once, arms stretched out, shouting excitedly.\n1.0-2.5s: They yank boxes off the shelves, two boxes slide out; the front guy squeezes his two boxes tighter to his chest.\n2.5-4.0s: Each guy pulls more boxes into his arms, piling them up, screaming happily, still grabbing.\nAUDIO: Excited guys yelling and laughing, cardboard boxes scraping and thumping, cooler hum. No music, no words.\nSTYLE: Raw vertical 9:16 smartphone footage, filmed on an iPhone 14 rear camera by an ordinary person and posted to TikTok. Everything in the frame is in sharp focus, foreground and background equally sharp. Ordinary existing light of the location only. Slight phone compression, natural imperfect exposure, true-to-life colors.\nLOCK: Environment, lighting, clothing, props and the product design stay identical for the whole clip. Only the motion described in the timeline happens; nothing else moves or changes.\nNEGATIVES: no depth of field, no background blur, no bokeh, no cinematic look, no studio or professional lighting, no color grading, no film grain, no DSLR look, no wide-angle or fisheye distortion, no slow motion, no text, captions, logos-as-overlay or watermarks, no warping, no morphing, no extra or malformed fingers, no changes to the product's shape, colors, label or packaging, no extra people entering frame unless specified, no scene cuts.\n",
+  "references": [
+   "img 1615 (gas station coolers of Monster shoeboxes)",
+   "Details photo 1",
+   "https://www.instagram.com/reel/Dg_cvUzB9sB/ 0.0-3.5s muted (motion)"
+  ],
+  "remake_of": "inspiration/starcups.us-12k-girls-rush-store-wall-of-pink-cup-warmer-boxes-12s.mp4 0-3.5s",
+  "duration": 4.0,
+  "resolution": "1080x1920 (raw 480x854)",
+  "setting": "gas station at night, open cooler doors, every shelf full of black Monster shoeboxes, counter back right",
+  "people": "crowd of ~8 young people (copied from the video ref): buzz-cut guy in black hoodie front, Black guy green hoodie, cap guy, several girls with long hair in green hoodies; NOT the 4 guys of img 1615",
+  "camera": "high corner angle, handheld, same as competitor",
+  "captions": [],
+  "audio": "crowd yelling/laughing + box thumps, no music, no words",
+  "product_look": "closed black shoeboxes with lime claw; logos readable at 1080p, slightly soft in the crowd",
+  "shots": [
+   {
+    "t": "0.0-1.0",
+    "what": "crowd lunges at coolers, arms out"
+   },
+   {
+    "t": "1.0-2.5",
+    "what": "boxes pulled off shelves, front guy grabs boxes"
+   },
+   {
+    "t": "2.5-4.0",
+    "what": "everyone hugs armfuls of boxes, cheering toward camera"
+   }
+  ],
+  "edit_notes": "One continuous shot. Cut anywhere 3.0-4.0s, then hard cut to shoe/product clips. Known issue: video ref added extra people incl. girls (crowd ~8 instead of 4 guys)."
+ },
+ {
+  "file": "inspiration/monstersneaks-14k-pov-2009-hand-rotates-dc-shoe-graffiti-wall-10s.mp4",
+  "frames": ".frames/monstersneaks-14k-pov-2009-hand-rotates-dc-shoe-graffiti-wall-10s--every-0.5s.jpg",
+  "role": "inspiration",
+  "source": "competitor (Apify, key 2; video + separate audio track merged)",
+  "account": "monstersneaks",
+  "url": "https://www.instagram.com/reel/Dg_Cs0vsek9/",
+  "plays": 14260,
+  "likes": 586,
+  "comments": 17,
+  "posted": "2026-12-15",
+  "post_caption": "Comment “Monster” if you NEED a pair 💚⚡️ #monsterenergy #skate #monster",
+  "duration": 10.37,
+  "resolution": "1080x1920",
+  "setting": "orange/brown plywood wall covered in black-and-white graffiti stickers; dark ledge at top with a black Monster x DC shoebox (claw x DC logo) standing on it",
+  "people": "only one woman's left hand: long almond dark navy nails, black long-sleeve cuff",
+  "camera": "handheld iPhone straight-on ~40 cm, other hand filming, one continuous take, no cuts",
+  "captions": [
+   {
+    "text": "POV: it's 2009 and these just dropped 😳⚡",
+    "time": "0.0-10.4s",
+    "position": "top ~20%, white bold 2 lines"
+   }
+  ],
+  "audio": "music only: 'I hate everything about you' (Three Days Grace, 2000s nostalgia), -16.8 dB mean; no voice",
+  "product_look": "DC x Monster low-top skate shoe: black nubuck, grey embossed swirls, big lime outlined DC logo + lime claw on side, lime lining/collar, lime outsole",
+  "shots": [
+   "0.0-2.0s outer side, toe pointing down-right, small wobbles",
+   "2.0-3.0s rotates toward heel (heel/back view ~2.5-3.0s)",
+   "3.0-4.0s inner side with big DC logo, hand at heel",
+   "4.0-4.75s tilts back to heel/sole edge",
+   "4.75-5.75s flips to show the full outsole, hand flat on the upper",
+   "5.75-6.0s back to side",
+   "6.0-7.25s toe toward camera: top view of tongue + laces, insole visible ~6.5s",
+   "7.25-8.0s turns to outer side",
+   "8.0-9.0s toe-top view again (~8.5-8.75s)",
+   "9.0-10.37s ends on outer side tilted, same as the start (loops)"
+  ],
+  "why_it_works": "nostalgia POV text ('it's 2009') + emo 2000s song; pure product show-off in one simple turn so every angle is seen; loops seamlessly; collab box in the back = proof it's 'official'",
+  "edit_notes": "one take, loop point at 10.37s back to 0s (same pose). For us: one Wan/Seedance gen with the muted reel as motion ref + start frame img 1623/1624; our outsole is BLACK, not lime."
+ },
+ {
+  "file": "inspiration/vicedistrictoficial-1.57m-vacuum-pouch-cut-open-monster-jacket-reveal-14s.mp4",
+  "frames": ".frames/vicedistrictoficial-1.57m-vacuum-pouch-cut-open-monster-jacket-reveal-14s--every-0.5s.jpg",
+  "role": "inspiration",
+  "source": "Apify instagram-scraper (backup key; primary key hit 'Monthly usage hard limit exceeded')",
+  "account": "vicedistrictoficial",
+  "url": "https://www.instagram.com/reel/DfQBWL5pWdv/",
+  "plays": 1573614,
+  "likes": 119537,
+  "comments": 1255,
+  "posted": "2026-11-02",
+  "post_caption": "Comment “jacket” if you need one 😮‍💨💚 #monsterenergy",
+  "music": "Original audio (vicedistrictoficial)",
+  "duration": 13.7,
+  "resolution": "720x1280",
+  "setting": "0-9s top-down on a glossy lime-green sports car hood; 9-14s dark underground parking garage with red + white cars",
+  "people": "black-nitrile-gloved hands (0-9s); faceless guy in hood (9-12s); hands on the floor (12-14s)",
+  "camera": "top-down handheld over the hood, then handheld eye level in garage, then top-down on floor",
+  "captions": [
+   {
+    "text": "“It's just a rain jacket”",
+    "time": "0.0-8.5s",
+    "position": "top center, white"
+   }
+  ],
+  "audio": "ASMR crinkle / roller / hiss sounds; no speech (Whisper 'Oh, oh, oh' = vocal sound/hallucination); mean -15.2 dB",
+  "product_look": "black zip hoodie, huge lime Monster claw on chest, MONSTER ENERGY text, lime baroque filigree on sleeves; turns white where Monster is poured on it (color-change print)",
+  "shots": [
+   "0.0-1.0s puffy vacuum-sealed glossy black pouch with lime claw-in-circle logo slid onto lime car hood",
+   "1.0-3.5s lint roller rolled over the pouch, two gloved hands",
+   "3.5-5.0s purple comb brushed over the pouch",
+   "5.0-6.5s gloved hand cuts the seal at the bottom edge",
+   "6.5-8.5s pouch deflates, white smoke pours out, hands pull the plastic open, jacket revealed",
+   "9.0-11.5s garage: faceless guy in the hoodie pours a Monster can over his head, jacket turns white/grey where wet",
+   "11.5-14s jacket on wet garage floor, hands press on it leaving white handprints"
+  ],
+  "edit_notes": "Hook = mystery pouch + ASMR (first 8s carry it). Hard cut to garage at 9s. Color-change gag is jacket-only; our shoe has none -> skip it, end on wear shot.",
+  "why_it_works": "Mystery object + satisfying ASMR prep delays the reveal; smoke reveal = payoff; 'It's just a rain jacket' understatement bait; lime-on-black stops the scroll; 'comment jacket' CTA drives 1.2k comments.",
+  "our_remake": "Same pouch-on-lime-hood ASMR -> cut open with smoke -> pull out our high-tops -> garage wear shot. img 1625, 1626 (sealed pouch), 1627 (cut-open reveal), 2026-12-16."
+ },
+ {
+  "file": "inspiration/dripplofinds-5.2m-piggy-stress-toy-punch-17s.mp4",
+  "frames": ".frames/dripplofinds-5.2m-piggy-stress-toy-punch-17s--every-0.5s.jpg",
+  "role": "inspiration",
+  "source": "competitor",
+  "account": "dripplofinds",
+  "url": "https://www.instagram.com/reel/Dg3B_I_TX_h/",
+  "plays": 5244547,
+  "likes": 52171,
+  "comments": 556,
+  "posted": "2026-12-12",
+  "post_caption": "Send this to that one person who can use it…🤣👊 #stresstoy #stressrelief #piggy #christmasgiftidea #funnygiftideas",
+  "duration": 17.2,
+  "resolution": "720x1280",
+  "setting": "0-7.3s top-down on fluffy cream rug ringed by fairy lights on wood floor; then stairwell drop, tiled floor, street crossing throw",
+  "people": "hands only (black hoodie sleeve)",
+  "camera": "top-down handheld POV",
+  "captions": [
+   {
+    "text": "“It's just a stupid stress toy 🙄”",
+    "time": "0-17.2s, top center"
+   }
+  ],
+  "audio": "Original audio = 'All I Want for Christmas Is You' (music, no speech)",
+  "product_look": "puffy glossy hot-pink inflated pouch 'MR.SQUEALS THE STRESS PIG' with cartoon pig; inside a squishy pink pig toy",
+  "shots": [
+   {
+    "t": "0-1.5s",
+    "what": "lint roller rolls over inflated pink pouch, left hand holds corner"
+   },
+   {
+    "t": "1.5-5.5s",
+    "what": "purple box cutter slices pouch straight down the middle, top to bottom"
+   },
+   {
+    "t": "5.5-7.3s",
+    "what": "pouch deflates, hand reaches into slit, cutter dropped on rug"
+   },
+   {
+    "t": "7.3-10s",
+    "what": "pig thrown down stairwell, lands on tiles"
+   },
+   {
+    "t": "10-15s",
+    "what": "pig squished/punched on floor, POV feet"
+   },
+   {
+    "t": "15-17.2s",
+    "what": "pig thrown from balcony onto street crossing"
+   }
+  ],
+  "edit_notes": "Hook = 0-7.3s (lint roll + slit cut, ASMR satisfying). Cut at 7.3s scene change. Our remake: black Monster claw pouch with shoes inside, start img 1629/1630, end img 1631/1632 (end frames built from 1629).",
+  "why_it_works": "satisfying top-down ASMR unboxing of an oversized puffy branded pouch + cozy Christmas fairy-light set + ironic caption; destruction payoff gets shares"
+ },
+ {
+  "file": "inspiration/vicedistrictoficial-1.2m-monster-hoodie-reveal-18s.mp4",
+  "frames": ".frames/vicedistrictoficial-1.2m-monster-hoodie-reveal-18s--every-0.5s.jpg",
+  "role": "inspiration",
+  "source": "instagram",
+  "account": "vicedistrictoficial",
+  "url": "https://www.instagram.com/reel/Df6go7mR_UH/",
+  "plays": 1208527,
+  "likes": 126995,
+  "comments": 535,
+  "posted": "2026-11-19",
+  "caption_post": "Comment “energy” if you want one 😍🤍 #monsterenergy #headphones #hoodie",
+  "duration": 17.9,
+  "resolution": "720x1280",
+  "setting": "0-10s indoor grey tiled floor, person in black hoodie holds box at waist; 10-18s park lawn",
+  "people": "one person, face never shown (box shot), back/hood shots outdoors",
+  "camera": "0-10s static front chest-height; 10-18s handheld outdoor",
+  "captions": [
+   {
+    "text": "Don't show this to a Monster fan...👀🤍",
+    "start": 0,
+    "end": 10
+   }
+  ],
+  "audio": "original audio, -17.6 dB mean; music only (Whisper 'For Christmas is you' = song lyric), no speech",
+  "product_look": "white hoodie with black Monster claw + baroque filigree, Monster Zero Ultra print on back",
+  "shots": [
+   {
+    "t": "0-3.5",
+    "what": "flat square black gift box, Monster claw pattern, lime/black bow top-left, white claw in lime circle, STRIKE HERE strip bottom-right; hand rubs/taps the claw"
+   },
+   {
+    "t": "3.5-6",
+    "what": "hand strikes match on STRIKE HERE strip, match lit"
+   },
+   {
+    "t": "6-8",
+    "what": "match lights the white claw, flames spread along claw"
+   },
+   {
+    "t": "8-10",
+    "what": "circle burns open with glowing edges and smoke, hoodie with black claw revealed through hole"
+   },
+   {
+    "t": "10-18",
+    "what": "outdoor park: person puts hood up, headphones, back shot of MONSTER ZERO ULTRA print"
+   }
+  ],
+  "edit_notes": "Hook = 0-10s (burn reveal). Cut at 10.0s before park. Reused for green-monster-shoes: start frames img 1633-1636, end frames img 1637-1640 (2026-12-16).",
+  "why_it_works": "Pattern interrupt: setting a gift box on fire on camera; the burn slowly reveals the product so viewers wait for it; Monster-fan callout caption targets the niche."
+ },
+ {
+  "file": "assets/hooks/vacuum-pouch-asmr-lint-roller-comb-cut-smoke-high-tops-reveal-wan3-topaz-1080p-8s.mp4",
+  "raw_file": "assets/hooks/vacuum-pouch-asmr-lint-roller-comb-cut-smoke-high-tops-reveal-wan3-480p-8s.mp4",
+  "frames": ".frames/vacuum-pouch-asmr-lint-roller-comb-cut-smoke-high-tops-reveal-wan3-480p-8s--every-0.25s.jpg",
+  "hub_clip": 467,
+  "role": "hook",
+  "source": "generated: Wan 3.0 480p 8s, job 7891df5c, 6 credits, Topaz Proteus 1080x1920",
+  "prompt": "see Hub clip 467 (full universal prompt: CONTEXT/SUBJECT/SETTING/PRODUCT/CAMERA/TIMELINE 8s/AUDIO/AVOID/STYLE/LOCK/NEGATIVES)",
+  "references": [
+   "img 1625 start frame (sealed pouch on lime hood, lint roller)",
+   "img 1627 end frame (cut-open pouch, smoke, shoe pulled out)"
+  ],
+  "inspiration": "https://www.instagram.com/reel/DfQBWL5pWdv/ (vicedistrictoficial 1.57M)",
+  "duration": 8.0,
+  "resolution": "1080x1920 (raw 480x854)",
+  "setting": "glossy lime car hood, top-down",
+  "people": "two black-gloved hands",
+  "camera": "handheld top-down",
+  "captions": [],
+  "audio": "ASMR sound effects only (crinkle, hiss), no speech, no music; mean -32.7 dB",
+  "product_look": "pouch with lime claw in circle; shoes match Details photo 1 at the end",
+  "shots": [
+   "0.0-2.0s lint roller rolled over the puffy pouch",
+   "2.0-3.5s purple comb strokes",
+   "3.5-4.5s smoke starts leaking from the top seal (NO visible cut)",
+   "4.5-6.25s smoke, hands peel plastic; shoe faintly visible through plastic (ghosty)",
+   "6.5-8.0s shoe pulled out on its side, clean reveal = end frame"
+  ],
+  "edit_notes": "Best bits: 0-3.5s ASMR and 6.5-8s reveal. Weak: no cutter action, ghost shoe through plastic 5.25-6.25s (mostly hidden by smoke). Hard cut to the garage wear shot (img 1643/1644) after 8s."
+ },
+ {
+  "file": "assets/hooks/pov-2009-hand-rotates-green-monster-high-top-graffiti-wall-wan3-480p-10s.mp4",
+  "frames": ".frames/pov-2009-hand-rotates-green-monster-high-top-graffiti-wall-wan3-480p-10s--every-0.25s.jpg",
+  "hub_clip": 468,
+  "role": "hook",
+  "source": "generated",
+  "model": "wan3_0 480p 10s, no audio",
+  "job_id": "89032984-1181-43a1-b28e-1b819c932bcc",
+  "references": [
+   "img 1623 start frame (image_references)",
+   "Details photo 1 (image_references)",
+   "muted monstersneaks reel Dg_Cs0vsek9 0-10s (video_references)"
+  ],
+  "copies": "monstersneaks-14k-pov-2009-hand-rotates-dc-shoe-graffiti-wall-10s 0-10s",
+  "duration": 10.0,
+  "resolution": "480x854 (not upscaled)",
+  "audio": "none",
+  "captions": [],
+  "shots": [
+   "0-2s outer side wobble",
+   "2.25-3s heel",
+   "3-4s inner side",
+   "4.75-5.5s black outsole",
+   "6-7.25s toe/top view",
+   "7.25-8s outer side",
+   "8.25-8.75s top view",
+   "9-10s outer side"
+  ],
+  "edit_notes": "Motion copied well, our high-top shape + black outsole OK, no caption leak. DEFECTS: competitor 'Monster x DC' box in the background the WHOLE clip (our box from img 1623 replaced); small DC logo on heel ~2.25-4.5s; garbled 'SUPR' text on inner side ~3.5-4.25s. Not usable as is.",
+  "upscaled": "Topaz prob-4 → 1080x1920, replaced in Hub 2026-12-19"
+ },
+ {
+  "file": "assets/hooks/pov-2009-hand-rotates-green-monster-high-top-packaging-ref-wan3-480p-10s.mp4",
+  "frames": ".frames/pov-2009-hand-rotates-green-monster-high-top-packaging-ref-wan3-480p-10s--every-0.25s.jpg",
+  "hub_clip": 469,
+  "role": "hook",
+  "source": "generated",
+  "model": "wan3_0 480p 10s, no audio",
+  "job_id": "76241ba8-b526-492a-a283-bb51a0e20b15",
+  "prompt": "same as clip 468",
+  "references": [
+   "img 1623",
+   "Details photo 1",
+   "Details photo 2 packaging",
+   "muted reel Dg_Cs0vsek9 (video_references)"
+  ],
+  "duration": 10.0,
+  "resolution": "480x854 (not upscaled)",
+  "audio": "none",
+  "captions": [],
+  "edit_notes": "Near-identical to clip 468: motion good, black outsole, no caption leak. SAME DEFECTS: competitor 'Monster x DC' box in background whole clip; DC logo on heel ~2.25-4.5s. Packaging ref did not override the video ref's box.",
+  "upscaled": "Topaz prob-4 → 1080x1920, replaced in Hub 2026-12-19"
+ },
+ {
+  "file": "assets/hooks/giant-green-monster-can-green-smoke-shoe-reveal-wan3-1080p-5s.mp4",
+  "raw_file": "assets/hooks/giant-green-monster-can-green-smoke-shoe-reveal-wan3-480p-5s.mp4",
+  "frames": ".frames/giant-green-monster-can-green-smoke-shoe-reveal-wan3-480p-5s--every-0.25s.jpg",
+  "role": "hook",
+  "hub_clip": 470,
+  "source": "generated",
+  "model": "wan3_0 480p 5s, start_image + end_image, audio on; Topaz Proteus -> 1080x1920",
+  "job_id": "e30d27f9-aac8-48bc-816f-dcfdcfa0e8a1",
+  "credits": 3.75,
+  "references": [
+   "img 1619 start_image (giant-green-monster-can-pov-hand-on-lid-start-v1.png)",
+   "img 1649 end_image (giant-green-monster-can-right-hand-lifts-one-shoe-natural-end-v8.png)"
+  ],
+  "prompt": "see Hub clip 470 (full prompt: CONTEXT/SUBJECT/SETTING/PRODUCT/CAMERA/TIMELINE 5s/AUDIO/AVOID + STYLE/LOCK/NEGATIVES)",
+  "copies": "monstaclava-780k-giant-white-monster-can-reveal-13s 4.5-6.5s (can open, fog, product lifted out), our can green + green fog",
+  "duration": 5.0,
+  "resolution": "1080x1920 (raw 480x854)",
+  "captions": [],
+  "audio": "lid pop + hiss, fog, voice 'Wait, this is awesome!' (whisper 0-4s), no music; max 0 dB at the pop",
+  "shots": [
+   "0.0-1.0s hand on pull tab, lid starts lifting",
+   "1.0-1.5s lid off to the right, green inside",
+   "1.5-2.5s lime-green fog pours over rim and down the can",
+   "2.5-3.25s fog clears, shoe in open box with tissue visible, right hand reaches in",
+   "3.25-5.0s right hand lifts one shoe out by the collar, second shoe stays in the box"
+  ],
+  "edit_notes": "One continuous POV shot. Use as hook from 0s or start at ~1.0s (lid pop). Competitor's store walk + grab (0-4.5s) not remade; operator may add later."
+ },
+ {
+  "file": "assets/hooks/burn-box-hook-match-burns-shoebox-claw-reveals-shoes-wan3-1080p-10s.mp4",
+  "raw_file": "assets/hooks/burn-box-hook-match-burns-shoebox-claw-reveals-shoes-wan3-480p-10s.mp4",
+  "frames": ".frames/burn-box-hook-match-burns-shoebox-claw-reveals-shoes-wan3-480p-10s--every-0.5s.jpg",
+  "hub_clip": 471,
+  "role": "hook",
+  "source": "generated: Higgsfield wan3_0 480p 10s, job 71b91b8e-7bee-446e-9823-3016c06b3da5, Topaz Proteus 1080x1920",
+  "prompt": "CONTEXT: Hook. A match sets the claw on our shoebox lid on fire; it burns open into a round hole revealing our shoes. Copy VIDEO 1's motion and timing exactly.\nREFERENCES: IMAGE 1 = exact first frame. IMAGE 2 = exact last frame. VIDEO 1 = motion only: do NOT copy its box, bow, hoodie or captions.\nSUBJECT: person in black hoodie and black pants, face never shown, holds the box flat at waist height with BOTH hands the whole clip. A second person's bare hand enters from the right edge to handle the match.\nSETTING: same as IMAGE 1.\nPRODUCT: rigid black matte shoebox 34x21x13 cm, lid stays closed. Inside: full-size shoes (~29 cm, bigger than the hole) exactly as IMAGE 2.\nCAMERA: static, framing identical to IMAGE 1.\nTIMELINE (10.0 s):\n0.0-2.8s: second hand taps and rubs the lime claw on the lid, holding an unlit match.\n2.8-4.0s: hand moves to the STRIKE HERE label at the lower right.\n4.0-4.8s: match struck on the STRIKE HERE label, small flare, flame lit.\n4.8-7.0s: flame touches the claw; fire runs along the claw strokes, claw glows and chars.\n7.0-9.0s: center burns through, round hole grows to the lime circle with flames on curled edges, smoke rises, hand leaves frame.\n9.0-10.0s: flames die, glowing ember rim, thin smoke, our shoes clearly visible in the hole, ends exactly on IMAGE 2.\nAUDIO: match strike scrape, fire crackle, soft whoosh. No speech, no background music, no soundtrack.\nAVOID (likely AI mistakes): no captions or text from the reference, no white hoodie, no gift-box claw pattern, no ribbon bow, holder never lets go of the box, no third hand on the box, box never moves or bends, fire stays inside the circle only, no shrinking shoes, no hoodie in the hole.\nSTYLE: Raw vertical 9:16 smartphone footage, filmed on an iPhone 14 rear camera by an ordinary person and posted to TikTok. Everything in sharp focus. Ordinary existing light only. Slight phone compression, true-to-life colors.\nLOCK: Environment, lighting, clothing, props and the product design stay identical for the whole clip. Only the motion in the timeline happens.\nNEGATIVES: no depth of field, no bokeh, no cinematic look, no studio lighting, no color grading, no slow motion, no text, captions or watermarks, no warping, no morphing, no extra or malformed fingers, no changes to the product's shape, colors or packaging, no scene cuts.\n",
+  "references": [
+   "img 1635 (first frame)",
+   "img 1647 (last frame)",
+   "vicedistrictoficial reel Df6go7mR_UH 0-10s muted (motion)"
+  ],
+  "duration": 10.0,
+  "resolution": "1080x1920 (raw 480x854)",
+  "setting": "grey tiled floor, ordinary indoor light",
+  "people": "holder in black hoodie/pants + white sneakers, face not shown; second person's bare hand from right handles match",
+  "camera": "static front, chest height",
+  "captions": "none",
+  "audio": "match strike + fire crackle, -29 dB mean, no speech (Whisper 'Thank you' = hallucination), no music heard",
+  "product_look": "black matte shoebox, lime claw in lime circle on lid, STRIKE HERE label, lime MONSTER ENERGY on front; pair of real-size black filigree Monster high-tops heel-to-toe on white tissue",
+  "shots": [
+   {
+    "t": "0-1.5",
+    "what": "closed box, hand enters and taps lime claw"
+   },
+   {
+    "t": "1.5-2.5",
+    "what": "hand moves to STRIKE HERE"
+   },
+   {
+    "t": "2.5-3.5",
+    "what": "match struck, flame"
+   },
+   {
+    "t": "3.5-5.0",
+    "what": "match lights claw, flames spread"
+   },
+   {
+    "t": "5.0-7.0",
+    "what": "hole burns open, flames + smoke, shoes appear"
+   },
+   {
+    "t": "7.0-10.0",
+    "what": "flames die, ember rim, smoke, pair of shoes visible through hole"
+   }
+  ],
+  "edit_notes": "Timing runs ~1s faster than competitor (strike ~2.5s vs 4.3s). Clean cut at 10.0s. 8fps check: no ghosting. Follow with body clips of the shoes."
+ },
+ {
+  "file": "assets/hooks/giant-green-monster-can-store-discovery-grab-wan3-1080p-5s.mp4",
+  "raw_file": "assets/hooks/giant-green-monster-can-store-discovery-grab-wan3-480p-5s.mp4",
+  "frames": ".frames/giant-green-monster-can-store-discovery-grab-wan3-480p-5s--every-0.25s.jpg",
+  "role": "hook",
+  "hub_clip": 472,
+  "source": "generated",
+  "model": "wan3_0 480p 5s, muted video_references (reel 0-4.5s) + 3 image_references, audio on; Topaz Proteus -> 1080x1920",
+  "job_id": "0d455632-e5e9-4640-9cc1-c6ea51409eef",
+  "credits": 7.5,
+  "references": [
+   "muted competitor reel Dd7uopwsQga 0-4.5s (video_references)",
+   "img 1655 first frame",
+   "img 1657 end of shot 1",
+   "img 1659 shot 2 after cut"
+  ],
+  "prompt": "see Hub clip 472",
+  "copies": "monstaclava-780k-giant-white-monster-can-reveal-13s 0.0-4.5s",
+  "duration": 5.0,
+  "resolution": "1080x1920 (raw 480x854)",
+  "captions": [
+   {
+    "text": "Did I Just Hit The Jackpot?!",
+    "time": "0.0-5.0s",
+    "note": "LEAKED from video ref despite 'remove all captions'"
+   }
+  ],
+  "audio": "voice: 'Here's the Monster Energy.' 0.06-1.2, 'Wait, what is that?' 1.38-2.14, 'Wait, is this thing real?' 2.58-3.54, 'This is awesome.' 3.94-4.79; no music",
+  "shots": [
+   "0.0-1.25s POV aisle full of green Monster cases, finger points at giant can on bottom shelf",
+   "1.25-1.75s close to shelf, hands reach",
+   "1.75-4.0s grabs can, lifts and tilts it to camera, top with pull tab fills frame",
+   "4.0s HARD CUT",
+   "4.0-5.0s holds can up in mid-aisle walking (can a bit taller/slimmer than shot 1)"
+  ],
+  "edit_notes": "Good motion, no white cans, all green. Defect: competitor caption burned in for the whole clip (Wan video-ref leak again). Cut lands at 4.0s, not 3.2s."
+ },
+ {
+  "file": "inspiration/monstersneaks-30.9k-dc-zero-ultra-burn-box-skatepark-unboxing-on-feet-13s.mp4",
+  "frames": ".frames/monstersneaks-30.9k-dc-zero-ultra-burn-box-skatepark-unboxing-on-feet-13s--every-0.5s.jpg",
+  "frames_detail": ".frames/monstersneaks-30.9k-dc-zero-ultra-burn-box-skatepark-unboxing-on-feet-13s--body-4.9-13.5s--every-0.25s.jpg",
+  "role": "inspiration",
+  "source": "instagram (Hub Draft #15 saved copy, reel #3 by plays)",
+  "account": "monstersneaks",
+  "url": "https://www.instagram.com/reel/DgqSm5_xSQH/",
+  "plays": 30891,
+  "likes": 1382,
+  "comments": 65,
+  "posted": "2026-12-07",
+  "post_caption": "Comment “Monster” to get yours ⚡️⚡️ #monsterenergy #skate #monster",
+  "music": "Skillet - Monster (lyrics 'Somebody get me through this nightmare / I can't control myself'), from Whisper",
+  "duration": 13.5,
+  "resolution": "720x1280",
+  "setting": "0-4.9s: indoor hallway, guy holds blue Monster x DC box at chest; 4.9-9.0s: night outdoor concrete skatepark, box on a concrete ledge; 9.0-11.2s night skatepark ground; 11.2-13.5s dusk skatepark, blue sky",
+  "people": "bearded guy in black Monster x DC hoodie (hook, face cut off); woman's hand with gold bracelets strikes matches; man's hands unboxing; legs in black jeans (night), legs in shorts + white crew socks (dusk)",
+  "camera": "handheld iPhone; hook straight-on chest height; unboxing eye-level ~40 cm from box on ledge; feet shots phone on the ground ~20 cm high, slightly up",
+  "captions": [
+   {
+    "text": "Don't send this to a skater... 😳",
+    "from": 0.0,
+    "to": 9.0
+   },
+   {
+    "text": "Comment \"SKATE\" if you want a pair 💙 (top) + We make these! Pre-order now💙⚡ (bottom)",
+    "from": 9.0,
+    "to": 13.5
+   }
+  ],
+  "audio": "music only (mean -16.7 dB, max -5.6 dB), no speech",
+  "product_look": "Monster x DC low-top skate shoe (DC Court Graffik style), white with light-blue Monster claw + DC logo + grey pinstripe filigree, blue sole edge (Zero Ultra colors); blue pinstripe Monster x DC box with a matchbox-strike strip on the side",
+  "shots": [
+   "0.0-2.0s: guy holds closed blue box, woman's hand strikes a match on the box's strike strip (zoomed out)",
+   "2.0-3.3s: closer, match lights",
+   "3.3-4.9s: lit match held to the DC logo on the lid, lid edge catches flame",
+   "4.9-5.5s: CUT, night skatepark, closed box on a concrete ledge, hands at the lid sides",
+   "5.5-6.0s: lid flips back (hinged at the back), white tissue inside",
+   "6.0-7.5s: both hands pull the tissue flaps apart",
+   "7.5-8.9s: tissue folds open, pair revealed heel-to-toe, hands leave frame",
+   "9.0-11.2s: CUT, night, ground camera, legs in black jeans, foot rocks/pivots showing the side",
+   "11.2-13.5s: CUT, dusk, ground camera, legs in shorts + white socks, foot rocks showing the side"
+  ],
+  "hook": "0-4.9s 'Don't send this to a skater' + burning a matchbox-shoebox: curiosity + destruction",
+  "why_it_works": "Shoebox doubles as a matchbox (a product gimmick), fire = pattern interrupt, then fast satisfying unboxing in a real skatepark and on-feet proof shots; 'We make these! Pre-order now' answers 'is this real?'",
+  "edit_notes": "Body cut points 4.9 (box on ledge), 9.0 (night feet), 11.2 (dusk feet). Body shots remade for the WHITE variant (2026-12-19): box ledge closed->lid open->tissue reveal, night jeans feet, dusk socks feet. Keyframes in assets/images/white-variant/gen/."
+ },
+ {
+  "file": "assets/body/white-variant/w01-white-box-skatepark-ledge-night-lid-lifts-wan3-topaz-1080p-2s.mp4",
+  "hub_clip": 480,
+  "role": "body",
+  "source": "generated",
+  "variant": "white",
+  "model": "wan3_0 480p 2s start+end frame, Topaz Proteus 1080x1920",
+  "duration": 2.07,
+  "resolution": "1080x1920",
+  "references": [
+   "img 1706 start frame",
+   "img 1708 end frame"
+  ],
+  "motion_source": "https://www.instagram.com/reel/DgqSm5_xSQH/ 4.9-6.0s",
+  "prompt": "CONTEXT: unboxing on a skatepark ledge at night; the lid comes off the white shoebox. Start frame = first frame, end frame = last frame.\nSUBJECT: two male hands only, from the left and right edges.\nSETTING: night outdoor concrete skatepark, lamps, graffiti bowl, box on a concrete ledge, exactly as in the frames.\nBOX: our white matte shoebox exactly as in the frames, silver claw + black MONSTER + silver ENERGY on the front, keeps its exact shape, size and print.\nCAMERA: phone held by hand ~45 cm from the box, slightly above, subtle natural hand shake.\nTIMELINE (2.0 s):\n0.0-0.6s: fingertips under the lid rim on both sides.\n0.6-2.0s: both hands lift the lid straight up and tip it back so it stands upright behind the box, white tissue inside visible; hold.\nAUDIO: cardboard lid scrape and tissue rustle, faint skatepark ambience. No voice. No background music, no soundtrack.\nAVOID: the box sliding, resizing or changing print, the lid shrinking or vanishing, a third hand, shoes appearing.\nSTYLE: Raw vertical 9:16 smartphone footage, filmed on an iPhone 14 rear camera by an ordinary person and posted to TikTok. Everything in the frame is in sharp focus, foreground and background equally sharp. Ordinary existing light of the location only. Slight phone compression, natural imperfect exposure, true-to-life colors.\nLOCK: Environment, lighting, clothing, props and the product design stay identical for the whole clip. Only the motion described in the timeline happens; nothing else moves or changes.\nNEGATIVES: no depth of field, no background blur, no bokeh, no cinematic look, no studio or professional lighting, no color grading, no film grain, no DSLR look, no wide-angle or fisheye distortion, no slow motion, no text, captions, logos-as-overlay or watermarks, no warping, no morphing, no extra or malformed fingers, no changes to the product's shape, colors, label or packaging, no extra people entering frame unless specified, no scene cuts.",
+  "audio": "Wan native ambient, no music, no voice",
+  "edit_notes": "2s body cutaway; hard cut in/out"
+ },
+ {
+  "file": "assets/body/white-variant/w03-night-skatepark-feet-black-jeans-heel-rock-wan3-topaz-1080p-2s.mp4",
+  "hub_clip": 481,
+  "role": "body",
+  "source": "generated",
+  "variant": "white",
+  "model": "wan3_0 480p 2s start+end frame, Topaz Proteus 1080x1920",
+  "duration": 2.07,
+  "resolution": "1080x1920",
+  "references": [
+   "img 1690 start frame",
+   "img 1699 end frame"
+  ],
+  "motion_source": "https://www.instagram.com/reel/DgqSm5_xSQH/ 9.0-11.2s",
+  "prompt": "CONTEXT: on-feet shot at a skatepark at night, the guy rocks his front foot to show off the shoe. Start frame = first frame, end frame = last frame.\nSUBJECT: a guy's legs in loose black jeans, hems resting on the shoe collars.\nSETTING: night outdoor concrete skatepark, street lamps, overpass, graffiti, exactly as in the frames.\nPRODUCT: our white canvas high-top sneakers exactly as in the frames: white canvas, silver baroque filigree, big silver Monster claw with thin black outline, black MONSTER wordmark, silver ENERGY, white laces, white toe cap, white sole with one thin black stripe. Crisp and stiff, never crumpled, real adult size.\nANATOMY: every shoe stays worn by its own foot, the leg goes into the ankle opening; no empty shoes, no extra legs or feet.\nCAMERA: phone resting on the ground ~20 cm high, camera completely static.\nTIMELINE (2.0 s):\n0.0-0.7s: both feet flat, still.\n0.7-2.0s: the front foot rocks forward, heel rising ~5 cm, toe stays on the concrete, shoe turns slightly toward the camera; back foot does not move.\nAUDIO: natural ambient sound of the place only. No voice. No background music, no soundtrack.\nAVOID: shoes floating, sliding or swapping, the claw side turning away, jeans changing.\nSTYLE: Raw vertical 9:16 smartphone footage, filmed on an iPhone 14 rear camera by an ordinary person and posted to TikTok. Everything in the frame is in sharp focus, foreground and background equally sharp. Ordinary existing light of the location only. Slight phone compression, natural imperfect exposure, true-to-life colors.\nLOCK: Environment, lighting, clothing, props and the product design stay identical for the whole clip. Only the motion described in the timeline happens; nothing else moves or changes.\nNEGATIVES: no depth of field, no background blur, no bokeh, no cinematic look, no studio or professional lighting, no color grading, no film grain, no DSLR look, no wide-angle or fisheye distortion, no slow motion, no text, captions, logos-as-overlay or watermarks, no warping, no morphing, no extra or malformed fingers, no changes to the product's shape, colors, label or packaging, no extra people entering frame unless specified, no scene cuts.",
+  "audio": "Wan native ambient, no music, no voice",
+  "edit_notes": "2s body cutaway; hard cut in/out"
+ },
+ {
+  "file": "assets/body/white-variant/w04-dusk-skatepark-feet-white-socks-heel-rock-wan3-topaz-1080p-2s.mp4",
+  "hub_clip": 482,
+  "role": "body",
+  "source": "generated",
+  "variant": "white",
+  "model": "wan3_0 480p 2s start+end frame, Topaz Proteus 1080x1920",
+  "duration": 2.07,
+  "resolution": "1080x1920",
+  "references": [
+   "img 1692 start frame",
+   "img 1712 end frame"
+  ],
+  "motion_source": "https://www.instagram.com/reel/DgqSm5_xSQH/ 11.2-13.5s",
+  "prompt": "CONTEXT: on-feet shot at the skatepark at dusk, the guy rocks his front foot. Start frame = first frame, end frame = last frame.\nSUBJECT: a guy's tanned bare shins in shorts, white crew socks, both feet in our shoes.\nSETTING: dusk outdoor concrete skatepark, blue sky, lamp posts, overpass, graffiti bowl, exactly as in the frames.\nPRODUCT: our white canvas high-top sneakers exactly as in the frames: white canvas, silver baroque filigree, big silver Monster claw with thin black outline, black MONSTER wordmark, silver ENERGY, white laces, white toe cap, white sole with one thin black stripe. Crisp and stiff, never crumpled, real adult size.\nANATOMY: every shoe stays worn by its own foot, the leg goes into the ankle opening; no empty shoes, no extra legs or feet.\nCAMERA: phone resting on the ground ~20 cm high, camera completely static.\nTIMELINE (2.0 s):\n0.0-0.7s: feet still.\n0.7-2.0s: the front foot rocks back onto its heel, toe lifting a few cm and turning slightly toward the camera; the back foot stays planted with its leg in it.\nAUDIO: natural ambient sound of the place only. No voice. No background music, no soundtrack.\nAVOID: an empty back shoe, extra legs, shoes floating or sliding.\nSTYLE: Raw vertical 9:16 smartphone footage, filmed on an iPhone 14 rear camera by an ordinary person and posted to TikTok. Everything in the frame is in sharp focus, foreground and background equally sharp. Ordinary existing light of the location only. Slight phone compression, natural imperfect exposure, true-to-life colors.\nLOCK: Environment, lighting, clothing, props and the product design stay identical for the whole clip. Only the motion described in the timeline happens; nothing else moves or changes.\nNEGATIVES: no depth of field, no background blur, no bokeh, no cinematic look, no studio or professional lighting, no color grading, no film grain, no DSLR look, no wide-angle or fisheye distortion, no slow motion, no text, captions, logos-as-overlay or watermarks, no warping, no morphing, no extra or malformed fingers, no changes to the product's shape, colors, label or packaging, no extra people entering frame unless specified, no scene cuts.",
+  "audio": "Wan native ambient, no music, no voice",
+  "edit_notes": "2s body cutaway; hard cut in/out"
+ },
+ {
+  "file": "assets/body/white-variant/w05-pov-lap-white-box-lid-off-shoe-inside-wan3-topaz-1080p-2s.mp4",
+  "hub_clip": 483,
+  "role": "body",
+  "source": "generated",
+  "variant": "white",
+  "model": "wan3_0 480p 2s start+end frame, Topaz Proteus 1080x1920",
+  "duration": 2.07,
+  "resolution": "1080x1920",
+  "references": [
+   "img 1707 start frame",
+   "img 1714 end frame"
+  ],
+  "motion_source": "https://www.instagram.com/reel/Dg3JdoKsExq/ 5.0-6.25s",
+  "prompt": "CONTEXT: POV unboxing on the lap at an outdoor graffiti skate bowl; the lid comes off and the shoe shows inside. Start frame = first frame, end frame = last frame.\nSUBJECT: the viewer's own two hands, black sleeves; dark grey trousers on the lap.\nSETTING: graffiti-covered concrete skate bowl, green bushy hill, cloudy sky, exactly as in the frames.\nBOX: our white matte shoebox exactly as in the frames, silver claw + black MONSTER + silver ENERGY on the front, keeps its exact shape, size and print.\nPRODUCT: our white canvas high-top sneakers exactly as in the frames: white canvas, silver baroque filigree, big silver Monster claw with thin black outline, black MONSTER wordmark, silver ENERGY, white laces, white toe cap, white sole with one thin black stripe. Crisp and stiff, never crumpled, real adult size.\nCAMERA: first-person POV, phone at chest height looking down at the lap, subtle natural hand shake.\nTIMELINE (2.0 s):\n0.0-0.6s: hands on the closed box.\n0.6-1.4s: the left hand lifts the full-size lid off and holds it upright behind the box.\n1.4-2.0s: the open box shows one white high-top lying on its side on the tissue; the right hand reaches in and touches the collar.\nAUDIO: cardboard and tissue rustle, light wind. No voice. No background music, no soundtrack.\nAVOID: the lid shrinking, box changing shape, a second visible shoe, a third hand.\nSTYLE: Raw vertical 9:16 smartphone footage, filmed on an iPhone 14 rear camera by an ordinary person and posted to TikTok. Everything in the frame is in sharp focus, foreground and background equally sharp. Ordinary existing light of the location only. Slight phone compression, natural imperfect exposure, true-to-life colors.\nLOCK: Environment, lighting, clothing, props and the product design stay identical for the whole clip. Only the motion described in the timeline happens; nothing else moves or changes.\nNEGATIVES: no depth of field, no background blur, no bokeh, no cinematic look, no studio or professional lighting, no color grading, no film grain, no DSLR look, no wide-angle or fisheye distortion, no slow motion, no text, captions, logos-as-overlay or watermarks, no warping, no morphing, no extra or malformed fingers, no changes to the product's shape, colors, label or packaging, no extra people entering frame unless specified, no scene cuts.",
+  "audio": "Wan native ambient, no music, no voice",
+  "edit_notes": "2s body cutaway; hard cut in/out"
+ },
+ {
+  "file": "assets/body/white-variant/w06-pov-shoe-lifted-to-camera-graffiti-bowl-wan3-topaz-1080p-3s.mp4",
+  "hub_clip": 484,
+  "role": "body",
+  "source": "generated",
+  "variant": "white",
+  "model": "wan3_0 480p 3s start+end frame, Topaz Proteus 1080x1920",
+  "duration": 3.07,
+  "resolution": "1080x1920",
+  "references": [
+   "img 1714 start frame",
+   "img 1711 end frame"
+  ],
+  "motion_source": "https://www.instagram.com/reel/Dg3JdoKsExq/ 6.25-9.08s",
+  "prompt": "CONTEXT: POV, the shoe is lifted out of the box and brought close to the camera to show it off. Start frame = first frame, end frame = last frame.\nSUBJECT: the viewer's right hand, black sleeve.\nSETTING: graffiti skate bowl, green hill, cloudy sky, box open on the lap, exactly as in the frames.\nPRODUCT: our white canvas high-top sneakers exactly as in the frames: white canvas, silver baroque filigree, big silver Monster claw with thin black outline, black MONSTER wordmark, silver ENERGY, white laces, white toe cap, white sole with one thin black stripe. Crisp and stiff, never crumpled, real adult size.\nCAMERA: first-person POV, phone at chest height, subtle natural hand shake.\nTIMELINE (3.0 s):\n0.0-0.8s: the right hand grips the shoe in the box.\n0.8-2.0s: lifts it out and brings it up toward the lens, turning it to clean side profile, toe pointing right.\n2.0-3.0s: holds it ~25 cm from the lens on the flat palm, silver claw and MONSTER ENERGY sharp; small natural hand wobble.\nAUDIO: tissue rustle, light wind. No voice. No background music, no soundtrack.\nAVOID: the shoe bending, flipping, shrinking or changing design, extra fingers, a second shoe appearing in the hand.\nSTYLE: Raw vertical 9:16 smartphone footage, filmed on an iPhone 14 rear camera by an ordinary person and posted to TikTok. Everything in the frame is in sharp focus, foreground and background equally sharp. Ordinary existing light of the location only. Slight phone compression, natural imperfect exposure, true-to-life colors.\nLOCK: Environment, lighting, clothing, props and the product design stay identical for the whole clip. Only the motion described in the timeline happens; nothing else moves or changes.\nNEGATIVES: no depth of field, no background blur, no bokeh, no cinematic look, no studio or professional lighting, no color grading, no film grain, no DSLR look, no wide-angle or fisheye distortion, no slow motion, no text, captions, logos-as-overlay or watermarks, no warping, no morphing, no extra or malformed fingers, no changes to the product's shape, colors, label or packaging, no extra people entering frame unless specified, no scene cuts.",
+  "audio": "Wan native ambient, no music, no voice",
+  "edit_notes": "2s body cutaway; hard cut in/out"
+ },
+ {
+  "file": "assets/body/white-variant/w07-sitting-pov-graffiti-bowl-right-foot-lifts-wan3-topaz-1080p-2s.mp4",
+  "hub_clip": 477,
+  "role": "body",
+  "source": "generated",
+  "variant": "white",
+  "model": "wan3_0 480p 2s start+end frame, Topaz Proteus 1080x1920",
+  "duration": 2.07,
+  "resolution": "1080x1920",
+  "references": [
+   "img 1695 start frame",
+   "img 1713 end frame"
+  ],
+  "motion_source": "https://www.instagram.com/reel/Dg3JdoKsExq/ 9.08-10.46s",
+  "prompt": "CONTEXT: POV sitting in a graffiti skate bowl, looking down at the shoes, one foot lifts to show the side. Start frame = first frame, end frame = last frame.\nSUBJECT: the viewer's own legs in loose dark grey trousers, white socks.\nSETTING: concrete skate bowl floor with a faded yellow-red painted circle, graffiti walls, bushes, cloudy daylight, exactly as in the frames.\nPRODUCT: our white canvas high-top sneakers exactly as in the frames: white canvas, silver baroque filigree, big silver Monster claw with thin black outline, black MONSTER wordmark, silver ENERGY, white laces, white toe cap, white sole with one thin black stripe. Crisp and stiff, never crumpled, real adult size.\nANATOMY: every shoe stays worn by its own foot, the leg goes into the ankle opening; no empty shoes, no extra legs or feet.\nCAMERA: first-person POV, phone at chest height looking down and forward, subtle natural hand shake.\nTIMELINE (2.0 s):\n0.0-0.6s: both feet resting.\n0.6-2.0s: the right foot lifts ~10 cm and rolls slightly outward so its silver claw faces up toward the camera; the left foot stays still.\nAUDIO: natural ambient sound of the place only. No voice. No background music, no soundtrack.\nAVOID: the sock coming out of the side of the shoe, the shoe twisting off the foot, empty shoes.\nSTYLE: Raw vertical 9:16 smartphone footage, filmed on an iPhone 14 rear camera by an ordinary person and posted to TikTok. Everything in the frame is in sharp focus, foreground and background equally sharp. Ordinary existing light of the location only. Slight phone compression, natural imperfect exposure, true-to-life colors.\nLOCK: Environment, lighting, clothing, props and the product design stay identical for the whole clip. Only the motion described in the timeline happens; nothing else moves or changes.\nNEGATIVES: no depth of field, no background blur, no bokeh, no cinematic look, no studio or professional lighting, no color grading, no film grain, no DSLR look, no wide-angle or fisheye distortion, no slow motion, no text, captions, logos-as-overlay or watermarks, no warping, no morphing, no extra or malformed fingers, no changes to the product's shape, colors, label or packaging, no extra people entering frame unless specified, no scene cuts.",
+  "audio": "Wan native ambient, no music, no voice",
+  "edit_notes": "2s body cutaway; hard cut in/out",
+  "status": "rejected by operator 2026-12-19 (legs look disabled, logos on inner side); remake attempts img 1721/1722/1730/1731 also dropped"
+ },
+ {
+  "file": "assets/body/white-variant/w08-ground-cam-path-sky-feet-together-wan3-topaz-1080p-2s.mp4",
+  "hub_clip": 478,
+  "role": "body",
+  "source": "generated",
+  "variant": "white",
+  "model": "wan3_0 480p 2s start+end frame, Topaz Proteus 1080x1920",
+  "duration": 2.07,
+  "resolution": "1080x1920",
+  "references": [
+   "img 1694 start frame",
+   "img 1702 end frame"
+  ],
+  "motion_source": "https://www.instagram.com/reel/Dg3JdoKsExq/ 10.46-11.92s",
+  "prompt": "CONTEXT: low ground shot on a path under a cloudy sky; the hand lets go of the trouser and the other foot steps in. Start frame = first frame, end frame = last frame.\nSUBJECT: one person's legs in loose dark grey trousers, a hand with a ring at the knee.\nSETTING: grey gravelly asphalt path, grass and bushes on the horizon, cloudy blue sky, exactly as in the frames.\nPRODUCT: our white canvas high-top sneakers exactly as in the frames: white canvas, silver baroque filigree, big silver Monster claw with thin black outline, black MONSTER wordmark, silver ENERGY, white laces, white toe cap, white sole with one thin black stripe. Crisp and stiff, never crumpled, real adult size.\nANATOMY: every shoe stays worn by its own foot, the leg goes into the ankle opening; no empty shoes, no extra legs or feet.\nCAMERA: phone lying on the ground looking up, camera completely static.\nTIMELINE (2.0 s):\n0.0-0.7s: the hand lets go of the trouser leg and leaves the frame upward; the hem drops onto the collar.\n0.7-2.0s: the second foot steps in and lands right behind the first, both shoes side by side.\nAUDIO: natural ambient sound of the place only. No voice. No background music, no soundtrack.\nAVOID: shoes sliding, the near shoe turning away, extra legs.\nSTYLE: Raw vertical 9:16 smartphone footage, filmed on an iPhone 14 rear camera by an ordinary person and posted to TikTok. Everything in the frame is in sharp focus, foreground and background equally sharp. Ordinary existing light of the location only. Slight phone compression, natural imperfect exposure, true-to-life colors.\nLOCK: Environment, lighting, clothing, props and the product design stay identical for the whole clip. Only the motion described in the timeline happens; nothing else moves or changes.\nNEGATIVES: no depth of field, no background blur, no bokeh, no cinematic look, no studio or professional lighting, no color grading, no film grain, no DSLR look, no wide-angle or fisheye distortion, no slow motion, no text, captions, logos-as-overlay or watermarks, no warping, no morphing, no extra or malformed fingers, no changes to the product's shape, colors, label or packaging, no extra people entering frame unless specified, no scene cuts.",
+  "audio": "Wan native ambient, no music, no voice",
+  "edit_notes": "2s body cutaway; hard cut in/out"
+ },
+ {
+  "file": "assets/body/white-variant/w09-walking-closeup-heel-lifts-wan3-topaz-1080p-2s.mp4",
+  "hub_clip": 485,
+  "role": "body",
+  "source": "generated",
+  "variant": "white",
+  "model": "wan3_0 480p 2s start+end frame, Topaz Proteus 1080x1920",
+  "duration": 2.07,
+  "resolution": "1080x1920",
+  "references": [
+   "img 1698 start frame",
+   "img 1703 end frame"
+  ],
+  "motion_source": "https://www.instagram.com/reel/Dg3JdoKsExq/ 11.92-13.46s",
+  "prompt": "REDO (first take rejected: pose jumped back at 0.6s). See Hub clip 485 for the exact redo prompt (single smooth heel rise, 'never going back to the start pose').",
+  "audio": "Wan native ambient, no music, no voice",
+  "edit_notes": "2s body cutaway; hard cut in/out"
+ },
+ {
+  "file": "assets/body/white-variant/white-monster-body-sequence-box-unboxing-skatepark-on-feet-7-clips-1080p-15s.mp4",
+  "hub_clip": 489,
+  "role": "body",
+  "source": "generated (joined)",
+  "variant": "white",
+  "duration": 15.4,
+  "resolution": "1080x1920",
+  "references": [
+   "clip 480",
+   "clip 481",
+   "clip 482",
+   "clip 483",
+   "clip 484",
+   "clip 478",
+   "clip 485"
+  ],
+  "shots": [
+   "0.0-2.1s lid opens on skatepark ledge (night)",
+   "2.1-4.1s night feet black jeans heel rock",
+   "4.1-6.2s dusk feet white socks",
+   "6.2-8.3s POV lap box lid off, shoe inside",
+   "8.3-11.3s shoe lifted to camera",
+   "11.3-13.4s ground cam path+sky, feet together",
+   "13.4-15.4s walking close-up heel lifts"
+  ],
+  "audio": "Wan native ambient, no music",
+  "edit_notes": "Full white-variant body; add a hook in front. Hard cuts only."
+ },
+ {
+  "file": "inspiration/monstaclava-white-can-store-hook-trimmed-operator.mp4",
+  "frames": ".frames/monstaclava-white-can-store-hook-trimmed-operator--every-0.5s.jpg",
+  "role": "inspiration",
+  "source": "competitor (operator trim of monstaclava reel 0-5.8s)",
+  "account": "monstaclava",
+  "url": "https://www.instagram.com/reel/Dd7uopwsQga/",
+  "duration": 5.83,
+  "resolution": "720x1280",
+  "captions": [
+   {
+    "text": "Did I Just Hit The Jackpot?!",
+    "time": "0.0-5.8s",
+    "pos": "top, white small sans"
+   }
+  ],
+  "audio": "VO: 'Here's the Monster Energy. Wait, what is that? Wait, is this thing real? This is awesome.' (0-5.8s), store ambience",
+  "shots": [
+   "0-2.7s POV walk aisle, tattooed finger points at giant white can bottom shelf",
+   "2.7-3.2s close on can, hand reaches",
+   "3.5-4.5s grabs can off shelf top-down",
+   "4.5-5.8s holds can to camera walking aisle, MONSTACLAVA on side"
+  ],
+  "edit_notes": "Used as video reference for clip 488 (and caption-only remake job e23d2607)."
+ },
+ {
+  "file": "assets/hooks/white-monster-can-store-hook-can-text-white-monster-no-caption-original-audio-wan3-480p-6s.mp4",
+  "frames": ".frames/white-monster-can-store-hook-can-text-white-monster-no-caption-wan3-480p-6s--every-0.5s.jpg",
+  "role": "hook",
+  "hub_clip": 488,
+  "video_id": 503,
+  "source": "generated",
+  "model": "wan3_0 480p 6s, video_references, generate_audio off; original reel audio muxed back",
+  "job_id": "f48fdb5e-475d-4511-9a2e-8ba0ca223262",
+  "credits": 9,
+  "references": [
+   "inspiration/monstaclava-white-can-store-hook-trimmed-operator.mp4 (video_reference)"
+  ],
+  "prompt": "see Hub clip 488",
+  "duration": 6.0,
+  "resolution": "480x854",
+  "captions": "none (removed)",
+  "audio": "original reel VO, exact",
+  "product_look": "giant white Monster can, side text reads 'WHITE MNSTER' (O missing)",
+  "edit_notes": "Motion/timing match the reel 1:1, caption gone. Defect: side text misspelled WHITE MNSTER, visible 4.5-6.0s. REJECTED: misunderstood request (operator wanted clip 470 white), credits re-logged rejected."
+ },
+ {
+  "file": "assets/hooks/white-monster-can-store-hook-no-caption-exact-copy-original-audio-wan3-topaz-1080p-6s.mp4",
+  "frames": ".frames/white-monster-can-store-hook-no-caption-exact-copy-wan3-480p-6s--every-0.5s.jpg",
+  "role": "hook",
+  "hub_clip": 490,
+  "video_id": 503,
+  "source": "generated",
+  "model": "wan3_0 480p 6s, video_references, generate_audio off; original reel audio muxed back",
+  "job_id": "e23d2607-d2a7-48c8-9c39-51c93cd412b1",
+  "credits": 9,
+  "references": [
+   "inspiration/monstaclava-white-can-store-hook-trimmed-operator.mp4 (video_reference)"
+  ],
+  "prompt": "see Hub clip 490",
+  "duration": 6.0,
+  "resolution": "1080x1920 (raw 480x854)",
+  "captions": "none (removed)",
+  "audio": "original reel VO, exact",
+  "product_look": "giant white Monster can, side text MONSTACLAVA (unchanged from reel)",
+  "edit_notes": "1:1 copy of operator trim, caption gone, no visible defects in 0.5s grid. Topaz Proteus 1080p, audio byte-identical to operator's reel trim. Used in #514 (490 -> 491 -> 489).",
+  "upscaled": "Topaz prob-4 → 1080x1920, replaced in Hub 2026-12-19"
+ },
+ {
+  "file": "assets/hooks/giant-white-monster-can-white-smoke-white-shoe-reveal-wan3-topaz-1080p-5s.mp4",
+  "frames": ".frames/giant-white-monster-can-white-smoke-white-shoe-reveal-wan3-480p-5s--every-0.25s.jpg",
+  "role": "hook",
+  "hub_clip": 491,
+  "video_id": 503,
+  "variant": "white",
+  "source": "generated",
+  "model": "wan3_0 480p 5s, start_image + end_image, audio on; Topaz Proteus -> 1080x1920",
+  "job_id": "8dcfe1b1-746e-4af3-88dd-0aefd6c80809",
+  "credits": 3.75,
+  "references": [
+   "img 1732 start_image (470w-start-giant-white-monster-can-pov-tattooed-hand-on-lid-v1.png, copy of monstaclava 4.75s without caption)",
+   "img 1733 end_image (470w-end-giant-white-can-white-smoke-hand-lifts-white-monster-shoe-v2.png)"
+  ],
+  "prompt": "see Hub clip 491",
+  "copies": "clip 470 (green) motion, white edition; follows clip 490 (real reel store hook)",
+  "duration": 5.06,
+  "resolution": "1080x1920 (raw 480x854)",
+  "captions": "none",
+  "audio": "lid pop + fog whoosh + store ambience, no voice, no music (-21.8 dB mean)",
+  "people": "POV tattooed hands (match monstaclava reel), black pants",
+  "product_look": "giant white can, silver claw; white box; white Monster high-top lifted by collar",
+  "shots": [
+   "0.0-1.0s tattooed hand on pull tab, lifts lid",
+   "1.0-2.25s lid off, white fog bursts up, huge clouds",
+   "2.25-3.25s fog rolls over rim, box + shoe appear",
+   "3.25-5.06s hand lifts one white shoe by collar above rim, fog flowing"
+  ],
+  "edit_notes": "Fixes vs green 470: fingers hooked inside collar (no fingernail issue), much more white smoke. Can shape shifts slightly (squat shoulder 1.25-2s -> straight bucket at end, from end frame); mostly hidden by fog. Hard cut from clip 490 end (can held up in aisle) into this."
+ },
+ {
+  "file": "assets/hooks/white-redbull-can-kick-at-camera-sidewalk-dusk-4s.mp4",
+  "frames": ".frames/white-redbull-can-kick-at-camera-sidewalk-dusk-4s--every-0.25s.jpg",
+  "role": "hook",
+  "hub_clip": 558,
+  "variant": "white",
+  "source": "generated",
+  "model": "wan3_0 480p 4s, start_image only, audio on; Topaz Proteus -> 1080x1920",
+  "job_id": "407b3138-357a-4a2f-89cf-6c26d7a1aa49",
+  "credits": 3,
+  "references": [
+   "img 1917 start_image (redbull-kick-sidewalk-front-low-start-v3.png, Codex, shoe ref Details photo 3)"
+  ],
+  "prompt": "see Hub clip 558",
+  "duration": 4.0,
+  "resolution": "1080x1920 (raw 480x854)",
+  "captions": "none",
+  "setting": "city sidewalk at dusk, shopfronts + street lamps",
+  "camera": "phone lying on the ground, static, low angle facing the man",
+  "audio": "street ambience + can kick clank, no voice, no music (-22.5 dB mean)",
+  "people": "man knee-down, black jeans",
+  "product_look": "white Monster high-tops (silver claw, filigree), Red Bull 250 ml can",
+  "shots": [
+   "0.0-1.25s stands behind the Red Bull can, feet parallel",
+   "1.25-1.75s steps in with left foot, right foot swings",
+   "1.75-2.25s toe hits the can, can flies up spraying",
+   "2.25-3.0s can tumbles toward the lens, white sole fills frame",
+   "3.0-4.0s foot lands, stands still, both shoes facing camera"
+  ],
+  "edit_notes": "Cut at ~3.0s (last second static). Shoe design softer during the kick, clear again at the end. Operator: can moves before it's hit -> redo = clip 559."
+ },
+ {
+  "file": "assets/hooks/white-redbull-can-stomp-grind-kick-sidewalk-dusk-3s.mp4",
+  "frames": ".frames/white-redbull-can-stomp-grind-kick-sidewalk-dusk-3s--every-0.17s.jpg",
+  "role": "hook",
+  "hub_clip": 559,
+  "variant": "white",
+  "source": "generated",
+  "model": "wan3_0 480p 3s, start_image only, audio on; Topaz Proteus -> 1080x1920",
+  "job_id": "73fc41e7-7306-4c33-bdaf-40be9f332722",
+  "credits": 2.25,
+  "references": [
+   "img 1917 start_image"
+  ],
+  "prompt": "see Hub clip 559",
+  "duration": 3.0,
+  "resolution": "1080x1920 (raw 480x854)",
+  "captions": "none",
+  "setting": "city sidewalk at dusk",
+  "camera": "phone on the ground, static, facing the man",
+  "audio": "crunch + splash + scrape, street ambience, no voice/music (-20.5 dB mean)",
+  "people": "man knee-down, black jeans",
+  "product_look": "white Monster high-tops; Red Bull 250 ml can",
+  "shots": [
+   "0.0-0.8s right foot lifts high above the can (can still)",
+   "0.8-1.2s stomp, can crushes, drink bursts",
+   "1.2-2.0s grind on the flattened can, puddle",
+   "2.0-2.5s toe flicks crushed can at the lens",
+   "2.5-3.0s stands, both shoes facing camera"
+  ],
+  "edit_notes": "Can stays still until contact (fix vs 558). Flaw: drink is bright RED like blood (real Red Bull is amber/yellow)."
+ },
+ {
+  "file": "assets/hooks/white-redbull-domino-cans-monster-survives-garage-4s.mp4",
+  "frames": ".frames/white-redbull-domino-cans-monster-survives-garage-4s--every-0.25s.jpg",
+  "role": "hook",
+  "hub_clip": 568,
+  "variant": "white",
+  "source": "generated",
+  "model": "wan3_0 480p 4s, start_image only, audio on; Topaz Proteus -> 1080x1920",
+  "job_id": "eac2775d-48c1-4f2b-8361-b63701935139",
+  "credits": 3,
+  "references": [
+   "img 1933 start_image (redbull-domino-garage-low-diagonal-monster-front-start-v1.png, Codex, shoe ref Details photo 3)"
+  ],
+  "prompt": "see Hub clip 568",
+  "duration": 4.0,
+  "resolution": "1080x1920 (raw 480x854)",
+  "captions": "none",
+  "setting": "empty underground parking garage, fluorescent light",
+  "camera": "phone on the floor, static, low diagonal along the can line",
+  "audio": "rhythmic can clinks + garage echo, no voice/music (-22.5 dB mean)",
+  "people": "man's leg in the background, black jeans",
+  "product_look": "white Monster high-top far right; White Monster Ultra 500 ml can foreground; ~14 Red Bull 250 ml cans",
+  "shots": [
+   "0.0-0.75s still line, shoe by the far can",
+   "0.75s toe taps the far can",
+   "1.0-2.75s cans fall one by one toward the camera",
+   "2.75-4.0s all Red Bulls down, White Monster still standing"
+  ],
+  "edit_notes": "Cut ~3.0-3.25s (rest static). Cans only move when hit; Monster can never moves. Shoe small in the background -> follow with a shoe close-up body clip."
+ },
+ {
+  "file": "assets/hooks/white-redbull-domino-zoom-monster-white-smoke-garage-5s.mp4",
+  "frames": ".frames/white-redbull-domino-zoom-monster-white-smoke-garage-5s--every-0.25s.jpg",
+  "role": "hook",
+  "hub_clip": 569,
+  "variant": "white",
+  "source": "generated",
+  "model": "wan3_0 480p 5s, start_image only, audio on; Topaz Proteus -> 1080x1920",
+  "job_id": "1708200a-f13c-49eb-8a0f-2932603602fa",
+  "credits": 3.75,
+  "references": [
+   "img 1933 start_image"
+  ],
+  "prompt": "see Hub clip 569",
+  "duration": 5.0,
+  "resolution": "1080x1920 (raw 480x854)",
+  "captions": "none",
+  "setting": "empty underground parking garage",
+  "camera": "phone on the floor; asked zoom-in but camera pulls BACK/rises 2.0-3.0s",
+  "audio": "can clinks, smoke hiss, garage echo, no voice/music (-24.4 dB mean)",
+  "people": "man's leg in background",
+  "product_look": "White Monster Ultra can, Red Bull cans, white Monster high-top far right",
+  "shots": [
+   "0.0-0.75s still line",
+   "0.75-2.5s domino fall toward camera",
+   "2.0-3.0s camera drifts back (can smaller)",
+   "3.25-3.75s smoke puffs from can top",
+   "3.75-5.0s huge white smoke cloud, can standing still"
+  ],
+  "edit_notes": "Smoke = good. Zoom came out as a zoom-OUT; do the push-in in the editor (scale keyframe) or regenerate. Follow with img 1952 smoke-shoe clip."
  }
 ]

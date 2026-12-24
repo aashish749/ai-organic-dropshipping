@@ -9,7 +9,7 @@ The operator gives: **product** + **audience** (and maybe the video idea / #numb
 The job: find viral Library videos with a similar audience/angle, copy their caption **structure**, swap in our product. Nothing fancy and nothing brand new.
 
 ## Data
-- `workflow/caption-library.json`: ~680 Library videos, sorted by views (only ~180 have views saved; the rest are still proven picks). Each one has `captions` (exact on-screen text + timing + position), `hook_template` (e.g. `[Thing] in [old year]... Vs... [Thing] in [future year]`), `hook_type`, `niches`, `audience`, `angles`, `post_caption`, `what_happens`, `link`.
+- `prompts/caption-library.json`: ~680 Library videos, sorted by views (only ~180 have views saved; the rest are still proven picks). Each one has `captions` (exact on-screen text + timing + position), `hook_template` (e.g. `[Thing] in [old year]... Vs... [Thing] in [future year]`), `hook_type`, `niches`, `audience`, `angles`, `post_caption`, `what_happens`, `link`.
 - Out of date or missing? Rebuild: `python3 .claude/skills/hub-captions/build-caption-index.py`
 - Also check `products/<product>/library.json` → `on_screen_captions` of competitor reels for this exact product (best source when there are any).
 
@@ -17,7 +17,7 @@ The job: find viral Library videos with a similar audience/angle, copy their cap
 1. Filter the JSON with a short python snippet, not by reading the whole file: keep entries whose `audience` / `niches` / `angles` / `hook_type` match the product + audience. If the video idea is known, match `hook_type` too (contrast, wear-test, reaction, gift…). Take the top ~15 by views.
 2. Read their `captions` and pick the **3–5 strongest structures** (aim for different ones). Keep the caption's skeleton: line count, timing, where the text sits, emoji style, length, and wording pattern ("Every NEW MOM needs this", "POV: …", "X in 1960 vs X in 2026", "Comment WORD for the link").
 3. For each structure, write our version with only the nouns/audience/product swapped. Keep the timing (e.g. `0–4s`, `4–7s`) so it lines up with the clips.
-4. Follow `editing/capcut/caption-style-rules.md` (1–2 lines, short, TikTok look).
+4. Follow `agents/editor/caption-style.md` (1–2 lines, short, TikTok look).
 
 ## Output (in chat, no tables; the Hub chat shows raw pipes)
 For each option:

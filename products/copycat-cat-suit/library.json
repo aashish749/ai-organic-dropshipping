@@ -1,0 +1,30 @@
+[
+  {
+    "shortCode": "DhS6wq5RIck",
+    "ownerUsername": "meow.onesiee",
+    "timestamp": "2026-12-23T15:10:47Z",
+    "caption": "Comment “cat” if you want the link 😂🐾",
+    "musicInfo": "Original audio",
+    "videoPlayCount": 1601003,
+    "likesCount": 52116,
+    "commentsCount": 1078,
+    "videoDuration": 13.37,
+    "file": "inspiration/meow.onesiee-1601003-black-cat-suit-chases-real-cat-13s.mp4",
+    "frames": ".frames/meow.onesiee-1601003-black-cat-suit-chases-real-cat-13s--every-0.5s.jpg",
+    "role": "inspiration",
+    "source": "Instagram original with audio via logged-in Playwright media info (both Apify keys blocked by usage limits 2026-12-24)",
+    "account": "meow.onesiee (6 posts, 2,780 followers; bio link holdforeverco.com/products/copycat-cat-suit)",
+    "url": "https://www.instagram.com/reel/DhS6wq5RIck/",
+    "resolution": "720x1280",
+    "setting": "cosy Christmas living room (fireplace, tree), front door hallway, hallway with tree",
+    "people": "one adult in the suit; POV hands at the unboxing",
+    "camera": "POV lap shot, then static low-front shots, one extreme close-up of paws on the lens",
+    "captions": [["0–~10.5s", "Every cat mom NEEDS to see this... 👀😳"], ["~10.5–13.4s", "Comment “CHASE” if you want one! 🥰"]],
+    "audio": "Original audio, -16.9 dB mean, -2.5 dB peak; no speech (Whisper only 'Thank you.' = hallucination)",
+    "product_look": "full-body black plush cat suit: realistic cat head with big amber eyes and whiskers, plush jumpsuit, paw gloves with grey pads, paw feet, long tail; arrives folded in a clear poly bag",
+    "shots": ["0–3s POV opens clear bag on lap, real black cat beside", "3–6s person in suit stands by front door next to real black cat, tail sways", "6–8s paws pressed to lens, real cat looks up", "8–10.5s suit leans down nose-to-nose with cat", "10.5–13.4s suit crawls/chases cat down hallway toward Christmas tree"],
+    "edit_notes": "The 6–8s paw close-up and the 10.5s chase are the payoff. The visuals look AI-generated (store photos are Higgsfield files, store says photos are AI).",
+    "why_it_works": "Absurd 'twin with your cat' visual, cat-mom identity hook, real cat reacting, Christmas gift timing, comment-for-link CTA.",
+    "store": {"url": "https://www.holdforeverco.com/products/copycat-cat-suit", "price": "£54.00, 5 coats x S–XL, bundles 2/3 suits −10%, add-ons £4 each", "created": "2026-12-23", "shipping": "ships in 2–4 weeks + 7–15 days delivery", "note": "page states photos are AI-made and not the finished suit; all sales final = demand test, no confirmed stock"}
+  }
+]

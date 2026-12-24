@@ -13,7 +13,7 @@ timelines next time the video is opened; the Google Drive copy is overwritten in
 2. `organic-hub` → `clips_to_upscale` (optional `product`). Named clips only ("clip 57") → just those (`get_media` kind clip for the link).
    Nothing listed → say so and stop. If it says `size_not_read_yet`, mention it (sizes fill in a few seconds after upload).
 3. Work folder: `/tmp/hub-upscale/` (raw files are temporary; the Hub keeps the raw original itself).
-   For each clip, in parallel up to 3 at a time:
+   For each clip, ONE AT A TIME (3 parallel Topaz runs crash with "ANE inference operation failed"; downloads/uploads can run in parallel):
    - Download: `curl -sSL -o "/tmp/hub-upscale/clip-<N>-raw.mp4" "<url>"`.
    - Upscale with Topaz (vertical → 1080x1920; landscape → w=1920:h=1080):
      ```

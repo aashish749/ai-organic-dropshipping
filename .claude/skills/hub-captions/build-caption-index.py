@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""Build workflow/caption-library.json: every Library video's on-screen captions + who it's for + views.
+"""Build prompts/caption-library.json: every Library video's on-screen captions + who it's for + views.
 Source: ~/Developer/organic-hub/data (analysis/*.json, hub/list.json, sources.json). Re-run after new videos get analysed."""
 import json, glob, os
 HUB = os.path.expanduser("~/Developer/organic-hub/data")
-OUT = os.path.join(os.path.dirname(__file__), "../../../workflow/caption-library.json")
+OUT = os.path.join(os.path.dirname(__file__), "../../../prompts/caption-library.json")
 
 meta = {}
 for row in json.load(open(f"{HUB}/hub/list.json")):

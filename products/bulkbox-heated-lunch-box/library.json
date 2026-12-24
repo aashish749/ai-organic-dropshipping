@@ -1,0 +1,68 @@
+{
+  "videos": [
+    {
+      "file": "inspiration/bulkbox.us-767k-gym-bro-steaming-heated-lunch-box-19s.mp4",
+      "frames": ".frames/bulkbox.us-767k-gym-bro-steaming-heated-lunch-box-19s--every-0.5s.jpg",
+      "role": "inspiration",
+      "source": "instagram",
+      "account": "bulkbox.us",
+      "url": "https://www.instagram.com/reel/Dg-zRO3xyXZ/",
+      "plays": 767311,
+      "likes": 16872,
+      "comments": 671,
+      "posted": "2026-12-15T19:42:11.000Z",
+      "post_caption": "Type \"BULK\" if you need this 💪 #gymbro #fitness",
+      "music": "Original audio (bulkbox.us)",
+      "duration": 19.4,
+      "resolution": "720x1280",
+      "setting": "0-7s bodybuilding show backstage (folding chairs, pumping athletes); 7.5-19s bright home kitchen, white quartz counter",
+      "people": "two pro-level bodybuilders backstage (one in black hoodie with cold plain chicken+rice, one in grey hoodie with heated box); kitchen: muscular tattooed man in grey tank",
+      "camera": "handheld iPhone, static medium on the two men; close-ups of the box on the counter",
+      "on_screen_captions": [
+        {
+          "text": "DO NOT let a gym bro see this 😎💪",
+          "start": 0,
+          "end": 19.4
+        }
+      ],
+      "audio": "speech 'Bro, where'd you get this?' (black-hoodie guy) + ambient; mean -17 dB",
+      "product_look": "grey/white cordless electric lunch box, rounded rectangle, removable stainless-steel tray, lid with red LED digital temperature readout in °F (132°F→149°F) + touch button, two grey side latch clips, small feet; lid lifts off with visible steam",
+      "shots": [
+        {
+          "t": "0-2.5",
+          "what": "black-hoodie bodybuilder eats cold chicken+rice from plastic tray"
+        },
+        {
+          "t": "2.5-4.5",
+          "what": "grey-hoodie guy sits next to him with the grey box, opens lid"
+        },
+        {
+          "t": "4.5-7.5",
+          "what": "steam cloud rises, black-hoodie guy stares jealous ('Bro, where'd you get this?')"
+        },
+        {
+          "t": "7.5-10",
+          "what": "kitchen: rice, chicken, green beans placed into steel tray with tongs"
+        },
+        {
+          "t": "10-12.5",
+          "what": "tray goes into box, lid clipped shut"
+        },
+        {
+          "t": "12.5-15.5",
+          "what": "close-up finger taps display, temp climbs 132°F→149°F"
+        },
+        {
+          "t": "15.5-17",
+          "what": "man opens lid, steam rises"
+        },
+        {
+          "t": "17-19.4",
+          "what": "eats a forkful of hot chicken"
+        }
+      ],
+      "edit_notes": "Hook = jealousy contrast cold vs steaming meal in a bodybuilder setting; steam reveal is the money shot; temp readout close-up proves it heats.",
+      "why_it_works": "Status-loaded setting (backstage bodybuilding show) + relatable meal-prep pain (cold chicken & rice) + visual steam payoff in 5s; caption invites tagging gym friends; CTA 'Type BULK' drives comments (671)."
+    }
+  ]
+}
