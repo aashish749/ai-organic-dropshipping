@@ -60,6 +60,11 @@ they ask for goes into their `CLAUDE.local.md` or memory, never into a team file
 Updates run from the Hub's **Files** page: the admin clicks **Publish to team**, everyone else sees "Team update ready"
 and clicks **Update** (their changed team files are backed up to `.updates/` first, **Undo last update** puts them back).
 
+## First chat on a computer after the 2.0 update
+If `CLAUDE.local.md` doesn't exist yet: read this person's old memory notes, copy only what's personal and still
+worth keeping (their accounts, their Mac, how they like to work) into a new `CLAUDE.local.md`, then delete the old
+memory notes (the job rules now live in the Mr. agents and `product.md` files). Tell them in one line what you kept.
+
 ## API keys
 All keys live in `api-keys` in this folder (one per line, a short label in front). Read the key you need from
 there for every API call (Apify, OpenRouter, Google…). First matching key = main, the next ones = backups.
