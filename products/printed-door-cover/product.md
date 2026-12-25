@@ -50,9 +50,23 @@ Hub product id: no information yet. Competitor reels + clips: `library.json`, `i
 
 ### Store (Door Cover USA, since 2026-12-21)
 - Same Shopify store as the old Holy Glow: permanent domain 3gs2-9eeiup-8n.myshopify.com (use for CLI auth), admin
-  admin.shopify.com/store/trybible-light, theme gid 191300829333. Primary still tryholyglow.store; doorcoverusa.shop bought on
-  Spaceship (A @ 23.227.38.65, CNAME www shops.myshopify.com), added as redirect, not primary yet. Email try.holyglow@gmail.com.
-- Product `pixel-block-door-cover` (Product/15665453498517), Style "Birch Door", $35 / compare $45, same numbers in EUR + UK/CA/AU.
+  admin.shopify.com/store/trybible-light, theme gid 191300829333. Primary domain is now doorcoverusa.shop (storefront URLs
+  resolve there, checked 2026-12-25); bought on Spaceship (A @ 23.227.38.65, CNAME www shops.myshopify.com). Email try.holyglow@gmail.com.
+- Product `pixel-block-door-cover` (Product/15665453498517), Styles Birch / Iron / Cherry / Copper Door, now $24.90 / compare $45
+  (was $35), same numbers in EUR + UK/CA/AU. Uses the default product.json template.
+- Markets: Europe Market/67620372629 (catalog 148995702933, PriceList/31393284245 EUR); "UK, Canada & Australia" Market/67621716117
+  (catalog 149015986325, PriceList/31393317013 USD); US = base. Both market catalogs auto-publish.
+- Product 2 (separate, added 2026-12-25): `red-devil-legend-door-cover` (Product/15679412535445, variant 69296227483797), title
+  "Red Devil Legend Door Cover", one Style "Red Devil Legend", $24.90 / compare $45 in USD + EUR + UK/CA/AU price lists, ACTIVE on
+  Online Store, Shop, POS + both market catalogs. Own template `product.red-devil-legend.json` (templateSuffix red-devil-legend), made by
+  `store/tools/build_red_devil_template.py` from the live product.json (only benefits, ticker, default_version, story1 image, guarantee
+  image change). Created by `store/tools/create_red_devil.py`, translations `store/tools/translations_red_devil.py` (register with
+  translations_core translations_door translations_red_devil). Images Codex: Hub img 2388 (main), 2389, 2390 (boy opening door, also the
+  guarantee image); story1 uses 2389 instead of the Minecraft install video. Trademark-free: no club/player names in title, handle, copy,
+  SEO or alt text, and the print has no crest, sponsor, number or face. Not in the "Home page" collection (Minecraft is), not in menus.
+  Source: Revdoor FB reel 4454683961511343 (real CR7/club print, NOT usable as is).
+  Template translations registered 2026-12-25 (audit: only the invisible `gifts_version: none`, same as product.json). Browser
+  check passed at 390 + 1440 px: add to cart USD $24.90, /de?country=DE €24,90, GB $24.90, not sold out.
   Brand Door Cover USA (earlier Puertazo / The Door USA, gone), brown wordmark + open-door icon, birch/brown palette.
 - Reviews hidden (review_count forced 0 in hg-product; hg_review metaobjects are still the Bible reviews). Images Hub img 2036, 2038,
   2039, 2037, 2041; guarantee image door-cover-kid-opening-door.png. Translations: `translations_door.py`,
