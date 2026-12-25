@@ -65,7 +65,10 @@ Hub product id: no information yet. Competitor reels + clips: `library.json`, `i
   Revdoor reel frames, print matched to img 2391: door-open 2392, pulling-on 2393, stretching-down 2394, handle-closeup 2395
   (assets/images/store/hq/, swap_red_devil_media.py). Guarantee = door-open, story1 = pulling-on. Operator wants the competitor's
   real look, NOT invented AI scenes. Old Codex images (Hub 2388-2390) in assets/images/store/old/. Trademark-free: no club/player names in title, handle, copy,
-  SEO or alt text, and the print has no crest, sponsor, number or face. Not in the "Home page" collection (Minecraft is), not in menus.
+  SEO or alt text, and the print has no crest, sponsor, number or face. HOME PAGE = Red Devil since 2026-12-25: templates/index.json is built by `store/tools/build_home_red_devil.py` (copy of
+  product.red-devil-legend.json + buy box product = red-devil-legend-door-cover, Minecraft "Shop all designs" grid removed). Main menu
+  "Door Cover" (MenuItem/661892300949) now links the Red Devil product. Minecraft product stays live at /products/pixel-block-door-cover
+  (default product.json) but is no longer linked from home or the menu. Still in the "Home page" collection (not shown anywhere).
   Source: Revdoor FB reel 4454683961511343 (real CR7/club print, NOT usable as is).
   Template translations registered 2026-12-25 (audit: only the invisible `gifts_version: none`, same as product.json). Browser
   check passed at 390 + 1440 px: add to cart USD $24.90, /de?country=DE €24,90, GB $24.90, not sold out.

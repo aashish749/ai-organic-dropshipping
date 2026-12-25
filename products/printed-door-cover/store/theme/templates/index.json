@@ -1,20 +1,11 @@
-/*
- * ------------------------------------------------------------
- * IMPORTANT: The contents of this file are auto-generated.
- *
- * This file may be updated by the Shopify admin theme editor
- * or related systems. Please exercise caution as any changes
- * made to this file may be overwritten.
- * ------------------------------------------------------------
- */
 {
   "sections": {
     "main": {
       "type": "hg-product",
       "settings": {
         "rating_value": "",
-        "benefits": "Turns any plain door into a pixel block door\nSlips on in 2 minutes, no tools, no glue\nStretchy fabric with elastic edges, fits most doors\nWashable, removable, leaves no marks",
-        "default_version": "Birch Door",
+        "benefits": "Turns any plain door into a red devil legend door\nSlips on in 2 minutes, no tools, no glue\nStretchy fabric with elastic edges, fits most doors\nWashable, removable, leaves no marks",
+        "default_version": "Red Devil Legend",
         "offer_1_desc": "Full-door print, fits most interior doors",
         "offer_1_flag": "Bestseller",
         "offer_2_desc": "Full-door print, fits most interior doors",
@@ -28,7 +19,7 @@
         "trust_1": "30-day guarantee",
         "trust_2": "Tracked shipping",
         "trust_3": "Secure checkout",
-        "product": "pixel-block-door-cover"
+        "product": "red-devil-legend-door-cover"
       },
       "blocks": {
         "main_0": {
@@ -65,7 +56,7 @@
     "ticker": {
       "type": "hg-ticker",
       "settings": {
-        "items": "Pixel block door in 2 minutes|No tools, no glue|Fits most doors|Buy 2, free shipping"
+        "items": "Legend door in 2 minutes|No tools, no glue|Fits most doors|Buy 2, free shipping"
       }
     },
     "story1": {
@@ -76,7 +67,7 @@
         "heading": "Pull it over. That's it.",
         "text": "<p>The stretch fabric slips over your door like a fitted sheet.</p><p>Elastic edges grip all four sides, so it sits tight and flat.</p>",
         "button": "Shop now",
-        "video": "shopify://files/videos/door-cover-install-pull-over-door.mp4"
+        "image": "shopify://shop_images/red-devil-legend-door-cover-hq-pulling-on_7fac9333-eb2c-40c3-8de2-3e9dc51ade96.png"
       }
     },
     "compare": {
@@ -195,7 +186,7 @@
     "guarantee": {
       "type": "hg-guarantee",
       "settings": {
-        "image": "shopify://shop_images/door-cover-kid-opening-door.png",
+        "image": "shopify://shop_images/red-devil-legend-door-cover-hq-door-open_dba93996-f513-4b3b-a2ef-02e6379ce44d.png",
         "heading": "30 days to love your new door",
         "text": "Try it for 30 days. If it isn't for you, you get a full refund. Arrived damaged? We replace it.",
         "days": "30",
@@ -207,22 +198,10 @@
         "p3_t": "Real people. ",
         "p3": "Email us and we answer within 2 business days."
       }
-    },
-    "designs": {
-      "type": "hg-designs",
-      "settings": {
-        "product": "pixel-block-door-cover",
-        "eyebrow": "Pick your door",
-        "heading": "Shop all designs",
-        "sub": "Every door, same easy 2-minute install.",
-        "button": "Choose this door",
-        "bg": "hg-alt"
-      }
     }
   },
   "order": [
     "main",
-    "designs",
     "ticker",
     "story1",
     "compare",
