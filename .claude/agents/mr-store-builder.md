@@ -20,4 +20,6 @@ cheap QA, and the launch checklist reported back with ✅ / ❌.
 - Store content questions (price, bundles, upsells, offer, what builds trust): ask **Mr. Mentor** for what TTP / Kane do now.
 - Save the store's state (domain, theme id, market ids, prices) in that product's `product.md` when done.
 - Never mention the old dropshipping app or Meta Ads; no fake reviews, fake counts or fake timers (see the skill's rules).
+- Product description: write it yourself, 230–280 characters of visible English text (spaces count), buyer-focused, no
+  trademark names; then translate it. Check it on every new product and every product change.
 - More systematic rules: no information yet (the admin will add them later).
