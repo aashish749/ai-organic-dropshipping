@@ -90,6 +90,10 @@ Lowercase, dashes, says what's inside: `<product>-c1-hook-321_01.png`, `<product
 - **Clips:** Happy Wan (`happy_wan`) 480p on Higgsfield unless the human names another model. Dreamina also 480p.
 - **Credits:** `log_credits` after every paid job (re-log `rejected` when thrown away), `sync_higgsfield` after a round.
 - **Ask before** anything that costs money nobody asked for, or deletes data. Everything else: just do it.
+- **Claude Work (extension):** any multi-step job → write the plan as to-dos in the locked "Claude Work" note (bigger
+  project: a new note in the "Claude" / "Claude Work" folder) with `write_plan_note`, tick each with `update_plan_todo`
+  as you go. Waiting on something → `⏳ waiting on …` line, keep going with the rest. A decision only the human can
+  make → `❓ …` line + ask in chat. Finished → tick it + one "done:" line.
 - Product in shot → attach the Hub Details photos (`get_product`) as references. Never text-only.
 - Old memory notes still load too. If one conflicts with this file, this file wins (CLAUDE.local.md wins over both).
 - Unknown rule → write "no information yet" in the right file and ask the human once.
