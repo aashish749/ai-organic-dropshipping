@@ -1,11 +1,11 @@
 {{ 'hg.css' | asset_url | stylesheet_tag }}
-<section class="hg hg-hero">
+<section class="hg hg-hero {{ section.settings.size }}">
   <div class="hg-hero__grid">
     <div class="hg-hero__text">
       {%- if section.settings.eyebrow != blank -%}<span class="hg-eyebrow">{{ section.settings.eyebrow }}</span>{%- endif -%}
       <h1>{{ section.settings.heading }}</h1>
       <p class="hg-hero__sub">{{ section.settings.sub }}</p>
-      <a href="{{ section.settings.link | default: '/products/bible-reading-light' }}" class="button button--primary">{{ section.settings.button }}</a>
+      <a href="{{ section.settings.link | default: routes.all_products_collection_url }}" class="button button--primary">{{ section.settings.button }}</a>
       {%- if section.settings.proof != blank -%}<p class="hg-hero__proof">{{ section.settings.proof }}</p>{%- endif -%}
     </div>
     <div class="hg-hero__img">{%- if section.settings.image != blank -%}{{ section.settings.image | image_url: width: 1000 | image_tag: loading: 'eager', fetchpriority: 'high', sizes: '(min-width: 900px) 560px, 100vw', widths: '450, 700, 1000' }}{%- endif -%}</div>
@@ -19,6 +19,7 @@
   { "type": "text", "id": "button", "label": "Button", "default": "Shop now" },
   { "type": "url", "id": "link", "label": "Button link" },
   { "type": "text", "id": "proof", "label": "Line under button", "default": "30-day money-back guarantee" },
-  { "type": "image_picker", "id": "image", "label": "Image" } ],
+  { "type": "image_picker", "id": "image", "label": "Image" },
+  { "type": "select", "id": "size", "label": "Size", "default": "", "options": [ { "value": "", "label": "Tall" }, { "value": "hg-hero--short", "label": "Short banner" } ] } ],
   "presets": [{ "name": "HG hero" }] }
 {% endschema %}

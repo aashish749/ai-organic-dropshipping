@@ -226,6 +226,10 @@ body { background: var(--hg-bg); color: var(--hg-ink); }
 .hg-hero__img img { width: 100%; height: 100%; object-fit: cover; display: block; }
 .hg-hero__proof { margin-top: 14px; font-size: 1.4rem; color: var(--hg-muted); }
 @media (max-width: 899px) { .hg-hero__img { order: -1; border-radius: 0; aspect-ratio: 1 / 1; } }
+.hg-hero--short .hg-hero__grid { grid-template-columns: 1.1fr 1fr; padding: 40px 20px; gap: 48px; }
+.hg-hero--short .hg-hero__img { aspect-ratio: 16 / 10; }
+.hg-hero--short .hg-hero__img img { object-position: center 38%; }
+@media (max-width: 899px) { .hg-hero--short .hg-hero__grid { grid-template-columns: 1fr; padding: 0 0 26px; gap: 16px; } .hg-hero--short .hg-hero__img { aspect-ratio: 16 / 9; } .hg-hero--short .hg-hero__sub { margin: 8px 0 16px; } .hg-hero--short h1 { font-size: 2.8rem !important; } }
 
 /* theme overrides */
 .header-wrapper { background: var(--hg-bg) !important; }

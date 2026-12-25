@@ -65,10 +65,7 @@ Hub product id: no information yet. Competitor reels + clips: `library.json`, `i
   Revdoor reel frames, print matched to img 2391: door-open 2392, pulling-on 2393, stretching-down 2394, handle-closeup 2395
   (assets/images/store/hq/, swap_red_devil_media.py). Guarantee = door-open, story1 = pulling-on. Operator wants the competitor's
   real look, NOT invented AI scenes. Old Codex images (Hub 2388-2390) in assets/images/store/old/. Trademark-free: no club/player names in title, handle, copy,
-  SEO or alt text, and the print has no crest, sponsor, number or face. HOME PAGE = Red Devil since 2026-12-25: templates/index.json is built by `store/tools/build_home_red_devil.py` (copy of
-  product.red-devil-legend.json + buy box product = red-devil-legend-door-cover, Minecraft "Shop all designs" grid removed). Main menu
-  "Door Cover" (MenuItem/661892300949) now links the Red Devil product. Minecraft product stays live at /products/pixel-block-door-cover
-  (default product.json) but is no longer linked from home or the menu. Still in the "Home page" collection (not shown anywhere).
+  SEO or alt text, and the print has no crest, sponsor, number or face. HOME PAGE = catalog since 2026-12-25 (operator): templates/index.json built by `store/tools/build_home_catalog.py` = short hg-hero (new "Short banner" size option, Red Devil door-front image, "Turn any door into a legend") → theme featured-collection grid "Pick your door" of collection `all-products` (Collection/518361448597, smart rule price > 0 so every new product joins by itself, MANUAL order, Red Devil first; reorder with collectionReorderProducts; published on Online Store/Shop/POS, market catalogs can't hold collections) → ticker → guarantee card (Pixel Block kid photo). 4 cols desktop (centered), 2 mobile. Main menu: Home / "Shop all" (MenuItem/661892300949 → /collections/all-products) / Track / Contact. Home text translations `store/tools/translations_home.py`. Old Red Devil home: build_home_red_devil.py (not live). Both product pages unchanged.
   Source: Revdoor FB reel 4454683961511343 (real CR7/club print, NOT usable as is).
   Template translations registered 2026-12-25 (audit: only the invisible `gifts_version: none`, same as product.json). Browser
   check passed at 390 + 1440 px: add to cart USD $24.90, /de?country=DE €24,90, GB $24.90, not sold out.
