@@ -73,3 +73,7 @@ Hub product id: no information yet. Competitor reels + clips: `library.json`, `i
 - Reviews hidden (review_count forced 0 in hg-product; hg_review metaobjects are still the Bible reviews). Images Hub img 2036, 2038,
   2039, 2037, 2041; guarantee image door-cover-kid-opening-door.png. Translations: `translations_door.py`,
   `translations_door_policies.py` (audit 0 gaps).
+- Product descriptions (2026-12-25, operator rule): every product description = 230-280 visible characters (with spaces, no tags), one
+  paragraph: what it is + 2-minute install, stretch fabric, no tools/glue, fits most doors, off without a mark. No club/trademark/Minecraft words.
+  Live text + de/fr/it/es in `store/tools/translations_descriptions.py`, push with `store/tools/update_descriptions.py` (Red Devil 276, Pixel Block 275).
+  The old long descriptions in create_red_devil.py / translations_door.py / translations_red_devil.py are out of date (don't re-push them).
