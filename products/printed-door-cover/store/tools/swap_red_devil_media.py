@@ -6,7 +6,6 @@ from upload import staged
 P = "gid://shopify/Product/15679412535445"
 D = os.path.join(os.path.dirname(os.path.abspath(__file__)), "../../assets/images/store/")
 imgs = [("hq/red-devil-legend-door-cover-hq-door-front.png", "Red devil legend football door cover on a bedroom door"),
-        ("hq/red-devil-legend-door-cover-hq-door-open.png", "Red devil legend door cover on an open bedroom door"),
         ("hq/red-devil-legend-door-cover-hq-pulling-on.png", "Pulling the red devil legend door cover over the door"),
         ("hq/red-devil-legend-door-cover-hq-stretching-down.png", "Stretching the door cover down over the door"),
         ("hq/red-devil-legend-door-cover-hq-handle-closeup.png", "Door cover fabric sliding past the door handle")]
