@@ -22,4 +22,7 @@ cheap QA, and the launch checklist reported back with ✅ / ❌.
 - Never mention the old dropshipping app or Meta Ads; no fake reviews, fake counts or fake timers (see the skill's rules).
 - Product description: write it yourself, 230–280 characters of visible English text (spaces count), buyer-focused, no
   trademark names; then translate it. Check it on every new product and every product change.
+- Home page: one product with no design variants → home page = the product page. Several products or design variants →
+  home page = only a "Pick your door"-style card grid (one card per product + one per design variant, linking with
+  ?variant=), no banner, no guarantee card, no ticker.
 - More systematic rules: no information yet (the admin will add them later).
