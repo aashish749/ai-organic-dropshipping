@@ -1,0 +1,80 @@
+{%- comment -%}
+  Home catalog: one card per product of the collection, then one card per real design variant (a variant with its own image).
+  Variants that share an image (Buy 1 / Buy 2 bundles) get no card. Variant card = variant image + name + price, links ?variant=<id>.
+  "image_overrides": handle:media-position pairs (comma separated) so a product card doesn't repeat its first variant's image.
+{%- endcomment -%}
+{{ 'hg.css' | asset_url | stylesheet_tag }}
+{%- assign coll = collections[section.settings.collection] -%}
+<section class="hg hg-section" id="hg-cat-{{ section.id }}">
+  <div class="hg-wrap">
+    <h2>{{ section.settings.heading }}</h2>
+    <div class="hg-cgrid">
+      {%- for p in coll.products limit: 50 -%}
+        {%- liquid
+          assign override = ''
+          assign pairs = section.settings.image_overrides | split: ','
+          for pair in pairs
+            assign kv = pair | strip | split: ':'
+            if kv[0] == p.handle
+              assign override = kv[1] | plus: 0
+            endif
+          endfor
+          assign pimg = p.featured_media
+          if override != ''
+            for m in p.media
+              if forloop.index == override
+                assign pimg = m
+              endif
+            endfor
+          endif
+          assign pv = p.selected_or_first_available_variant
+        -%}
+        <a class="hg-ccard" href="{{ p.url }}">
+          <span class="hg-ccard__img">{{ pimg | image_url: width: 900 | image_tag: loading: 'lazy', sizes: '(min-width: 1100px) 300px, (min-width: 750px) 33vw, 50vw', widths: '360, 540, 720, 900', alt: p.title }}</span>
+          <span class="hg-ccard__name">{{ p.title }}</span>
+          <span class="hg-ccard__price">{{ p.price | money }}{%- if pv.compare_at_price > pv.price -%} <s>{{ pv.compare_at_price | money }}</s>{%- endif -%}</span>
+        </a>
+        {%- if p.variants.size > 1 -%}
+          {%- assign seen = '' -%}
+          {%- for v in p.variants -%}
+            {%- if v.featured_media == blank -%}{%- continue -%}{%- endif -%}
+            {%- assign mid = v.featured_media.id | append: ';' | prepend: ';' -%}
+            {%- if seen contains mid -%}{%- continue -%}{%- endif -%}
+            {%- assign seen = seen | append: mid -%}
+            <a class="hg-ccard" href="{{ v.url }}">
+              <span class="hg-ccard__img">{{ v.featured_media | image_url: width: 900 | image_tag: loading: 'lazy', sizes: '(min-width: 1100px) 300px, (min-width: 750px) 33vw, 50vw', widths: '360, 540, 720, 900', alt: v.title }}</span>
+              <span class="hg-ccard__name">{{ v.title }}</span>
+              <span class="hg-ccard__sub">{{ p.title }}</span>
+              <span class="hg-ccard__price">{{ v.price | money }}{%- if v.compare_at_price > v.price -%} <s>{{ v.compare_at_price | money }}</s>{%- endif -%}</span>
+            </a>
+          {%- endfor -%}
+        {%- endif -%}
+      {%- endfor -%}
+    </div>
+  </div>
+</section>
+<style>
+#hg-cat-{{ section.id }} { padding-top: {{ section.settings.padding_top }}px; }
+#hg-cat-{{ section.id }} h2 { font-size: clamp(2.6rem, 3.6vw, 3.8rem); }
+#hg-cat-{{ section.id }} .hg-cgrid { display: grid; grid-template-columns: repeat({{ section.settings.columns_desktop }}, 1fr); gap: 32px 24px; margin-top: 32px; }
+@media (max-width: 1099px) { #hg-cat-{{ section.id }} .hg-cgrid { grid-template-columns: repeat(3, 1fr); } }
+@media (max-width: 749px) { #hg-cat-{{ section.id }} .hg-cgrid { grid-template-columns: repeat(2, 1fr); gap: 22px 12px; margin-top: 22px; } }
+#hg-cat-{{ section.id }} .hg-ccard { display: flex; flex-direction: column; text-decoration: none; color: var(--hg-ink); }
+#hg-cat-{{ section.id }} .hg-ccard__img { display: block; aspect-ratio: 3 / 4; overflow: hidden; border-radius: var(--hg-radius, 12px); background: var(--hg-paper); margin-bottom: 12px; }
+#hg-cat-{{ section.id }} .hg-ccard__img img { width: 100%; height: 100%; object-fit: cover; object-position: center 40%; transition: transform .35s ease; }
+#hg-cat-{{ section.id }} .hg-ccard:hover .hg-ccard__img img { transform: scale(1.03); }
+#hg-cat-{{ section.id }} .hg-ccard__name { font-family: var(--hg-head); font-weight: 700; font-size: 1.8rem; line-height: 1.25; }
+#hg-cat-{{ section.id }} .hg-ccard__sub { color: var(--hg-muted); font-size: 1.4rem; margin-top: 2px; }
+#hg-cat-{{ section.id }} .hg-ccard__price { font-size: 1.6rem; font-weight: 600; margin-top: 6px; }
+#hg-cat-{{ section.id }} .hg-ccard__price s { color: var(--hg-muted); font-weight: 400; margin-left: 6px; font-size: 1.4rem; }
+@media (max-width: 749px) { #hg-cat-{{ section.id }} .hg-ccard__name { font-size: 1.5rem; } #hg-cat-{{ section.id }} .hg-ccard__sub { font-size: 1.25rem; } #hg-cat-{{ section.id }} .hg-ccard__price { font-size: 1.45rem; } #hg-cat-{{ section.id }} .hg-ccard__img { margin-bottom: 9px; } }
+</style>
+{% schema %}
+{ "name": "HG catalog cards", "settings": [
+  { "type": "text", "id": "heading", "label": "Heading", "default": "Pick your door" },
+  { "type": "collection", "id": "collection", "label": "Collection" },
+  { "type": "select", "id": "columns_desktop", "label": "Columns on desktop", "default": "3", "options": [ { "value": "3", "label": "3" }, { "value": "4", "label": "4" } ] },
+  { "type": "text", "id": "image_overrides", "label": "Product card image (handle:position, comma separated)" },
+  { "type": "range", "id": "padding_top", "label": "Top padding", "min": 0, "max": 100, "step": 4, "default": 44 } ],
+  "presets": [{ "name": "HG catalog cards" }] }
+{% endschema %}

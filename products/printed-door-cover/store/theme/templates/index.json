@@ -1,78 +1,17 @@
 {
   "sections": {
-    "hero": {
-      "type": "hg-hero",
-      "settings": {
-        "eyebrow": "Door Cover USA",
-        "heading": "Turn any door into a legend",
-        "sub": "Printed stretch door covers. On in 2 minutes, off without a mark.",
-        "button": "Shop all designs",
-        "link": "shopify://collections/all-products",
-        "proof": "Buy 2, free shipping · 30-day money-back guarantee",
-        "image": "shopify://shop_images/red-devil-legend-door-cover-hq-door-front.png",
-        "size": "hg-hero--short"
-      }
-    },
     "grid": {
-      "type": "featured-collection",
+      "type": "hg-catalog",
       "settings": {
-        "title": "Pick your door",
-        "heading_size": "h1",
-        "description": "<p>Every door, same easy 2-minute install.</p>",
-        "show_description": false,
-        "description_style": "body",
+        "heading": "Pick your door",
         "collection": "all-products",
-        "products_to_show": 24,
-        "columns_desktop": 4,
-        "full_width": false,
-        "show_view_all": false,
-        "view_all_style": "solid",
-        "enable_desktop_slider": false,
-        "color_scheme": "scheme-1",
-        "image_ratio": "portrait",
-        "image_shape": "default",
-        "show_secondary_image": true,
-        "show_vendor": false,
-        "show_rating": false,
-        "enable_quick_add": false,
-        "columns_mobile": "2",
-        "swipe_on_mobile": false,
-        "padding_top": 44,
-        "padding_bottom": 36
-      },
-      "custom_css": [
-        ".collection__title {justify-content: center; text-align: center;}",
-        ".collection__description {text-align: center;}",
-        ".product-grid {justify-content: center;}"
-      ]
-    },
-    "ticker": {
-      "type": "hg-ticker",
-      "settings": {
-        "items": "Slips on in 2 minutes|No tools, no glue|Fits most doors|Buy 2, free shipping"
-      }
-    },
-    "guarantee": {
-      "type": "hg-guarantee",
-      "settings": {
-        "image": "shopify://shop_images/door-cover-kid-opening-door.png",
-        "heading": "30 days to love your new door",
-        "text": "Try it for 30 days. If it isn't for you, you get a full refund. Arrived damaged? We replace it.",
-        "days": "30",
-        "eyebrow": "Our promise",
-        "p1_t": "Full refund. ",
-        "p1": "Not for you? Tell us within 30 days.",
-        "p2_t": "Damaged? Replaced. ",
-        "p2": "We send a new one, no hassle.",
-        "p3_t": "Real people. ",
-        "p3": "Email us and we answer within 2 business days."
+        "columns_desktop": "3",
+        "image_overrides": "pixel-block-door-cover:3",
+        "padding_top": 44
       }
     }
   },
   "order": [
-    "hero",
-    "grid",
-    "ticker",
-    "guarantee"
+    "grid"
   ]
 }
