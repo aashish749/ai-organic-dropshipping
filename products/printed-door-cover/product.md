@@ -61,8 +61,9 @@ Hub product id: no information yet. Competitor reels + clips: `library.json`, `i
   Online Store, Shop, POS + both market catalogs. Own template `product.red-devil-legend.json` (templateSuffix red-devil-legend), made by
   `store/tools/build_red_devil_template.py` from the live product.json (only benefits, ticker, default_version, story1 image, guarantee
   image change). Created by `store/tools/create_red_devil.py`, translations `store/tools/translations_red_devil.py` (register with
-  translations_core translations_door translations_red_devil). Images Codex: Hub img 2388 (main), 2389, 2390 (boy opening door, also the
-  guarantee image); story1 uses 2389 instead of the Minecraft install video. Trademark-free: no club/player names in title, handle, copy,
+  translations_core translations_door translations_red_devil). Images = REAL frames from the Revdoor reel (operator: Codex ones looked stupid, 2026-12-25; keep the reel look as is):
+  research/revdoor-frames/ → assets/images/store/red-devil-legend-door-cover-reel-*.png (swap_red_devil_media.py); guarantee = door-front,
+  story1 = handle-cut. Old Codex images (Hub 2388-2390) in assets/images/store/old/. Trademark-free: no club/player names in title, handle, copy,
   SEO or alt text, and the print has no crest, sponsor, number or face. Not in the "Home page" collection (Minecraft is), not in menus.
   Source: Revdoor FB reel 4454683961511343 (real CR7/club print, NOT usable as is).
   Template translations registered 2026-12-25 (audit: only the invisible `gifts_version: none`, same as product.json). Browser
