@@ -197,6 +197,19 @@
         "p3_t": "Real people. ",
         "p3": "Email us and we answer within 2 business days."
       }
+    },
+    "others": {
+      "type": "hg-catalog",
+      "settings": {
+        "heading": "Other door covers",
+        "collection": "all-products",
+        "columns_desktop": "4",
+        "image_overrides": "",
+        "show_variants": false,
+        "exclude_current": true,
+        "layout": "row",
+        "padding_top": 44
+      }
     }
   },
   "order": [
@@ -205,6 +218,7 @@
     "story1",
     "compare",
     "faq",
-    "guarantee"
+    "guarantee",
+    "others"
   ]
 }

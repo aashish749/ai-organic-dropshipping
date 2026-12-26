@@ -9,8 +9,8 @@ T = os.path.join(os.path.dirname(os.path.abspath(__file__)), "../theme/templates
 d = {"sections": {
   "grid": {"type": "hg-catalog", "settings": {
     "heading": "Pick your door", "collection": "all-products", "columns_desktop": "3",
-    # Pixel Block product card = kid-opening-door photo (media 3) so it doesn't repeat the Birch Door variant card
-    "image_overrides": "pixel-block-door-cover:3", "padding_top": 44}},
+    # (2026-12-26) full football store: Minecraft product is DRAFT, no image override needed any more
+    "image_overrides": "", "padding_top": 44}},
 }, "order": ["grid"]}
 open(os.path.join(T, "index.json"), "w").write(json.dumps(d, indent=2, ensure_ascii=False))
 print("ok", d["order"])

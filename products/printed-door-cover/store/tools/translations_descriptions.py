@@ -24,4 +24,16 @@ DESC = {
    _p("Trasforma una semplice porta della cameretta in un mondo di blocchi in pixel art dai colori vivaci in 2 minuti.", _MID[2], "Il regalo perfetto per i giovani gamer."),
    _p("Convierte una puerta de habitación sencilla en un mundo de bloques en pixel art de colores vivos en 2 minutos.", _MID[3], "El regalo perfecto para los jóvenes gamers."))),
 }
+# (2026-12-26) ONE shared description for all 13 football door covers (operator: no individual texts). 272 visible chars.
+FOOTBALL_DESC = (
+  _p("Turn a plain bedroom door into a giant football poster in 2 minutes.", EN_MID, "The perfect gift for any football fan."),
+  (_p("Verwandle eine schlichte Zimmertür in 2 Minuten in ein riesiges Fußballposter.", _MID[0], "Das perfekte Geschenk für jeden Fußballfan."),
+   _p("Transformez une simple porte de chambre en poster de foot géant en 2 minutes.", _MID[1], "Le cadeau parfait pour tous les fans de foot."),
+   _p("Trasforma una semplice porta della cameretta in un poster di calcio gigante in 2 minuti.", _MID[2], "Il regalo perfetto per ogni tifoso di calcio."),
+   _p("Convierte una puerta de habitación sencilla en un póster de fútbol gigante en 2 minutos.", _MID[3], "El regalo perfecto para cualquier fan del fútbol.")))
+try:
+    from football_products import FOOTBALL, handle as _h
+    for _i, _n, _s in FOOTBALL: DESC[_h(_n)] = FOOTBALL_DESC
+except ImportError:
+    pass
 T = {en: tr for en, tr in DESC.values()}

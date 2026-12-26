@@ -2,14 +2,18 @@
   Home catalog: one card per product of the collection, then one card per real design variant (a variant with its own image).
   Variants that share an image (Buy 1 / Buy 2 bundles) get no card. Variant card = variant image + name + price, links ?variant=<id>.
   "image_overrides": handle:media-position pairs (comma separated) so a product card doesn't repeat its first variant's image.
+  Product pages ("Other door covers"): exclude_current skips the product being viewed, show_variants off = product cards only,
+  layout "row" = one horizontal swipe row (arrows on desktop).
 {%- endcomment -%}
 {{ 'hg.css' | asset_url | stylesheet_tag }}
 {%- assign coll = collections[section.settings.collection] -%}
-<section class="hg hg-section" id="hg-cat-{{ section.id }}">
+<section class="hg hg-section{% if section.settings.layout == 'row' %} hg-cat--row{% endif %}" id="hg-cat-{{ section.id }}">
   <div class="hg-wrap">
-    <h2>{{ section.settings.heading }}</h2>
+    <div class="hg-cat__head"><h2>{{ section.settings.heading }}</h2>
+      {%- if section.settings.layout == 'row' -%}<span class="hg-cat__arrows"><button type="button" class="hg-cat__arrow" data-dir="-1" aria-label="Previous">&#8249;</button><button type="button" class="hg-cat__arrow" data-dir="1" aria-label="Next">&#8250;</button></span>{%- endif -%}</div>
     <div class="hg-cgrid">
       {%- for p in coll.products limit: 50 -%}
+        {%- if section.settings.exclude_current and product != blank and p.id == product.id -%}{%- continue -%}{%- endif -%}
         {%- liquid
           assign override = ''
           assign pairs = section.settings.image_overrides | split: ','
@@ -34,7 +38,7 @@
           <span class="hg-ccard__name">{{ p.title }}</span>
           <span class="hg-ccard__price">{{ p.price | money }}{%- if pv.compare_at_price > pv.price -%} <s>{{ pv.compare_at_price | money }}</s>{%- endif -%}</span>
         </a>
-        {%- if p.variants.size > 1 -%}
+        {%- if section.settings.show_variants and p.variants.size > 1 -%}
           {%- assign seen = '' -%}
           {%- for v in p.variants -%}
             {%- if v.featured_media == blank -%}{%- continue -%}{%- endif -%}
@@ -53,6 +57,14 @@
     </div>
   </div>
 </section>
+{%- if section.settings.layout == 'row' -%}
+<script>
+(function(){ var r = document.getElementById('hg-cat-{{ section.id }}'); if (!r) return; var g = r.querySelector('.hg-cgrid');
+  r.querySelectorAll('.hg-cat__arrow').forEach(function(b){ b.addEventListener('click', function(){
+    var c = g.querySelector('.hg-ccard'); var w = c ? c.getBoundingClientRect().width + 20 : 300;
+    g.scrollBy({ left: w * 2 * parseInt(b.dataset.dir, 10), behavior: 'smooth' }); }); }); })();
+</script>
+{%- endif -%}
 <style>
 #hg-cat-{{ section.id }} { padding-top: {{ section.settings.padding_top }}px; }
 #hg-cat-{{ section.id }} h2 { font-size: clamp(2.6rem, 3.6vw, 3.8rem); }
@@ -67,6 +79,13 @@
 #hg-cat-{{ section.id }} .hg-ccard__sub { color: var(--hg-muted); font-size: 1.4rem; margin-top: 2px; }
 #hg-cat-{{ section.id }} .hg-ccard__price { font-size: 1.6rem; font-weight: 600; margin-top: 6px; }
 #hg-cat-{{ section.id }} .hg-ccard__price s { color: var(--hg-muted); font-weight: 400; margin-left: 6px; font-size: 1.4rem; }
+#hg-cat-{{ section.id }} .hg-cat__head { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+#hg-cat-{{ section.id }} .hg-cat__arrows { display: flex; gap: 8px; }
+#hg-cat-{{ section.id }} .hg-cat__arrow { width: 40px; height: 40px; border-radius: 50%; border: 1px solid rgba(0,0,0,.15); background: transparent; color: var(--hg-ink); font-size: 2.4rem; line-height: 1; cursor: pointer; padding: 0 0 3px; }
+#hg-cat-{{ section.id }}.hg-cat--row .hg-cgrid { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 20px; padding-bottom: 6px; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+#hg-cat-{{ section.id }}.hg-cat--row .hg-cgrid::-webkit-scrollbar { display: none; }
+#hg-cat-{{ section.id }}.hg-cat--row .hg-ccard { flex: 0 0 calc((100% - 60px) / 4); scroll-snap-align: start; }
+@media (max-width: 749px) { #hg-cat-{{ section.id }}.hg-cat--row .hg-cgrid { gap: 12px; } #hg-cat-{{ section.id }}.hg-cat--row .hg-ccard { flex-basis: 42%; } #hg-cat-{{ section.id }} .hg-cat__arrows { display: none; } }
 @media (max-width: 749px) { #hg-cat-{{ section.id }} .hg-ccard__name { font-size: 1.5rem; } #hg-cat-{{ section.id }} .hg-ccard__sub { font-size: 1.25rem; } #hg-cat-{{ section.id }} .hg-ccard__price { font-size: 1.45rem; } #hg-cat-{{ section.id }} .hg-ccard__img { margin-bottom: 9px; } }
 </style>
 {% schema %}
@@ -75,6 +94,9 @@
   { "type": "collection", "id": "collection", "label": "Collection" },
   { "type": "select", "id": "columns_desktop", "label": "Columns on desktop", "default": "3", "options": [ { "value": "3", "label": "3" }, { "value": "4", "label": "4" } ] },
   { "type": "text", "id": "image_overrides", "label": "Product card image (handle:position, comma separated)" },
+  { "type": "checkbox", "id": "show_variants", "label": "Extra card per design variant", "default": true },
+  { "type": "checkbox", "id": "exclude_current", "label": "Hide the product being viewed (product pages)", "default": false },
+  { "type": "select", "id": "layout", "label": "Layout", "default": "grid", "options": [ { "value": "grid", "label": "Grid" }, { "value": "row", "label": "One swipe row" } ] },
   { "type": "range", "id": "padding_top", "label": "Top padding", "min": 0, "max": 100, "step": 4, "default": 44 } ],
   "presets": [{ "name": "HG catalog cards" }] }
 {% endschema %}

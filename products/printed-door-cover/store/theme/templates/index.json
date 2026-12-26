@@ -6,7 +6,7 @@
         "heading": "Pick your door",
         "collection": "all-products",
         "columns_desktop": "3",
-        "image_overrides": "pixel-block-door-cover:3",
+        "image_overrides": "",
         "padding_top": 44
       }
     }

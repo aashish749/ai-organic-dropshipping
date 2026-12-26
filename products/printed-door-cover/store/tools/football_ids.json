@@ -1,0 +1,93 @@
+{
+ "blaugrana-legends-door-cover": {
+  "hub_img": 2412,
+  "title": "Blaugrana Legends Door Cover",
+  "product": "gid://shopify/Product/15681440579733",
+  "variant": "gid://shopify/ProductVariant/69301612478613",
+  "status": "ACTIVE"
+ },
+ "royal-white-dark-legends-door-cover": {
+  "hub_img": 2413,
+  "title": "Royal White Dark Legends Door Cover",
+  "product": "gid://shopify/Product/15681440678037",
+  "variant": "gid://shopify/ProductVariant/69301612740757",
+  "status": "ACTIVE"
+ },
+ "royal-white-squad-door-cover": {
+  "hub_img": 2414,
+  "title": "Royal White Squad Door Cover",
+  "product": "gid://shopify/Product/15681440743573",
+  "variant": "gid://shopify/ProductVariant/69301613133973",
+  "status": "ACTIVE"
+ },
+ "north-london-retro-door-cover": {
+  "hub_img": 2417,
+  "title": "North London Retro Door Cover",
+  "product": "gid://shopify/Product/15681440907413",
+  "variant": "gid://shopify/ProductVariant/69301613396117",
+  "status": "ACTIVE"
+ },
+ "never-walk-alone-door-cover": {
+  "hub_img": 2418,
+  "title": "Never Walk Alone Door Cover",
+  "product": "gid://shopify/Product/15681441038485",
+  "variant": "gid://shopify/ProductVariant/69301614936213",
+  "status": "ACTIVE"
+ },
+ "blue-trophies-door-cover": {
+  "hub_img": 2419,
+  "title": "Blue Trophies Door Cover",
+  "product": "gid://shopify/Product/15681441398933",
+  "variant": "gid://shopify/ProductVariant/69301616181397",
+  "status": "ACTIVE"
+ },
+ "bavarian-red-collage-door-cover": {
+  "hub_img": 2421,
+  "title": "Bavarian Red Collage Door Cover",
+  "product": "gid://shopify/Product/15681441562773",
+  "variant": "gid://shopify/ProductVariant/69301618671765",
+  "status": "ACTIVE"
+ },
+ "bavarian-striker-door-cover": {
+  "hub_img": 2422,
+  "title": "Bavarian Striker Door Cover",
+  "product": "gid://shopify/Product/15681441595541",
+  "variant": "gid://shopify/ProductVariant/69301618737301",
+  "status": "ACTIVE"
+ },
+ "paris-history-door-cover": {
+  "hub_img": 2424,
+  "title": "Paris History Door Cover",
+  "product": "gid://shopify/Product/15681441661077",
+  "variant": "gid://shopify/ProductVariant/69301618835605",
+  "status": "ACTIVE"
+ },
+ "gunners-pride-door-cover": {
+  "hub_img": 2427,
+  "title": "Gunners Pride Door Cover",
+  "product": "gid://shopify/Product/15681441726613",
+  "variant": "gid://shopify/ProductVariant/69301618901141",
+  "status": "ACTIVE"
+ },
+ "number-10-black-white-door-cover": {
+  "hub_img": 2453,
+  "title": "Number 10 Black & White Door Cover",
+  "product": "gid://shopify/Product/15681441792149",
+  "variant": "gid://shopify/ProductVariant/69301618966677",
+  "status": "ACTIVE"
+ },
+ "number-10-silver-door-cover": {
+  "hub_img": 2455,
+  "title": "Number 10 Silver Door Cover",
+  "product": "gid://shopify/Product/15681441955989",
+  "variant": "gid://shopify/ProductVariant/69301619130517",
+  "status": "ACTIVE"
+ },
+ "number-7-legend-door-cover": {
+  "hub_img": 2469,
+  "title": "Number 7 Legend Door Cover",
+  "product": "gid://shopify/Product/15681442218133",
+  "variant": "gid://shopify/ProductVariant/69301619458197",
+  "status": "DRAFT"
+ }
+}
