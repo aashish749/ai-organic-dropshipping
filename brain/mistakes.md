@@ -7,3 +7,4 @@
 - Text-only product description → wrong-looking product. Always attach Details photos.
 - Clothes different between start and end frame (cardigan open vs buttoned).
 - Product shrunk/squeezed to fit a box or hole.
+- Flat print designs: one side left empty black (leaves only on one side) → lopsided, looks half-finished on the door; leaves/detail on BOTH sides, check with a brightened copy.

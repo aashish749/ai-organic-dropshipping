@@ -5,6 +5,9 @@ description: Use when someone needs on-screen captions / text hooks for a video 
 
 # Captions from proven viral structures
 
+**Hand this job to Mr. Captioner** (`.claude/agents/mr-captioner.md`): he follows the steps below with the format playbook
+`prompts/caption-formats.md` (38 families, 792 videos) + `prompts/caption-formats.json`. The steps here are the short version.
+
 The operator gives: **product** + **audience** (and maybe the video idea / #number / clip plan).
 The job: find viral Library videos with a similar audience/angle, copy their caption **structure**, swap in our product. Nothing fancy and nothing brand new.
 
@@ -28,4 +31,4 @@ For each option:
 
 End with one line: which option I'd use and why (a short reason, nothing more).
 Only write it into a brief (`write_brief`, mode append, `## Captions`) if they ask or give a #number.
-Asked to put them ON the video (#number)? `get_timeline` to see the clips and timing, then `edit_timeline` with `add_caption` ops (start/end in seconds lined up with the clips). Tell them to reload the editor if it was open.
+Asked to put them ON the video (#number)? `get_timeline` to see the clips and timing, then `edit_timeline` with `add_caption` ops (start/end in seconds lined up with the clips; `y`/`x`/`size` to copy the source's spot and size, e.g. a small "Me:" next to the person, a bigger "VS"). Tell them to reload the editor if it was open.

@@ -1,6 +1,6 @@
 # Printed door cover (custom-print fabric door cover, e.g. Minecraft / car / bookshelf prints)
 
-Hub product id: no information yet. Competitor reels + clips: `library.json`, `inspiration/`, `research/`. Store files: `store/`.
+Hub product id: d0b91acd-d278-4d39-963a-190da754a6bc (Hub "Door Cover"). Competitor reels + clips: `library.json`, `inspiration/`, `research/`. Store files: `store/`.
 
 ## Rules for this product
 
@@ -21,6 +21,13 @@ Hub product id: no information yet. Competitor reels + clips: `library.json`, `i
 - Handle close-ups of a big print: give a close-up frame of OUR print (img 1901/1903 style); the full design image alone squeezes the
   whole design into the close-up (clip 547) and the BMW "M" leaked.
 - Frames that show a print = Wan copies that print (half-price test with clip 612 frames showed the OLD print, job e605df8d).
+- Clip 707 (2026-12-25, first try, 21 credits): Happy Wan 480p takes the WHOLE 21 s IG reel Dg2dh8bIpFQ (music stripped with ffmpeg -an)
+  + door image (img 2424) + avatar sheet (img 2441) as image_references; generate_audio on + "only natural sounds, no music" gave clean
+  fabric/scissors/handle sound. Happy Wan takes video refs up to 45 s, so the old ≤15 s limit (Wan 3.0) doesn't apply to it.
+- Happy Wan blocks ("nsfw", refunded) door prints with ONE big real star face (img 2447 CR7 collage, img 2455 Real Madrid 10), even
+  alone in a 3 s test (2026-12-25). Wan 3.0 blocks them too (CR7 one rendered fully, then got blocked at the end). Seedance 2.5 rejects it right away as "copyright" (ip_detected). All refunded. Collages of many small faces pass (img 2424 → clip 704). Girl sheets with name+number on the back pass.
+- Fix that passed: redo the print as a collage of many SMALL photos (img 2468) → Happy Wan rendered clip 714. But with clip 699 as motion ref the
+  girl copied 699's HENRY 14 shirt instead of the avatar sheet (img 2464) → give a start-look keyframe of OUR girl from behind.
 - Flaws seen: ghost cross-fade at the 7 s cut (597); small dense list text garbled in close-up (601) → dense text prints are risky.
 
 ### Plates / start frames (Birch reel #551, 41K)
@@ -65,7 +72,7 @@ Hub product id: no information yet. Competitor reels + clips: `library.json`, `i
   Revdoor reel frames, print matched to img 2391: door-open 2392, pulling-on 2393, stretching-down 2394, handle-closeup 2395
   (assets/images/store/hq/, swap_red_devil_media.py). Guarantee = door-open, story1 = pulling-on. Operator wants the competitor's
   real look, NOT invented AI scenes. Old Codex images (Hub 2388-2390) in assets/images/store/old/. Trademark-free: no club/player names in title, handle, copy,
-  SEO or alt text, and the print has no crest, sponsor, number or face. HOME PAGE = card grid only since 2026-12-25 (operator: old banner/ticker/guarantee looked bad): templates/index.json built by `store/tools/build_home_catalog.py` = ONE section, custom `sections/hg-catalog.liquid` "Pick your door" on collection `all-products` (Collection/518361448597, smart rule price > 0 so every new product joins by itself, MANUAL order, Red Devil first; reorder with collectionReorderProducts). Cards: one per product, then one per variant that has its own image (links ?variant=<id>, buy box preselects it; bundle/qty variants sharing an image get no card). Live cards: Red Devil Legend, Pixel Block (kid photo via image_overrides pixel-block-door-cover:3), Birch, Iron, Cherry, Copper. 3 cols desktop, 2 mobile. Main menu: Home / "Shop all" (MenuItem/661892300949 → /collections/all-products) / Track / Contact. Home text translations `store/tools/translations_home.py`. Old Red Devil home: build_home_red_devil.py (not live). Both product pages unchanged.
+  SEO or alt text, and the print has no crest, sponsor, number or face. HOME PAGE = card grid only since 2026-12-25 (operator: old banner/ticker/guarantee looked bad): templates/index.json built by `store/tools/build_home_catalog.py` = ONE section, custom `sections/hg-catalog.liquid` "Pick your door" on collection `all-products` (Collection/518361448597, smart rule price > 0 so every new product joins by itself, MANUAL order, Red Devil first; reorder with collectionReorderProducts). Cards: one per product, then one per variant that has its own image (links ?variant=<id>, buy box preselects it; bundle/qty variants sharing an image get no card). Live cards since 2026-12-26: Red Devil Legend + 12 football covers (Minecraft cards gone, image_overrides now empty). 3 cols desktop, 2 mobile. Main menu: Home / "Shop all" (MenuItem/661892300949 → /collections/all-products) / Track / Contact. Home text translations `store/tools/translations_home.py`. Old Red Devil home: build_home_red_devil.py (not live). Both product pages unchanged.
   Source: Revdoor FB reel 4454683961511343 (real CR7/club print, NOT usable as is).
   Template translations registered 2026-12-25 (audit: only the invisible `gifts_version: none`, same as product.json). Browser
   check passed at 390 + 1440 px: add to cart USD $24.90, /de?country=DE €24,90, GB $24.90, not sold out.
@@ -73,7 +80,55 @@ Hub product id: no information yet. Competitor reels + clips: `library.json`, `i
 - Reviews hidden (review_count forced 0 in hg-product; hg_review metaobjects are still the Bible reviews). Images Hub img 2036, 2038,
   2039, 2037, 2041; guarantee image door-cover-kid-opening-door.png. Translations: `translations_door.py`,
   `translations_door_policies.py` (audit 0 gaps).
+- FULL FOOTBALL STORE (2026-12-26, operator): 13 football products added, Minecraft `pixel-block-door-cover` set to DRAFT (hidden
+  everywhere, not deleted; was ACTIVE with Birch/Iron/Cherry/Copper). Home grid + Shop all = Red Devil Legend first, then the 12 live ones
+  in this order (`store/tools/football_store_setup.py` = draft Minecraft + collectionReorderProducts; rerun after adding products).
+  Every football product: $24.90 / compare $45 in USD + EUR + UK/CA/AU price lists, one variant (Style = design name), untracked +
+  continue selling, requires shipping, weight 0, published on all publications + both market catalogs, template `product.football`,
+  ONE shared description (FOOTBALL_DESC in translations_descriptions.py, 272 chars) + de/fr/it/es, SEO "<title> – Football Fan Door
+  Makeover". Design names stay English in every language, only "Door Cover" is translated (translations_football.py).
+  Created by `store/tools/create_football.py` (list in `football_products.py`, ids in `store/tools/football_ids.json`). ONE photo each
+  for now (`assets/images/store/hq/football/<handle>.png`). Map (title | handle | Hub img | Product id | Variant id | status):
+  - Blaugrana Legends Door Cover | blaugrana-legends-door-cover | img 2412 | Product/15681440579733 | ProductVariant/69301612478613 | ACTIVE
+  - Royal White Dark Legends Door Cover | royal-white-dark-legends-door-cover | img 2413 | Product/15681440678037 | ProductVariant/69301612740757 | ACTIVE
+  - Royal White Squad Door Cover | royal-white-squad-door-cover | img 2414 | Product/15681440743573 | ProductVariant/69301613133973 | ACTIVE
+  - North London Retro Door Cover | north-london-retro-door-cover | img 2417 | Product/15681440907413 | ProductVariant/69301613396117 | ACTIVE
+  - Never Walk Alone Door Cover | never-walk-alone-door-cover | img 2418 | Product/15681441038485 | ProductVariant/69301614936213 | ACTIVE
+  - Blue Trophies Door Cover | blue-trophies-door-cover | img 2419 | Product/15681441398933 | ProductVariant/69301616181397 | ACTIVE
+  - Bavarian Red Collage Door Cover | bavarian-red-collage-door-cover | img 2421 | Product/15681441562773 | ProductVariant/69301618671765 | ACTIVE
+  - Bavarian Striker Door Cover | bavarian-striker-door-cover | img 2422 | Product/15681441595541 | ProductVariant/69301618737301 | ACTIVE
+  - Paris History Door Cover | paris-history-door-cover | img 2424 | Product/15681441661077 | ProductVariant/69301618835605 | ACTIVE
+  - Gunners Pride Door Cover | gunners-pride-door-cover | img 2427 | Product/15681441726613 | ProductVariant/69301618901141 | ACTIVE
+  - Number 10 Black & White Door Cover | number-10-black-white-door-cover | img 2453 | Product/15681441792149 | ProductVariant/69301618966677 | ACTIVE
+  - Number 10 Silver Door Cover | number-10-silver-door-cover | img 2455 | Product/15681441955989 | ProductVariant/69301619130517 | ACTIVE
+  - Number 7 Legend Door Cover | number-7-legend-door-cover | img 2469 | Product/15681442218133 | ProductVariant/69301619458197 | DRAFT
+  Template `product.football.json` (`store/tools/build_football_templates.py`) = Red Devil layout, but story band = this product's photo 2
+  and guarantee card = photo 3 (new `product_media` setting on hg-story / hg-guarantee, falls back to the main photo while a product has
+  only 1). So adding photos 2 + 3 to a product (productCreateMedia) fills those sections automatically, no template change.
+  "Other door covers" row (hg-catalog with layout row, show_variants off, exclude_current on) at the bottom of product.football AND
+  product.red-devil-legend (the only change to Red Devil). Swipe row on mobile, 4 per view + arrows on desktop.
+  Draft products and the Minecraft product are 404 on the storefront and never show in grids.
+  Translations: register with translations_core translations_door translations_red_devil translations_home translations_descriptions
+  translations_football. Audit: only the 3 invisible gifts_version gaps (product, product.football, product.red-devil-legend).
 - Product descriptions (2026-12-25, operator rule): every product description = 230-280 visible characters (with spaces, no tags), one
   paragraph: what it is + 2-minute install, stretch fabric, no tools/glue, fits most doors, off without a mark. No club/trademark/Minecraft words.
   Live text + de/fr/it/es in `store/tools/translations_descriptions.py`, push with `store/tools/update_descriptions.py` (Red Devil 276, Pixel Block 275).
   The old long descriptions in create_red_devil.py / translations_door.py / translations_red_devil.py are out of date (don't re-push them).
+
+## Caption split test
+- Date: 2026-12-25. Football club door covers, hook A vs hook B, 50/50 (4 A / 3 B). Every cut and club pair gets both; the two PSG videos get different hooks on purpose.
+- Placement: top centre, ~20% from the top, normal size. Emojis on every line.
+- **Hook A** (dont-show), source: https://www.instagram.com/reel/DbddguCtfgb/ ("Do not show this to an Arsenal fan...🫣❤️🤍" / "tag an Arsenal fan🔥")
+  - EN: "Do not show this to a [club] fan...🫣[club colours]" until the wide door reveal, then "tag a [club] fan🔥" on the reveal.
+  - ES: "NO le enseñes esto a un [madridista / culé / fan del PSG]...🫣[colours]" / "etiqueta a un [...]🔥"
+  - #656 Real Madrid (🫣🤍, reveal 11.75s), #658 Barça (🫣💙❤️, culé, 11.75s), #660 PSG (🫣❤️💙, 17.48s), #662 Lamine Yamal (🫣💙❤️, 11.52s)
+- **Hook B** (avatar-dont-hate), source: https://www.instagram.com/reels/DeCvMDFB1HJ/ ("Bruins fans with money, please no hate 😭🐶")
+  - EN: "[Club] fans with money, please no hate 😭[club colours]" one line the whole video.
+  - ES: "Fans del [club] con dinero, porfa sin hate 😭[colours]"
+  - #657 PSG (😭❤️💙), #659 Arsenal (😭❤️🤍), #661 Chelsea (😭💙🤍)
+- Caption videos = 💬 #656–662 (variations, EN + ES). No-caption twins = 🚫 #643–646, #653–655 (same edit, no text) → also tests captions vs no captions. Ignore the old 'hook A/B' line in the 🚫 videos' briefs.
+- Result: pending (check views with hub-performance after ~3-5 days)
+
+- 2026-12-26 operator (Telegram): ONE door per club. Set to DRAFT (not deleted): royal-white-dark-legends (img 2413, Real Madrid dup), bavarian-striker (2422, Bayern dup), gunners-pride (2427, Arsenal dup), number-10-silver (2455, Mbappé dup); number-7-legend (2469) stays draft. Live football doors: Red Devil, Blaugrana (Barça 2412), Royal White Squad (Real 2414), North London Retro (Arsenal 2417), Never Walk Alone (Liverpool 2418), Blue Trophies (Chelsea 2419), Bavarian Red Collage (Bayern 2421), Paris History (PSG 2424), Number 10 B&W (Mbappé 2453). Install photos img 2472-2497 made, waiting on operator OK before adding to Shopify.
+- 2026-12-26: all 8 live football products now have 4 photos like Red Devil: door front (Hub door preview) → pulling-on → stretching-down → handle-closeup (Hub img 2504-2527, made from the ORIGINAL design image + Red Devil scene refs 2393/2394/2395, shirt = club star NAME + number). Script store/tools/add_football_install_photos.py [shots].
+- 2026-12-26 operator: live football products now titled with the REAL club/player name (Barcelona, Real Madrid, Arsenal, Liverpool, Chelsea, Bayern Munich, PSG, Mbappé + " Door Cover"), overriding the old trademark-free naming rule. Handles unchanged (old design-name URLs). Map = CLUB in store/tools/football_products.py, rename script rename_football_clubs.py, translations via translations_football.py. Red Devil Legend title unchanged.

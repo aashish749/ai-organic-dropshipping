@@ -3,7 +3,7 @@
 # Push: python3 -I register_translations.py translations_core translations_door translations_red_devil translations_home translations_descriptions translations_football
 import os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from football_products import FOOTBALL, title
+from football_products import FOOTBALL, title, display
 LANGS = ("de", "fr", "it", "es")
 SEO_DESC = "Turn your bedroom door into a football legend door in 2 minutes. Stretch fabric, elastic edges, no tools, no marks. 30-day guarantee."
 T = {
@@ -19,7 +19,8 @@ SEO_DESC: (
  "Trasforma una porta qualsiasi in una porta da leggenda del calcio\nSi infila in 2 minuti, senza attrezzi né colla\nTessuto elastico con bordi elastici, adatto alla maggior parte delle porte\nLavabile, rimovibile, non lascia segni",
  "Convierte cualquier puerta en una puerta de leyenda del fútbol\nSe pone en 2 minutos, sin herramientas ni pegamento\nTela elástica con bordes elásticos, sirve para la mayoría de puertas\nLavable, se quita fácil y no deja marcas"),
 }
-for _i, n, _s in FOOTBALL:
+for _i, _n, _s in FOOTBALL:
+    n = display(_n)
     T[title(n)] = (f"{n} Türbezug", f"Housse de porte {n}", f"Copriporta {n}", f"Funda de puerta {n}")
     T[n] = (n, n, n, n)
     T[f"{title(n)} – Football Fan Door Makeover"] = (

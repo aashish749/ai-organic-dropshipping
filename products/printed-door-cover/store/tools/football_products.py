@@ -18,3 +18,9 @@ FOOTBALL = [  # (hub_img, design name, status)
 import re
 def handle(name): return re.sub(r"[^a-z0-9]+", "-", name.lower().replace("&", " ")).strip("-") + "-door-cover"
 def title(name): return name + " Door Cover"
+# (2026-12-26, operator) Live products are titled with the real club / player name. handle() still uses the old design
+# name so the URLs stay the same. display(name) = what the customer sees (title, Style value, SEO title).
+CLUB = {"Blaugrana Legends": "Barcelona", "Royal White Squad": "Real Madrid", "North London Retro": "Arsenal",
+        "Never Walk Alone": "Liverpool", "Blue Trophies": "Chelsea", "Bavarian Red Collage": "Bayern Munich",
+        "Paris History": "PSG", "Number 10 Black & White": "Mbappé"}
+def display(name): return CLUB.get(name, name)

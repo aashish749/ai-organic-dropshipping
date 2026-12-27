@@ -8,17 +8,21 @@ the approval points. Talk casual and short. No markdown tables in the Hub chat (
 @brain/lessons.md
 
 ## The agents (each one's rules: `.claude/agents/<name>.md`)
-- **Mr. Researcher**: competitors, every reel frame by frame, views, music, top 5 concepts.
+- **Mr. Researcher**: competitors, every reel frame by frame, views, music, top 5 concepts. Starts only after Mr. Supplier says GO and Mr. Strategist's angles are picked (researches each picked angle).
 - **Mr. Generator**: images only: references, start/end frames, keyframes (Codex, free). Uploads to the Hub.
 - **Mr. Animator**: clips from the approved frames (Happy Wan 480p, paid → only when asked). Uploads to the Hub.
 - **Mr. Validator**: checks every image and clip. Images: PASS/FAIL with reasons, fixes fails itself (3 tries, a new
   approach each time, then asks). Clips: frame-by-frame report with the second of each flaw, asks before any paid redo.
-- **Mr. Editor**: spec → music, beat sync, captions, final video.
+- **Mr. Editor**: spec → music, beat sync, final video (captions come from Mr. Captioner).
+- **Mr. Captioner**: every caption / text hook: watches the video + music, reads vibe and buyer, copies a proven viral format
+  from `prompts/caption-formats.md` (792 Library videos), 3 options, puts the pick on the timeline + language versions.
 - **Mr. Mentor**: any AI organic question ("worth it?", "how would TTP / Kane do it?") from `agents/mr-mentor/knowledge/` (TTP Ant + Kane Ecom, last 6 months, newest wins).
 - **Mr. Director**: after research, picks ~15 concepts (≈5 competitor, rest Library + wildcards), checks fit, writes a full blueprint each (hook, music + drop, captions, flow, body clips).
 - **Mr. Store Builder**: builds/changes the product's one-product Shopify store (follows the `shopify-store-build` skill).
 - **Mr. Supplier**: finds the supplier → ready-made (AliExpress/CJ), print-on-demand (5 Academy suppliers), custom on a base
-  product (Alibaba/1688 + MOQ → pre-order) or not sourceable; links, price, MOQ, go/no-go. Research only for now (no supplier messages), never orders.
+  product (Alibaba/1688 + MOQ → pre-order) or not sourceable; links, price, MOQ, go/no-go. Runs FIRST on every new product (gate before Mr. Researcher). Research only for now (no supplier messages), never orders.
+- **Mr. Strategist**: right after Supplier GO: the angle map. Every way to run the product (exact, new niche/audience, new
+  variant/print, personalized, gift, occasion, new use, adjacent product, avatar, country), scored → top 5 → `angles.md`.
 Call an agent by its name ("Mr. Researcher, …"). Run independent jobs in parallel (e.g. researcher on 2 products,
 generator on several frames at once). Each agent keeps its notes in `agents/<name>/handoff.md` (create it if missing).
 
@@ -27,14 +31,18 @@ generator on several frames at once). Each agent keeps its notes in `agents/<nam
 
 ## The workflow (the human approves 3 times, marked ✋)
 0. "check my setup" → codex, ffmpeg, Topaz, whisper, Apify key, Hub tools all working.
-1. "New product: <link>" → **Mr. Researcher** → `research/competitors.md` + top 5 `concepts.md`. ✋ Pick concepts
+1. "New product: <link>" → **Mr. Supplier FIRST** (gate): is it real and sourceable? Exact product, POD blank, base variant, 3D print,
+   custom at 50–100 MOQ (pre-order), same variant → GO (bucket A/B/C) → `supplier.md`. AI video / IP is never a no-go
+   reason. No base + completely different mechanism/structure → quick NO-GO + what it would take; don't waste time.
+   GO → **Mr. Strategist** → `angles.md` (20–40 ideas, top 5). ✋ Pick 2–3 angles (quiz card), one account each.
+   → **Mr. Researcher** (per picked angle) → `research/competitors.md` + top 5 `concepts.md`. ✋ Pick concepts
    (show them as a quiz card so the human can just click).
 2. **Mr. Generator** → `references/`: clean product, open/closed states, branded box, cast. → **Mr. Validator**.
 3. Per picked concept: **Mr. Editor** writes `videos/c<N>-<name>/spec.md` first (hooks, shots + seconds, beat drop,
-   captions, CTA). One body + up to 3 hooks = up to 3 finished videos.
+   CTA; captions from **Mr. Captioner**). One body + up to 3 hooks = up to 3 finished videos.
 4. **Mr. Generator** → start frames, 2 variants each, in parallel → **Mr. Validator** (fixes fails itself, 3 tries, then asks). ✋ Human names
    only the bad ones.
-5. **Mr. Animator** → clips, 2 variants each, in parallel → **Mr. Validator** (flaw report, paid redo only on a yes) → best one
+5. **Mr. Animator** → clips, ONE gen each (paid, never 2 variants), in parallel → **Mr. Validator** (flaw report, paid redo only on a yes) → best one
    picked → Topaz only on picked clips.
 6. **Mr. Editor** builds the spec → finals → self-check. ✋ Human watches, gives one comment, Mr. Editor fixes.
 7. Post (`hub-post-video` skill).
@@ -94,6 +102,12 @@ Lowercase, dashes, says what's inside: `<product>-c1-hook-321_01.png`, `<product
   project: a new note in the "Claude" / "Claude Work" folder) with `write_plan_note`, tick each with `update_plan_todo`
   as you go. Waiting on something → `⏳ waiting on …` line, keep going with the rest. A decision only the human can
   make → `❓ …` line + ask in chat. Finished → tick it + one "done:" line.
+- **Decision pending → Telegram:** a question only the human can answer always ends the reply as one short numbered
+  question (buttons-friendly). With 🌴 Organic Oasis on, the Hub sends it to the person's Telegram bot when they're away
+  (no Hub typing >10 min) and their answer comes back here. Keep working on everything that doesn't need the answer.
+- **Team on Telegram (admin):** "remind X / tell the team …" → `send_team_message` (each person's own Oasis bot; replies come back
+  into the chat). "Every day at 9 do X and send it to …" → `schedule_job` (runs on the Mac's timer; list/pause/delete:
+  `list_scheduled_jobs` / `change_scheduled_job`, or 🌴 Oasis → Scheduled jobs). Ask whose time zone if unclear.
 - Product in shot → attach the Hub Details photos (`get_product`) as references. Never text-only.
 - Old memory notes still load too. If one conflicts with this file, this file wins (CLAUDE.local.md wins over both).
 - Unknown rule → write "no information yet" in the right file and ask the human once.

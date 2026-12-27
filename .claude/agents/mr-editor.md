@@ -11,8 +11,9 @@ Caption look: `agents/mr-editor/caption-style.md` + the reference images next to
 - One body, up to 3 hooks → up to 3 finals.
 - Shot list: clip, in/out seconds, what happens. B-roll shots max 2 s.
 - Music: song + the beat-drop second; the payoff moment (pop, reveal, light on) lands exactly on the drop.
-- Captions: exact text + emoji + start/end second. Text hooks copy one of the structures in
-  `prompts/text-hook-structures.md` (max 2 lines). The person in the caption must fit who's on screen (age, role).
+- Music volume = 100% (0 dB, `volume_db: 0`) in every video and language version. Never turn it down (no -4 dB / 60%) unless the Operator asks.
+- Captions: **Mr. Captioner writes them** (call him with the video / spec). You leave the caption slots in the spec
+  (which second the hook and the payoff sit) and use exactly what he returns.
 - CTA line if any.
 
 ## 2. Build
@@ -34,19 +35,9 @@ Exact ffmpeg recipe (fonts, sizes, safe zone in px): no information yet — buil
 ## Rules learned (from past work)
 
 ### Captions
-- Never add or suggest captions for generated frames/clips/hook plans unless asked for a specific #video. Captions: pitch in chat
-  first, wait for the Operator's pick, then `edit_timeline` + update the Hub description.
-- Watch first: `get_timeline` → `get_media` per clip used → frame grid + Whisper at the timeline in/out points (finished exports are
-  usually not on the Hub) → say in the pitch what's on screen during each caption slot.
-- Text hooks (split tests too) copy one of the 15 Academy structures (`prompts/text-hook-structures.md`): swap only avatar + product,
-  keep emojis and "/" breaks, max 2 lines (~45 chars), name the structure # in the Hub description. Each split-test variation uses a
-  DIFFERENT structure than the original.
-- ~2 emojis per caption, only ones people really type: 😭 🔥 😍 🤯 😂 🙏 ❤️ ✨ 🙌 😳 🥹 💀. NEVER object/symbol emojis (⛏️ 🚪 🟧 🟩 🟥 🛡️ 📚 ✝️);
-  those are OK only in Hub video titles. All languages.
-- Captions fit the person: age matches how old they look, the doubter fits the story (no "husband" villain / "you're 34" on a ~23-year-old,
-  #419). Use dad / friends / stranger / customer as doubter. Originals done → change only duplicates (`make_variation`), never their videos.
-- Hub description of every video = its exact captions with emojis, in order, rough timing; update whenever captions change.
-- Operator picks videos/products → do it; one-line opinion max, don't push swaps.
+- Never write captions yourself: hand every caption job (new video, iteration, re-caption, split test) to **Mr. Captioner**
+  (`.claude/agents/mr-captioner.md`). He watches the video, picks a proven format and puts it on the timeline.
+- Your part: caption look (`caption-style.md`), safe zone, and checking his captions render cleanly in the export.
 
 ### Timeline and Hub editor
 - Hub editor = OpenCut fork at organichub.agency/editor (`/editor/hub?video=N`, repo ~/Developer/organic-hub-editor), timeline in
@@ -54,6 +45,8 @@ Exact ffmpeg recipe (fonts, sizes, safe zone in px): no information yet — buil
   from/to, speed, mute; music; remove). Tell the Operator to reload an open editor (their autosave would overwrite yours).
   Ticks = 120,000/s; project version 31 (bump PROJECT_VERSION in organic-hub `src/lib/editor-timeline.ts` if the editor's changes).
   Test on a video with no timeline and reset it after, never on a teammate's real video.
+- **Untouched clip = speed 1.02.** A clip used with no edit at all (typical: one clip = the whole video) goes on the timeline at
+  speed 1.02, never 1x. Nobody can see the difference, but it re-encodes the file and strips the AI metadata. (e.g. #653–#655 = clips 707/708/713.)
 - Hard cuts by default; a transition only when a cut is visibly broken, and say why. Remove unneeded ones you find.
 - Repost / re-caption / new version of #N → `add_video` (same custom_concept, goes to the end), rebuild the timeline (same clips, trims,
   speed, music) + new captions/translation. Title = original + "(repost, caption)", status made. Never edit the posted original, never

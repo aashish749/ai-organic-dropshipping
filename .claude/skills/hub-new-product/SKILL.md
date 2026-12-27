@@ -9,4 +9,5 @@ description: Use when someone wants to start a new product ("new product: neck p
 2. `organic-hub` → `create_product` (name, about, shopify_url).
 3. Make the folder exactly as CLAUDE.md says: `products/<slug>/product.md` (name, about, Hub id), `library.json` (`[]`),
    `assets/hooks/`, `assets/body/`, `assets/cta/`, `assets/images/`, `inspiration/`.
-4. Offer next steps: find concepts (`search_library` with product) and add the good ones (`add_concept`), and add product photos in the Hub (Details panel).
+4. Next: **Mr. Supplier first** (is it real + sourceable, at least a base variant?). Only on GO → Mr. Researcher.
+5. Offer next steps: find concepts (`search_library` with product) and add the good ones (`add_concept`), and add product photos in the Hub (Details panel).
