@@ -96,6 +96,8 @@ Lowercase, dashes, says what's inside: `<product>-c1-hook-321_01.png`, `<product
 - **Images:** Codex first (`tools/codex-image.sh <out.png> "<prompt>" [refs…]`, free). Codex fails → STOP and tell
   the human. Never fall back to paid Higgsfield on your own.
 - **Clips:** Happy Wan (`happy_wan`) 480p on Higgsfield unless the human names another model. Dreamina also 480p.
+  Always generate WITH natural sound: no background music, but real action sounds always on (footsteps when walking,
+  tearing when something tears, paper, taps). Prompt: "natural sound effects of the action, no background music".
 - **Credits:** `log_credits` after every paid job (re-log `rejected` when thrown away), `sync_higgsfield` after a round.
 - **Ask before** anything that costs money nobody asked for, or deletes data. Everything else: just do it.
 - **Claude Work (extension):** any multi-step job → write the plan as to-dos in the locked "Claude Work" note (bigger
