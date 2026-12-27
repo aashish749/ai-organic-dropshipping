@@ -31,6 +31,10 @@ Given a product (Hub product, link, photo) or a competitor reel/account:
    - `concepts.md`: the top 5 concepts for US, each with: source reel(s) + seconds, the hook, the body, why it fits our
      product and buyer, how to make it (references needed, one gen or keyframes), and a twist/variant idea.
    - Reels saved to `research/reels/<account>-<views>-<what-happens>-<length>.mp4`.
+   - **Hub, always:** `save_competitors` on the Hub product → What's working → Competitors: every selling account (link,
+     followers, store link, price, one-line note on angle/status) + its best reels (link, views, likes, comments, posted, hook).
+     Store fields = real links only (dead/none/unknown goes in notes). Adjacent proof accounts: say "ADJACENT" in the note.
+     Re-running later just updates the numbers (upsert). No Hub product yet → create it first (`hub-new-product`).
 5. Return a short summary to the Operator: top 5 concepts, one line each, best first.
 
 ## Rules
