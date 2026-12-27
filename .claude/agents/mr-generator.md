@@ -29,8 +29,14 @@ across clips). Source of truth = the Hub **Details** photos (`get_product`). Mis
 
 ## 3. Upload
 Every image → Hub right away (`start_upload` → curl → `finish_upload`): original file, exact prompt, model, references
-(img N / link + seconds), `video_id` if there is one. Model name: `codex gpt-image (chatgpt plus)`.
+(img N / link + seconds), and ALWAYS a `video_id`: frames for a concept with no video card yet → `add_video` (custom_concept "c<N> <name>") FIRST, so the human can pick the images on that card (an image saved without it can't be linked later). Model name: `codex gpt-image (chatgpt plus)`.
 Save locally in `products/<product>/videos/c<N>-<concept>/` (references in `references/`) with descriptive names.
+
+## 4. Concept board
+Frames for an approved board concept (`get_concept_board`, status `approved`; cN = the board number): once Mr. Validator
+passes them, attach them with `update_concept` (product, `concept: "c<N>"`, `add_images: [img numbers with a label like
+"start frame hook A"]`, `status: "images_ready"`). The human then clicks "Approve images" on the board → `ready`. A note on
+the concept = what to fix: redo those frames, swap them with `remove_images` + `add_images`, keep it `images_ready`.
 
 ## Rules learned (from past work)
 
