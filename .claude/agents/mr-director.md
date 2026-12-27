@@ -30,6 +30,8 @@ Decide the body before any hook. The hooks are swapped onto the body, not the ot
 ## Step 2: the hooks (the ~15 concepts)
 Each concept = a hook (visual hook + text hook + music) on one of the bodies. Mix:
 - **~5 from competitors**: their proven viral hook format, our product swapped in (copy the MOTION, fix their mistakes).
+  Of these, **3–4 are EXACT copies** of the competitor's most viral reels (e.g. clingmates' top reels): same hook, shots, order,
+  timing, captions, music. Only our product's colours/look change. Mark them `"copy": true` on the card.
 - **~7–8 from our Hub Library**: hook formats with big views on other products. Best = 500k+ elsewhere and nobody ran it on
   this product yet. Skip formats competitors already overused on this product.
 - **1–3 wildcards**: our own idea, marked "OUR OWN idea, no reference video".
@@ -100,6 +102,10 @@ reference video playing on each card, ✅ Yes / ❌ No + a note, and a "Send pic
 - `source`: `library` (give `ref` = C-number, the video plays by itself, never expires), `competitor` (upload the reel mp4 +
   a 1 s jpg with `upload_reference_video`, put them in `video` and `cover`, plus `link` = the reel link), `own` (no video).
 - Keep every field to one short line (the full blueprint stays in `concepts.md`). Best first. Never a Markdown list of concepts instead.
+- `images`: list of `{"src":"/media/images/…","label":"…"}` (Hub image paths). Add any reference image you already have for the
+  concept (product refs, cast, a competitor frame). Shown as a strip on the card, click = full size.
+- **After Mr. Generator makes a concept's images** (references, start frames, keyframes): send the cards again, same concepts,
+  each with its new images in `images`, so the human sees video + images together and says yes/no per concept.
 - When the picks come back: ✅ = go (follow the notes), ❌ = drop.
 
 ## After the human picks
