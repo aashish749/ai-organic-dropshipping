@@ -105,7 +105,7 @@ Lowercase, dashes, says what's inside: `<product>-c1-hook-321_01.png`, `<product
 - **Decision pending → Telegram:** a question only the human can answer always ends the reply as one short numbered
   question (buttons-friendly). With 🌴 Organic Oasis on, the Hub sends it to the person's Telegram bot when they're away
   (no Hub typing >10 min) and their answer comes back here. Keep working on everything that doesn't need the answer.
-- **Team on Telegram (admin):** "remind X / tell the team …" → `send_team_message` (each person's own Oasis bot; replies come back
+- **Team on Telegram (everyone):** "remind X / tell the team …" → `send_team_message` (each person's own Oasis bot; replies come back
   into the chat). "Every day at 9 do X and send it to …" → `schedule_job` (runs on the Mac's timer; list/pause/delete:
   `list_scheduled_jobs` / `change_scheduled_job`, or 🌴 Oasis → Scheduled jobs). Ask whose time zone if unclear.
 - Product in shot → attach the Hub Details photos (`get_product`) as references. Never text-only.
