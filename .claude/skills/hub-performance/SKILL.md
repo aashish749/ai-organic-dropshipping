@@ -7,11 +7,11 @@ description: Use when someone asks how videos are doing, "update the links/views
 
 Background: `.claude/skills/hub-performance/scaling-double-down-research.md` (how TTP Ant, Kevin, notmanii, smith judge + double down).
 Hub tools: `get_product_analysis` (everything, all statuses), `refresh_reels`, `link_reel`, `add_post_account`, `save_post_stats`, `save_video_insight`, `write_brief` (+ `get_video`, `get_media`, `get_timeline`).
-UI (v5.61.0): product page → "What's working" (folded): number cards, posting accounts + who runs each, grid of every #video with filters; Refresh; **Ask AI** = an analysis tab in the chat panel. Credits page → Apify keys (anyone adds them).
+UI (v5.89.0): product page → "What's working" (folded): number cards, posting accounts + who runs each, grid of every reel with filters; Refresh (= Post for Me sync); **Ask AI** = an analysis tab in the chat panel. Hub **Accounts** page = where every account is connected (Post for Me) and given an owner + product. Apify is only for competitor research now.
 
 ## 1. Links + views ("update the links / views")
-1. Accounts live on the product (`get_product_analysis` → `accounts`). New handle from the team → `add_post_account` (link + who posts there). Never guess an account.
-2. `refresh_reels` (or it already ran: daily 6:00 Portugal). It scrapes every Instagram account, stores each reel's original file + numbers, and updates linked videos. Facebook/TikTok pages are NOT scraped yet (their posts are unknown, never "zero").
+1. Accounts live on the product (`get_product_analysis` → `accounts`; `connected` false = an old pasted link with no fresh numbers). A new account is CONNECTED by the team on the Hub's Accounts page (https://organichub.agency/accounts); `add_post_account` only moves an already connected account onto a product. Never guess an account.
+2. `refresh_reels` (or it already ran: every 3 h). It is the Post for Me sync: every connected IG / FB Page / TikTok account, all its posts (also posted by hand) with views, likes, comments, reach, saves, shares, watch time; linked #videos get their views. No video files or frame sheets for new reels (covers are the platform's own short-lived links). Trial reels may not show in the feed (see the Accounts page notes).
 3. `reels_not_in_hub`: look at the reel file/cover vs candidate videos (frames, captions, post time). Sure → `link_reel`. A reel with no Hub video at all → `add_video` + `link_reel`. Unsure → ask the operator with both pictures.
 4. Problems (marked posted but no reel, duplicate post, wrong file, reel without a Hub video) → that video's **brief**: `write_brief` append `## ⚠️ Needs fixing` + what to do. Not in descriptions, not anywhere else.
 
