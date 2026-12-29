@@ -9,13 +9,13 @@ the approval points. Talk casual and short. No markdown tables in the Hub chat (
 
 ## The agents (each one's rules: `.claude/agents/<name>.md`)
 - **Mr. Researcher**: competitors, every reel frame by frame, views, music, top 5 concepts. Starts only after Mr. Supplier says GO and Mr. Strategist's angles are picked (researches each picked angle).
-- **Mr. Generator**: images only: references, start/end frames, keyframes (Codex, free). Uploads to the Hub.
-- **Mr. Animator**: clips from the approved frames (Happy Wan 480p, paid → only when asked). Uploads to the Hub.
-- **Mr. Validator**: checks every image and clip. Images: PASS/FAIL with reasons, fixes fails itself (3 tries, a new
-  approach each time, then asks). Clips: frame-by-frame report with the second of each flaw, asks before any paid redo.
-- **Mr. Editor**: spec → music, beat sync, final video (captions come from Mr. Captioner).
-- **Mr. Captioner**: every caption / text hook: watches the video + music, reads vibe and buyer, copies a proven viral format
-  from `prompts/caption-formats.md` (792 Library videos), 3 options, puts the pick on the timeline + language versions.
+- **Mr. Generator**: images only: references, start/end frames, keyframes (Codex, free). 1 image per frame, checks it
+  itself and redoes flawed ones before showing (3 tries, a new approach each time, then asks). Uploads to the Hub.
+- **Mr. Animator**: clips from the approved frames (Happy Wan 480p, paid → only when asked). Checks each clip itself
+  (flaws with the second), asks before any paid redo. Uploads to the Hub.
+- **Mr. Editor**: spec (from Mr. Director's blueprint) → music, beat sync, final video in the Hub editor, AND every caption /
+  text hook: watches the video + music, reads vibe and buyer, copies a proven viral format from `prompts/caption-formats.md`
+  (792 Library videos), 3 options, puts the pick on the timeline + language versions.
 - **Mr. Mentor**: any AI organic question ("worth it?", "how would TTP / Kane do it?") from `agents/mr-mentor/knowledge/` (TTP Ant + Kane Ecom, last 6 months, newest wins).
 - **Mr. Director**: after research, picks ~15 concepts (≈5 competitor, rest Library + wildcards), checks fit, writes a full blueprint each (hook, music + drop, captions, flow, body clips).
 - **Mr. Store Builder**: builds/changes the product's one-product Shopify store (follows the `shopify-store-build` skill).
@@ -37,14 +37,15 @@ generator on several frames at once). Each agent keeps its notes in `agents/<nam
    GO → **Mr. Strategist** → `angles.md` (20–40 ideas, top 5). ✋ Pick 2–3 angles (quiz card), one account each.
    → **Mr. Researcher** (per picked angle) → `research/competitors.md` + top 5 `concepts.md`. ✋ Pick concepts
    (show them as a quiz card so the human can just click).
-2. **Mr. Generator** → `references/`: clean product, open/closed states, branded box, cast. → **Mr. Validator**.
+2. **Mr. Generator** → `references/`: clean product, open/closed states, branded box, cast (Generator checks them itself).
 3. Per picked concept: **Mr. Editor** writes `videos/c<N>-<name>/spec.md` first (hooks, shots + seconds, beat drop,
-   CTA; captions from **Mr. Captioner**). One body + up to 3 hooks = up to 3 finished videos.
-4. **Mr. Generator** → start frames, 2 variants each, in parallel → **Mr. Validator** (fixes fails itself, 3 tries, then asks). ✋ Human names
+   CTA, captions). One body + up to 3 hooks = up to 3 finished videos.
+4. **Mr. Generator** → start frames, 1 each, in parallel, self-checked (redoes flawed ones itself). ✋ Human names
    only the bad ones.
-5. **Mr. Animator** → clips, ONE gen each (paid, never 2 variants), in parallel → **Mr. Validator** (flaw report, paid redo only on a yes) → best one
+5. **Mr. Animator** → clips, ONE gen each (paid, never 2 variants), in parallel, Animator checks each (flaw report, paid redo only on a yes) → best one
    picked → Topaz only on picked clips.
 6. **Mr. Editor** builds the spec → finals → self-check. ✋ Human watches, gives one comment, Mr. Editor fixes.
+   The video stays "ready to edit" until the human approves it; only then does it go to "made" (edited). AI never sets "made".
 7. Post (`hub-post-video` skill).
 
 ## Folders
@@ -52,7 +53,7 @@ generator on several frames at once). Each agent keeps its notes in `agents/<nam
 CLAUDE.md               this file
 .claude/agents/         the agents' rules        .claude/skills/   skills (hub-…, supplier, shopify…)
 agents/<name>/          each agent's working notes (handoff.md, checklist.md, …)
-brain/                  lessons.md (loads every chat) · mistakes.md (Mr. Validator reads it)
+brain/                  lessons.md (loads every chat) · mistakes.md (Generator + Animator read it)
 prompts/                universal-prompt.md, text-hook-structures.md, caption-library.json, research prompt
 tools/                  scripts (codex-image.sh, playwright-shared.mjs, hub_upload.py, music-library/, …)
 products/<product>/
@@ -98,6 +99,16 @@ Lowercase, dashes, says what's inside: `<product>-c1-hook-321_01.png`, `<product
 - **Clips:** Happy Wan (`happy_wan`) 480p on Higgsfield unless the human names another model. Dreamina also 480p.
   Always generate WITH natural sound: no background music, but real action sounds always on (footsteps when walking,
   tearing when something tears, paper, taps). Prompt: "natural sound effects of the action, no background music".
+- **Show work as it lands:** one Generator/Animator job PER hook/concept (all in parallel), never several hooks in one job.
+  The moment one finishes, post it in THIS format, nothing else:
+  **#N Name** (video #X), then "Story:" 0–3 s what happens → then what (plain words), then "Row, left to right:" what each image IS
+  (START frame = clip begins here / END frame = clip ends here / OPTION A,B,C = pick one), then ALL its image lines back to back
+  with NO text between them (= one thumbnail row). Only the images the clip needs; extra takes = "N more on card #X". No jargon labels.
+- **Music + SFX in edits:** song = clean track via Shazam (or the Hub Music list), never a reel's own audio, never YouTube or a
+  browser. No Higgsfield sound effects unless asked or truly needed; the clips' natural sound comes first.
+- **Images for review = concept cards:** a ```concepts block, one card per concept with its story (hook + text + flow) and ALL its
+  images in `images: [{src, label}]`, labels saying what each is ("START frame", "END frame", "Option B: bubble wrap"). Post each
+  concept's card the moment its images are done (concept 1, then 2…), never one dump at the end.
 - **Credits:** `log_credits` after every paid job (re-log `rejected` when thrown away), `sync_higgsfield` after a round.
 - **Ask before** anything that costs money nobody asked for, or deletes data. Everything else: just do it.
 - **Claude Work (extension):** any multi-step job → write the plan as to-dos in the locked "Claude Work" note (bigger

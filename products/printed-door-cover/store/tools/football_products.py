@@ -4,6 +4,7 @@ FOOTBALL = [  # (hub_img, design name, status)
     (2412, "Blaugrana Legends", "ACTIVE"),
     (2413, "Royal White Dark Legends", "ACTIVE"),
     (2414, "Royal White Squad", "ACTIVE"),
+    (3499, "Real Madrid Legends", "ACTIVE"),  # 2026-12-29 operator (source img 3498), real name = title
     (2417, "North London Retro", "ACTIVE"),
     (2418, "Never Walk Alone", "ACTIVE"),
     (2419, "Blue Trophies", "ACTIVE"),

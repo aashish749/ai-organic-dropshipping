@@ -89,5 +89,12 @@
   "product": "gid://shopify/Product/15681442218133",
   "variant": "gid://shopify/ProductVariant/69301619458197",
   "status": "DRAFT"
+ },
+ "real-madrid-legends-door-cover": {
+  "hub_img": 3499,
+  "title": "Real Madrid Legends Door Cover",
+  "product": "gid://shopify/Product/15694487355541",
+  "variant": "gid://shopify/ProductVariant/69356940001429",
+  "status": "ACTIVE"
  }
 }

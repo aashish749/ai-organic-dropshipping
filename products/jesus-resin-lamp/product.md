@@ -7,7 +7,8 @@
 - Source reel: https://www.instagram.com/reel/DhWObDqOrrZ/ (@celin_ewatson, 2026-12-24, 4.4M plays, 214K likes, 1.7K comments,
   caption "Comment which one is your favorite"). The reel is AI (AI "Jesus" carving in a church + AI finals). Not a no-go reason.
 - Hub product id: none yet
-- **Supplier: GO (A + C)** (2026-12-26): Jesus epoxy-wood lamps already sell made-to-order (Etsy, Vietnamese resin workshops,
-  €35-82, MOQ 1); the hug + Peter scenes = custom from the same kind of maker or an Alibaba custom resin-wood lamp
-  factory (Simaitelekesi $35-45 MOQ 1, Thanh Tung Thinh VN $23-26 MOQ 1-2, Yiwu Jian Da $13-14 MOQ 2). Way under the
-  50-100 MOQ line, no pre-order needed. Wait ≈ 4-6 weeks (handmade + shipping). Sample first. Details: supplier.md
+- **Supplier: GO (A + C)** (2026-12-26, round 2 2026-12-27): Jesus epoxy-wood lamps already sell. Best route now = Alibaba
+  **Anhui Xingxue** (Jesus in clouds + walking on water already made, US$30.75-43.48, MOQ 1, 4.7/5 754 reviews; only 12-16 cm, ask
+  for 20 cm), backup Guangzhou Beifurui (Jesus in clouds US$33.90-38.90 MOQ 1), Simaitelekesi $35-45 MOQ 1, Thanh Tung Thinh VN
+  $23-26 MOQ 1-2. Peter scene now ready-made on Etsy (EnjoyingCraft €44.90). Hug scene = only custom figure. No pre-order needed.
+  Wait ≈ 2-4 weeks (made to order + air). Sample first. Details: supplier.md

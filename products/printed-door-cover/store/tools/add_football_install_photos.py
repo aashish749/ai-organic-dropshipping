@@ -6,6 +6,8 @@ from upload import staged
 D = os.path.join(os.path.dirname(os.path.abspath(__file__)), "../../assets/images/store/football/")
 ids = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "football_ids.json")))
 shots = sys.argv[1].split(",") if len(sys.argv) > 1 else ["pulling-on", "stretching-down"]
+ONLY = sys.argv[2].split(",") if len(sys.argv) > 2 else None  # optional handle filter (2026-12-29)
+if ONLY: ids = {h: v for h, v in ids.items() if h in ONLY}
 alts = {"pulling-on": "Pulling the {t} over the door", "stretching-down": "Stretching the {t} down over the door", "handle-closeup": "{t} fabric sliding past the door handle"}
 for h, v in ids.items():
     if v["status"] != "ACTIVE": continue

@@ -32,7 +32,7 @@ def upload(path, name, prompt=None, model=None, refs=None):
     st = json.loads(call("start_upload", {"kind": "image", "product": PID, "sha256": sha, "ext": ext, "size": size}))
     if st.get("curl"):
         put = st["curl"].split('"')[-2]
-        r = subprocess.run(["curl", "-sS", "-o", "/dev/null", "-w", "%{http_code}", "-X", "PUT", "-H", "x-vercel-blob-access: private",
+        r = subprocess.run(["curl", "-sS", "-o", "/dev/null", "-w", "%{http_code}", "-X", "PUT", "-H", f"Content-Type: image/{'jpeg' if ext == 'jpg' else ext}", "-H", "x-vercel-blob-access: private",
             "-H", f"x-content-type: image/{'jpeg' if ext == 'jpg' else ext}", "-H", "x-api-version: 12", "--data-binary", "@" + path, put], capture_output=True, text=True)
         assert r.stdout == "200", (name, r.stdout, r.stderr)
     w, h = dims(path)

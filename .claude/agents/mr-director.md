@@ -114,3 +114,13 @@ reference video playing on each card, ✅ Yes / ❌ No + a note, and a "Send pic
 - Add what you learned to `formats-by-category.md` (category → formats that fit + best Library refs, formats that failed).
 - After the first 8–10 are posted: check `hub-performance`. A clear outlier → about half of the next round = small changes of it
   (text hook → sound → background/avatar → reveal, one variable at a time).
+
+## Editor guidance (operator rule 2026-12-27)
+Every blueprint tells Mr. Editor what to do and how: song (Shazam-identified name + which part / drop second),
+caption text + where it sits, shot order with which clip/image and roughly how long, where the payoff lands on the beat,
+and which natural sounds matter. The editor builds from this; he only adjusts timing to the real clips.
+
+## Before any frame (operator rule 2026-12-27)
+Every concept must be relevant to the product (the joke/story shows WHY a robe for two). Write the beat-by-beat action
+(who does what, each face's emotion and why, the payoff) and attach a REFERENCE VIDEO (+ seconds) for every motion/camera move.
+No reference + no clear action = don't send it to Mr. Generator. (Failures: clip 774 no ref, 772/770 irrelevant + random action.)

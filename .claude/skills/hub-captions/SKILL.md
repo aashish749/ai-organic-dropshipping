@@ -5,7 +5,7 @@ description: Use when someone needs on-screen captions / text hooks for a video 
 
 # Captions from proven viral structures
 
-**Hand this job to Mr. Captioner** (`.claude/agents/mr-captioner.md`): he follows the steps below with the format playbook
+**Hand this job to Mr. Editor** (`.claude/agents/mr-editor.md`, section 4 Captions): he follows the steps below with the format playbook
 `prompts/caption-formats.md` (38 families, 792 videos) + `prompts/caption-formats.json`. The steps here are the short version.
 
 The operator gives: **product** + **audience** (and maybe the video idea / #number / clip plan).
@@ -20,7 +20,7 @@ The job: find viral Library videos with a similar audience/angle, copy their cap
 1. Filter the JSON with a short python snippet, not by reading the whole file: keep entries whose `audience` / `niches` / `angles` / `hook_type` match the product + audience. If the video idea is known, match `hook_type` too (contrast, wear-test, reaction, gift…). Take the top ~15 by views.
 2. Read their `captions` and pick the **3–5 strongest structures** (aim for different ones). Keep the caption's skeleton: line count, timing, where the text sits, emoji style, length, and wording pattern ("Every NEW MOM needs this", "POV: …", "X in 1960 vs X in 2026", "Comment WORD for the link").
 3. For each structure, write our version with only the nouns/audience/product swapped. Keep the timing (e.g. `0–4s`, `4–7s`) so it lines up with the clips.
-4. Follow `agents/editor/caption-style.md` (1–2 lines, short, TikTok look).
+4. Follow `agents/mr-editor/caption-style.md` (TikTok look + "Caption layout": y 20, 75–85% width, max 2 lines, top line wider, two-part payoff +6…+10 y lower; sheets in `agents/mr-editor/position-refs/`).
 
 ## Output (in chat, no tables; the Hub chat shows raw pipes)
 For each option:

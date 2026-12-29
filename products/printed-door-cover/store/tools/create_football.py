@@ -22,7 +22,7 @@ for img, name, status in FOOTBALL:
     h = handle(name)
     ex = gql('query($h:String!){productByHandle(handle:$h){id status variants(first:2){nodes{id}}}}', {"h": h})["productByHandle"]
     if ex:
-        print("exists", h); out[h] = {"hub_img": img, "title": title(name), "product": ex["id"], "variant": ex["variants"]["nodes"][0]["id"], "status": ex["status"]}
+        print("exists", h); out.setdefault(h, {"hub_img": img, "title": title(name), "product": ex["id"], "variant": ex["variants"]["nodes"][0]["id"], "status": ex["status"]})  # 2026-12-29: never overwrite (renamed titles)
         continue
     fn = h + ".png"
     url, _ = staged(D + fn)

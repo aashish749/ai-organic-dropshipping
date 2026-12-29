@@ -1,6 +1,6 @@
 # Caption formats (from 792 viral videos in our Library)
 
-Made by grouping every English Library video's on-screen captions by wording skeleton. Mr. Captioner picks from here; nobody invents new formats.
+Made by grouping every English Library video's on-screen captions by wording skeleton. Mr. Editor picks from here; nobody invents new formats.
 Each family: the skeleton, what goes in the slots, when it fits / doesn't, how many captions and how long they stay up, the emojis real posts use, and the top examples word for word.
 Full member list (every video, captions + timing + vibe + music + link): `prompts/caption-formats.json`.
 

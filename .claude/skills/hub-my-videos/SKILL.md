@@ -13,7 +13,7 @@ description: Use when someone asks what to make today, "my videos", "what's next
    `#168 · Bible book light · 3-2-1 countdown — <description>. Hooks: … Brief: <2–3 line summary>`
 4. Offer, don't do unasked:
    - "Take #170" → `update_video` (assign: "me")
-   - "#168 is edited" / "made" → `update_video` (status: "made"); hook done → "body"; all clips done → "ready"
+   - "#168 is edited" / "made" (said by the human, after watching it) → `update_video` (status: "made"). Never set "made" because an AI finished an edit: it stays "ready" until a human checks it; hook done → "body"; all clips done → "ready"
    - download the original to `products/<product>/inspiration/` to study it (follow CLAUDE.md naming + frame grid + library.json).
 
 If the `organic-hub` tools are missing, tell them: Hub → avatar menu → **Connect Claude Code**, paste the command, restart Claude Code.
