@@ -1,0 +1,21 @@
+{%- assign reps = section.settings.repeat -%}
+<div class="cm-ticker">
+  <div class="cm-marquee" style="--cm-speed: {{ section.settings.speed }}s">
+    <div class="cm-marquee__track">
+      {%- for g in (1..2) -%}
+      <div class="cm-marquee__group"{% if g == 2 %} aria-hidden="true"{% endif %}>
+        {%- for i in (1..reps) -%}{%- for block in section.blocks -%}<p class="cm-marquee__item" {{ block.shopify_attributes }}>{{ block.settings.text }}</p>{%- endfor -%}{%- endfor -%}
+      </div>
+      {%- endfor -%}
+    </div>
+  </div>
+</div>
+{% schema %}
+{ "name": "CM ticker", "tag": "div",
+  "settings": [
+    { "type": "range", "id": "speed", "label": "Scroll time (seconds per loop)", "min": 10, "max": 120, "step": 2, "default": 40 },
+    { "type": "range", "id": "repeat", "label": "Repeat texts", "min": 1, "max": 12, "step": 1, "default": 6 }
+  ],
+  "blocks": [{ "type": "text", "name": "Text", "settings": [{ "type": "text", "id": "text", "label": "Text", "default": "🎁 30% OFF 🎁" }] }],
+  "presets": [{ "name": "CM ticker", "blocks": [{ "type": "text" }, { "type": "text", "settings": { "text": "⚡ Priority Shipping ⚡" } }] }] }
+{% endschema %}

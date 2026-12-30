@@ -1,0 +1,18 @@
+<section class="cm-basic"><div class="cm-page cm-basic__inner" style="max-width:760px">
+  <h1 class="cm-title">{{ 'cm.your_cart' | t }}</h1>
+  {%- if cart.item_count > 0 -%}
+  <form action="{{ routes.cart_url }}" method="post" class="cm-cartpage">
+    {%- for item in cart.items -%}
+      <div class="cm-line">
+        <a class="cm-line__img" href="{{ item.url }}">{%- if item.image -%}{{ item.image | image_url: width: 200 | image_tag: alt: '' }}{%- endif -%}</a>
+        <div><a class="cm-line__title" href="{{ item.url }}">{{ item.product.title }}</a>{%- unless item.product.has_only_default_variant -%}<div class="cm-line__variant">{{ item.variant.title }}</div>{%- endunless -%}
+          <input class="cm-cartpage__qty" type="number" name="updates[]" value="{{ item.quantity }}" min="0" aria-label="Quantity"></div>
+        <div class="cm-line__right"><div class="cm-line__prices"><span class="cm-line__price">{{ item.final_line_price | money }}</span></div><a href="{{ item.url_to_remove }}" class="cm-line__remove" aria-label="Remove">{% render 'cm-svg', icon: 'trash' %}</a></div>
+      </div>
+    {%- endfor -%}
+    <div class="cm-cart__row cm-cart__row--total"><span>{{ 'cm.subtotal' | t }}</span><span>{{ cart.total_price | money_with_currency }}</span></div>
+    <button type="submit" name="checkout" class="cm-btn cm-cart__checkout">{{ 'cm.checkout' | t }}</button>
+  </form>
+  {%- else -%}<p>{{ 'cm.cart_empty' | t }}</p><p><a class="cm-btn" style="max-width:320px;min-height:52px;font-size:16px;margin-top:16px" href="{{ routes.all_products_collection_url }}">{{ 'cm.continue' | t }}</a></p>{%- endif -%}
+</div></section>
+{% schema %}{ "name": "CM cart page", "tag": "div", "settings": [] }{% endschema %}

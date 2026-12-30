@@ -1,0 +1,81 @@
+<!doctype html>
+{%- comment -%}
+  Master PDP theme (Clingmates 1:1 look, own code). One layout for every page.
+  Own header/footer groups (cm-header-group / cm-footer-group), own cart drawer (cm-cart-drawer),
+  one stylesheet (cm.css, all colors/fonts as vars at the top) + one script (cm.js).
+{%- endcomment -%}
+<html class="no-js" lang="{{ request.locale.iso_code }}" data-palette="{{ settings.cm_palette | default: '1' }}">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <link rel="canonical" href="{{ canonical_url }}">
+    {%- if settings.favicon != blank -%}
+      <link rel="icon" type="image/png" href="{{ settings.favicon | image_url: width: 32, height: 32 }}">
+    {%- endif -%}
+    <link rel="preconnect" href="https://fonts.shopifycdn.com" crossorigin>
+    <title>{{ page_title }}{%- unless page_title contains shop.name %} &ndash; {{ shop.name }}{% endunless -%}</title>
+    {% if page_description %}<meta name="description" content="{{ page_description | escape }}">{% endif %}
+    {% render 'meta-tags' %}
+    {{ content_for_header }}
+
+    {%- liquid
+      assign cm_font = settings.type_font
+      assign cm_f4 = cm_font | font_modify: 'weight', '400'
+      assign cm_f5 = cm_font | font_modify: 'weight', '500'
+      assign cm_f6 = cm_font | font_modify: 'weight', '600'
+      assign cm_f7 = cm_font | font_modify: 'weight', '700'
+      assign cm_f8 = cm_font | font_modify: 'weight', '800'
+    -%}
+    {% style %}
+      {{ cm_f4 | font_face: font_display: 'swap' }}
+      {{ cm_f5 | font_face: font_display: 'swap' }}
+      {{ cm_f6 | font_face: font_display: 'swap' }}
+      {{ cm_f7 | font_face: font_display: 'swap' }}
+      {{ cm_f8 | font_face: font_display: 'swap' }}
+      :root { --cm-font-loaded: {{ cm_font.family }}, {{ cm_font.fallback_families }}; }
+      @font-face {
+        font-family: 'Material Symbols Outlined';
+        src: url(https://fonts.gstatic.com/s/materialsymbolsoutlined/v141/kJF4BvYX7BgnkSrUwT8OhrdQw4oELdPIeeII9v6oDMzBwG-RpA6RzaxHMPdY40KH8nGzv3fzfVJU22ZZLsYEpzC_1qmr5Y0.woff2) format('woff2');
+        font-style: normal; font-weight: 300; font-display: block;
+      }
+    {% endstyle %}
+    {%- if cm_f4 -%}<link rel="preload" as="font" href="{{ cm_f4 | font_url }}" type="font/woff2" crossorigin>{%- endif -%}
+    {{ 'cm.css' | asset_url | stylesheet_tag }}
+    <script>
+      document.documentElement.className = document.documentElement.className.replace('no-js', 'js');
+      (function () { try { localStorage.removeItem('cmPalette'); var m = location.search.match(/[?&]palette=([1-6])/); if (m) document.documentElement.setAttribute('data-palette', m[1]); } catch (e) {} })();
+      /* First visit only: send visitors to their country's language (/de /fr /it /es). A manual switch is never overridden. (old hg-topbar logic) */
+    (function () {
+      try {
+        var MAP = { DE: 'de', AT: 'de', LU: 'de', FR: 'fr', BE: 'fr', IT: 'it', ES: 'es' };
+        var country = {{ localization.country.iso_code | json }}, cur = {{ request.locale.iso_code | json }}, primary = {{ shop.locale | json }};
+        if (localStorage.getItem('hgLangSet') || /bot|crawl|spider|lighthouse/i.test(navigator.userAgent) || (window.Shopify && Shopify.designMode)) return;
+        localStorage.setItem('hgLangSet', '1');
+        var want = MAP[country], avail = {{ localization.available_languages | map: 'iso_code' | json }};
+        if (!want || cur !== primary || avail.indexOf(want) < 0) return;
+        location.replace('/' + want + location.pathname.replace(/^\/(en)(\/|$)/, '/') + location.search + location.hash);
+      } catch (e) {}
+    })();
+    window.cmShop = {
+        moneyFormat: {{ shop.money_format | json }},
+        days: {{ 'cm.days_short' | t | json }},
+        routes: { cartAdd: '{{ routes.cart_add_url }}', cartChange: '{{ routes.cart_change_url }}', cart: '{{ routes.cart_url }}', root: '{{ routes.root_url }}' }
+      };
+    </script>
+    <script src="{{ 'cm.js' | asset_url }}" defer="defer"></script>
+  </head>
+
+  <body class="cm-body">
+    <a class="cm-skip" href="#MainContent">{{ 'cm.skip' | t }}</a>
+    {% sections 'cm-header-group' %}
+    <main id="MainContent" class="cm-main" role="main" tabindex="-1">
+      {{ content_for_layout }}
+    </main>
+    {% sections 'cm-footer-group' %}
+    {% render 'hg-cookie' %}
+    <button type="button" class="cm-top" data-cm-top aria-label="Back to top">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 15l6-6 6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+  </body>
+</html>

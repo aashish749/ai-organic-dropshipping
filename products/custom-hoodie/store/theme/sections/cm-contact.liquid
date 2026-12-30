@@ -1,0 +1,22 @@
+<section class="cm-basic"><div class="cm-page" style="max-width:640px">
+  <h1 class="cm-title">{{ page.title }}</h1>
+  <div class="cm-rte">{{ page.content }}</div>
+  {%- form 'contact', class: 'cm-track' -%}
+    {%- if form.posted_successfully? -%}<p class="cm-track__ok">{{ section.settings.success }}</p>{%- endif -%}
+    {%- if form.errors -%}<div class="cm-track__err">{{ form.errors | default_errors }}</div>{%- endif -%}
+    <label for="cm-c-name">{{ section.settings.name }}</label><input id="cm-c-name" name="contact[name]" autocomplete="name" value="{{ form.name }}">
+    <label for="cm-c-email">{{ section.settings.email }} *</label><input id="cm-c-email" type="email" name="contact[email]" autocomplete="email" required value="{{ form.email }}">
+    <label for="cm-c-body">{{ section.settings.message }}</label><textarea id="cm-c-body" name="contact[body]" rows="6">{{ form.body }}</textarea>
+    <button class="cm-btn" type="submit">{{ section.settings.button }}</button>
+  {%- endform -%}
+</div></section>
+{% schema %}
+{ "name": "CM contact form", "tag": "div",
+  "settings": [
+    { "type": "text", "id": "name", "label": "Name label", "default": "Name" },
+    { "type": "text", "id": "email", "label": "Email label", "default": "Email" },
+    { "type": "text", "id": "message", "label": "Message label", "default": "Message" },
+    { "type": "text", "id": "button", "label": "Button", "default": "Send" },
+    { "type": "text", "id": "success", "label": "Sent message", "default": "Thanks! We'll get back to you within 2 business days." }
+  ] }
+{% endschema %}

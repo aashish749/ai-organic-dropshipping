@@ -1,0 +1,32 @@
+{%- comment -%}
+  Description band, ported from the live Door Cover theme (hg-story "Pull it over. That's it." on the Red Devil page):
+  dark band, eyebrow + heading + lines + button, image on the right (stacked on mobile). Colors/fonts = cm palette vars.
+{%- endcomment -%}
+<section class="cm-band{% if section.settings.flip %} cm-band--flip{% endif %}">
+  <div class="cm-page cm-band__grid">
+    <div class="cm-band__text">
+      {%- if section.settings.eyebrow != blank -%}<span class="cm-band__eyebrow">{{ section.settings.eyebrow }}</span>{%- endif -%}
+      <h2 class="cm-band__h">{{ section.settings.heading }}</h2>
+      <div class="cm-band__lines">{{ section.settings.text }}</div>
+      {%- if section.settings.button != blank -%}<a href="{{ section.settings.link | default: '#MainContent' }}" class="cm-btn cm-band__btn" data-cm-band-btn>{{ section.settings.button }}</a>{%- endif -%}
+    </div>
+    <div class="cm-band__media">
+      {%- if section.settings.image != blank -%}
+        {{ section.settings.image | image_url: width: 1000 | image_tag: loading: 'lazy', sizes: '(min-width: 750px) 560px, 100vw', widths: '500, 800, 1000', alt: section.settings.heading }}
+      {%- endif -%}
+    </div>
+  </div>
+</section>
+{% schema %}
+{ "name": "CM description band", "tag": "div",
+  "settings": [
+    { "type": "checkbox", "id": "flip", "label": "Image on the left (desktop)", "default": false },
+    { "type": "text", "id": "eyebrow", "label": "Eyebrow", "default": "2-minute makeover" },
+    { "type": "text", "id": "heading", "label": "Heading", "default": "Pull it over. That's it." },
+    { "type": "richtext", "id": "text", "label": "Text" },
+    { "type": "text", "id": "button", "label": "Button", "default": "Shop now" },
+    { "type": "url", "id": "link", "label": "Button link (blank = back to the buy box)" },
+    { "type": "image_picker", "id": "image", "label": "Image" }
+  ],
+  "presets": [{ "name": "CM description band" }] }
+{% endschema %}

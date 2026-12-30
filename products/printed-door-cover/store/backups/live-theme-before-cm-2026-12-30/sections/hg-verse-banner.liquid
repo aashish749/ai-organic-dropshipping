@@ -1,0 +1,17 @@
+{{ 'hg.css' | asset_url | stylesheet_tag }}
+<section class="hg hg-verse-banner">
+  {%- if section.settings.image != blank -%}{{ section.settings.image | image_url: width: 1800 | image_tag: loading: 'lazy', sizes: '100vw', widths: '750, 1100, 1500, 1800', alt: '' }}{%- endif -%}
+  <div class="hg-verse-banner__inner">
+    <blockquote>{{ section.settings.verse }}</blockquote>
+    <cite>{{ section.settings.ref }}</cite>
+    {%- if section.settings.text != blank -%}<p>{{ section.settings.text }}</p>{%- endif -%}
+  </div>
+</section>
+{% schema %}
+{ "name": "HG verse banner", "settings": [
+  { "type": "image_picker", "id": "image", "label": "Background image" },
+  { "type": "textarea", "id": "verse", "label": "Verse", "default": "“Your word is a lamp to my feet and a light to my path.”" },
+  { "type": "text", "id": "ref", "label": "Reference", "default": "Psalm 119:105" },
+  { "type": "text", "id": "text", "label": "Line under it", "default": "Now His Word can light up your nights, too." } ],
+  "presets": [{ "name": "HG verse banner" }] }
+{% endschema %}

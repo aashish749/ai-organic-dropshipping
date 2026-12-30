@@ -1,0 +1,17 @@
+{
+ "sections": {
+  "main": {
+   "type": "cm-contact",
+   "settings": {
+    "name": "Name",
+    "email": "Email",
+    "message": "Message",
+    "button": "Send",
+    "success": "Thanks! We'll get back to you within 2 business days."
+   }
+  }
+ },
+ "order": [
+  "main"
+ ]
+}

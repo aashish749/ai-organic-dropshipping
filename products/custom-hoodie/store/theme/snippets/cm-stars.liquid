@@ -1,0 +1,3 @@
+{%- comment -%} Stars: {% render 'cm-stars', rating: 4.8 %} (filled up to the rounded rating) {%- endcomment -%}
+{%- assign r = rating | default: 5 | round -%}
+<span class="cm-stars" aria-label="{{ rating | default: 5 }} / 5">{%- for s in (1..5) -%}<span class="{% if s > r %}is-empty{% endif %}" style="display:inline-flex">{% render 'cm-svg', icon: 'star' %}</span>{%- endfor -%}</span>

@@ -1,0 +1,5 @@
+<a class="cm-card" href="{{ p.url }}">
+  <div class="cm-card__img">{%- if p.featured_media -%}{{ p.featured_media | image_url: width: 600 | image_tag: loading: 'lazy', widths: '300, 450, 600', sizes: '(min-width: 750px) 25vw, 50vw', alt: p.title }}{%- endif -%}</div>
+  <div class="cm-card__title">{{ p.title }}</div>
+  <div class="cm-card__price">{%- if p.compare_at_price > p.price -%}<s>{{ p.compare_at_price | money }}</s> {% endif -%}<b>{{ p.price | money }}</b></div>
+</a>

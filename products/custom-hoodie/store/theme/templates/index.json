@@ -1,0 +1,15 @@
+{
+ "sections": {
+  "catalog": {
+   "type": "cm-catalog",
+   "settings": {
+    "heading": "Pick your door",
+    "collection": "all-products",
+    "limit": 24
+   }
+  }
+ },
+ "order": [
+  "catalog"
+ ]
+}

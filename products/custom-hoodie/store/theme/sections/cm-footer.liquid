@@ -1,0 +1,29 @@
+<footer class="cm-footer">
+  {%- if section.settings.show_payment -%}{% render 'cm-pay-icons', list: section.settings.payment_list %}{%- endif -%}
+  {%- if localization.available_languages.size > 1 -%}
+    {%- form 'localization', class: 'cm-lang' -%}
+      <label for="cm-lang-select" class="cm-visually-hidden">{{ section.settings.language_label }}</label>
+      <select id="cm-lang-select" name="language_code" onchange="try{localStorage.setItem('hgLangSet','1')}catch(e){};this.form.submit()">
+        {%- for language in localization.available_languages -%}<option value="{{ language.iso_code }}"{% if language.iso_code == localization.language.iso_code %} selected{% endif %}>{{ language.endonym_name | capitalize }}</option>{%- endfor -%}
+      </select>
+      <input type="hidden" name="return_to" value="{{ request.path }}">
+    {%- endform -%}
+  {%- endif -%}
+  <div class="cm-footer__legal">
+    <small>&copy; {{ 'now' | date: '%Y' }}, <a href="{{ routes.root_url }}">{{ shop.name }}</a></small>
+    {%- if section.settings.show_policies -%}
+      {%- for policy in shop.policies -%}{%- if policy != blank -%}<span class="cm-dot" aria-hidden="true">&middot;</span><a href="{{ policy.url }}">{{ policy.title }}</a>{%- endif -%}{%- endfor -%}
+    {%- endif -%}
+    {%- for link in section.settings.menu.links -%}<span class="cm-dot" aria-hidden="true">&middot;</span><a href="{{ link.url }}">{{ link.title }}</a>{%- endfor -%}
+  </div>
+</footer>
+{% schema %}
+{ "name": "CM footer", "tag": "div",
+  "settings": [
+    { "type": "checkbox", "id": "show_payment", "label": "Payment icons", "default": true },
+    { "type": "text", "id": "payment_list", "label": "Payment icons (blank = all enabled methods)", "info": "Comma list, e.g. american_express,apple_pay,master,visa" },
+    { "type": "checkbox", "id": "show_policies", "label": "Policy links", "default": true },
+    { "type": "text", "id": "language_label", "label": "Language picker label", "default": "Language" },
+    { "type": "link_list", "id": "menu", "label": "Extra links" }
+  ] }
+{% endschema %}

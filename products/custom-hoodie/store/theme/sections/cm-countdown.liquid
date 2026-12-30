@@ -1,0 +1,21 @@
+{%- comment -%} Sale bar with a countdown to a REAL end date (no resetting timer). {%- endcomment -%}
+{%- if section.settings.end_date != blank -%}
+<div class="cm-countdown" data-cm-countdown data-end="{{ section.settings.end_date | escape }}" data-hide="{{ section.settings.hide_when_over }}">
+  <p class="cm-countdown__title">{{ section.settings.title }}</p>
+  <div class="cm-countdown__timer notranslate" aria-live="off">
+    <span class="cm-countdown__num" data-d hidden>00</span><span class="cm-countdown__sep" data-ds hidden>:</span>
+    <span class="cm-countdown__num" data-h>00</span><span class="cm-countdown__sep">:</span>
+    <span class="cm-countdown__num" data-m>00</span><span class="cm-countdown__sep">:</span>
+    <span class="cm-countdown__num" data-s>00</span>
+  </div>
+</div>
+{%- endif -%}
+{% schema %}
+{ "name": "CM countdown bar", "tag": "div", "class": "cm-section-countdown",
+  "settings": [
+    { "type": "text", "id": "title", "label": "Sale name", "default": "NEW YEAR SALE" },
+    { "type": "text", "id": "end_date", "label": "Sale ends (YYYY-MM-DDTHH:MM, shop time)", "default": "2027-01-04T23:59", "info": "Real end date. More than 24 h left shows days:hours:min:sec." },
+    { "type": "checkbox", "id": "hide_when_over", "label": "Hide the bar when the sale is over", "default": true }
+  ],
+  "presets": [{ "name": "CM countdown bar" }] }
+{% endschema %}

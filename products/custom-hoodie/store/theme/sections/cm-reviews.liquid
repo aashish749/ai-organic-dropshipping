@@ -1,0 +1,128 @@
+{%- comment -%}
+  Own reviews wall (replaces Loox), Loox look. Reads metaobjects of the type set below
+  (fields: name, body, rating, photo, verified, optional date). Count + average are the REAL numbers.
+  Working controls: count button = star breakdown (click a row = only that rating), sliders button = sort + photos only,
+  Show more, click a card = review lightbox (prev/next, Esc, click outside closes).
+{%- endcomment -%}
+{%- assign mtype = section.settings.metaobject_type | default: 'hg_review' -%}
+{%- paginate shop.metaobjects[mtype].values by 250 -%}
+{%- assign reviews = shop.metaobjects[mtype].values -%}
+{%- if reviews.size > 0 -%}
+{%- liquid
+  assign rsum = 0
+  assign c1 = 0
+  assign c2 = 0
+  assign c3 = 0
+  assign c4 = 0
+  assign c5 = 0
+  for r in reviews
+    assign rv = r.rating.value | default: 5
+    assign rsum = rsum | plus: rv
+    case rv
+      when 1
+        assign c1 = c1 | plus: 1
+      when 2
+        assign c2 = c2 | plus: 1
+      when 3
+        assign c3 = c3 | plus: 1
+      when 4
+        assign c4 = c4 | plus: 1
+      else
+        assign c5 = c5 | plus: 1
+    endcase
+  endfor
+  assign ravg = rsum | times: 1.0 | divided_by: reviews.size
+  assign ravg_r = ravg | round
+-%}
+<section class="cm-reviews" id="reviews" data-cm-reviews data-per="{{ section.settings.per_page }}" data-step="{{ section.settings.more_step }}" data-showing="{{ section.settings.showing_label | escape }}" data-sort="{{ section.settings.default_sort }}">
+  <div class="cm-reviews__wrap">
+    <div class="cm-reviews__head">
+      <button type="button" class="cm-reviews__score" data-cm-rv-toggle="stars" aria-expanded="false">
+        <span class="cm-rstars" aria-label="{{ ravg | round: 1 }} / 5">{%- for s in (1..5) -%}{%- if s <= ravg_r -%}{% render 'cm-svg', icon: 'star' %}{%- else -%}<span class="is-empty" style="display:inline-flex">{% render 'cm-svg', icon: 'star-empty' %}</span>{%- endif -%}{%- endfor -%}</span>
+        <span>{{ reviews.size }} {{ section.settings.count_label }}</span>{% render 'cm-svg', icon: 'chev-down' %}
+      </button>
+      <div class="cm-reviews__tools">
+        <button type="button" class="cm-reviews__filter" data-cm-rv-toggle="sort" aria-expanded="false" aria-label="{{ section.settings.sort_title }}">{% render 'cm-svg', icon: 'sliders' %}</button>
+      </div>
+    </div>
+
+    <div class="cm-rv-panel" data-cm-rv-panel="stars" hidden>
+      <p class="cm-rv-panel__avg"><b>{{ ravg | round: 1 }}</b> / 5</p>
+      {%- assign counts = c5 | append: ',' | append: c4 | append: ',' | append: c3 | append: ',' | append: c2 | append: ',' | append: c1 | split: ',' -%}
+      {%- for c in counts -%}
+        {%- assign star = 6 | minus: forloop.index -%}
+        {%- assign pct = c | times: 100 | divided_by: reviews.size -%}
+        <button type="button" class="cm-rv-bar" data-cm-rv-star="{{ star }}"{% if c == '0' %} disabled{% endif %}>
+          <span class="cm-rv-bar__label">{{ star }} {% render 'cm-svg', icon: 'star' %}</span>
+          <span class="cm-rv-bar__track"><span style="width: {{ pct }}%"></span></span>
+          <span class="cm-rv-bar__count">{{ c }}</span>
+        </button>
+      {%- endfor -%}
+      <button type="button" class="cm-rv-link" data-cm-rv-star="0">{{ section.settings.all_label }}</button>
+    </div>
+
+    <div class="cm-rv-panel" data-cm-rv-panel="sort" hidden>
+      <p class="cm-rv-panel__title">{{ section.settings.sort_title }}</p>
+      <div class="cm-rv-chips" role="radiogroup">
+        <button type="button" class="cm-rv-chip is-on" data-cm-rv-sort="recent" role="radio" aria-checked="true">{{ section.settings.sort_recent }}</button>
+        <button type="button" class="cm-rv-chip" data-cm-rv-sort="high" role="radio" aria-checked="false">{{ section.settings.sort_high }}</button>
+        <button type="button" class="cm-rv-chip" data-cm-rv-sort="low" role="radio" aria-checked="false">{{ section.settings.sort_low }}</button>
+        <button type="button" class="cm-rv-chip" data-cm-rv-sort="photos" role="radio" aria-checked="false">{{ section.settings.sort_photos }}</button>
+      </div>
+      <label class="cm-rv-check"><input type="checkbox" data-cm-rv-photos> {{ section.settings.filter_label }}</label>
+    </div>
+
+    <p class="cm-rv-status" data-cm-rv-status hidden><span data-cm-rv-status-text></span> <button type="button" class="cm-rv-link" data-cm-rv-reset>{{ section.settings.clear_label }}</button></p>
+
+    <div class="cm-masonry" data-cm-masonry>
+      {%- for r in reviews -%}
+        {%- assign stars = r.rating.value | default: 5 -%}
+        <article class="cm-review" tabindex="0" role="button" data-i="{{ forloop.index0 }}" data-rating="{{ stars }}" data-date="{{ r.date.value | date: '%Y%m%d' | default: '0' }}" data-photo="{% if r.photo.value != blank %}1{% else %}0{% endif %}"{% if r.photo.value != blank %} data-full="{{ r.photo.value | image_url: width: 1200 }}"{% endif %}>
+          {%- if r.photo.value != blank -%}{%- assign alt = r.name.value | prepend: 'Photo from ' -%}{{ r.photo.value | image_url: width: 480 | image_tag: loading: 'lazy', alt: alt, widths: '240, 360, 480', sizes: '(min-width: 750px) 260px, 50vw' }}{%- endif -%}
+          <div class="cm-review__body">
+            <div class="cm-review__name">{{ r.name.value }}{%- if r.verified.value -%}<span class="cm-review__ver">{% render 'cm-svg', icon: 'verified' %}{{ section.settings.verified_label }}</span>{%- endif -%}</div>
+            {%- if r.date.value != blank -%}<div class="cm-review__date">{{ r.date.value | date: section.settings.date_format }}</div>{%- endif -%}
+            <span class="cm-rstars">{%- for s in (1..5) -%}{%- if s <= stars -%}{% render 'cm-svg', icon: 'star' %}{%- else -%}<span class="is-empty" style="display:inline-flex">{% render 'cm-svg', icon: 'star-empty' %}</span>{%- endif -%}{%- endfor -%}</span>
+            {%- if r.body.value != blank -%}<p class="cm-review__text">{{ r.body.value }}</p>{%- endif -%}
+          </div>
+        </article>
+      {%- endfor -%}
+    </div>
+    <div class="cm-reviews__more" data-cm-rv-morewrap><button type="button" data-cm-more>{{ section.settings.more_label }}</button></div>
+  </div>
+
+  <div class="cm-lightbox" data-cm-lightbox hidden role="dialog" aria-modal="true" aria-label="Review">
+    <div class="cm-lightbox__box">
+      <button type="button" class="cm-lightbox__close" data-cm-lb-close aria-label="Close">{% render 'cm-svg', icon: 'close' %}</button>
+      <div class="cm-lightbox__media" data-cm-lb-media></div>
+      <div class="cm-lightbox__body" data-cm-lb-body></div>
+      <button type="button" class="cm-lightbox__nav cm-lightbox__nav--prev" data-cm-lb-prev aria-label="Previous">{% render 'cm-svg', icon: 'arrow-left' %}</button>
+      <button type="button" class="cm-lightbox__nav cm-lightbox__nav--next" data-cm-lb-next aria-label="Next">{% render 'cm-svg', icon: 'arrow-right' %}</button>
+    </div>
+  </div>
+</section>
+{%- endif -%}
+{%- endpaginate -%}
+{% schema %}
+{ "name": "CM reviews", "tag": "div",
+  "settings": [
+    { "type": "text", "id": "metaobject_type", "label": "Metaobject type", "default": "hg_review", "info": "Fields: name, body, rating, photo, verified (+ optional date)" },
+    { "type": "range", "id": "per_page", "label": "Reviews shown at first", "min": 4, "max": 40, "step": 2, "default": 20 },
+    { "type": "range", "id": "more_step", "label": "Added per Show more click", "min": 2, "max": 20, "step": 2, "default": 10 },
+    { "type": "text", "id": "count_label", "label": "Count label", "default": "Reviews" },
+    { "type": "text", "id": "verified_label", "label": "Verified label", "default": "Verified" },
+    { "type": "text", "id": "date_format", "label": "Date format", "default": "%d/%m/%Y" },
+    { "type": "text", "id": "all_label", "label": "Show all ratings", "default": "Show all reviews" },
+    { "type": "select", "id": "default_sort", "label": "Default order", "default": "photos", "options": [ { "value": "photos", "label": "Photos first (like Loox)" }, { "value": "recent", "label": "Most recent" }, { "value": "high", "label": "Highest rating" } ] },
+    { "type": "text", "id": "sort_title", "label": "Sort title", "default": "Sort by" },
+    { "type": "text", "id": "sort_recent", "label": "Sort: recent", "default": "Most recent" },
+    { "type": "text", "id": "sort_high", "label": "Sort: highest", "default": "Highest rating" },
+    { "type": "text", "id": "sort_low", "label": "Sort: lowest", "default": "Lowest rating" },
+    { "type": "text", "id": "sort_photos", "label": "Sort: photos first", "default": "Photos first" },
+    { "type": "text", "id": "filter_label", "label": "Photos only label", "default": "Only reviews with photos" },
+    { "type": "text", "id": "showing_label", "label": "Filter status ([n], [stars])", "default": "Showing [n] reviews" },
+    { "type": "text", "id": "clear_label", "label": "Clear filter", "default": "Clear" },
+    { "type": "text", "id": "more_label", "label": "Show more text", "default": "Show more reviews" }
+  ],
+  "presets": [{ "name": "CM reviews" }] }
+{% endschema %}

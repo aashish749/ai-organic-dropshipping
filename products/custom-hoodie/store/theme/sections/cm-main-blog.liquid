@@ -1,0 +1,5 @@
+<section class="cm-basic"><div class="cm-page cm-basic__inner">
+  <h1 class="cm-title">{{ blog.title }}</h1>
+  {%- for a in blog.articles -%}<p><a href="{{ a.url }}">{{ a.title }}</a></p>{%- endfor -%}
+</div></section>
+{% schema %}{ "name": "CM blog", "tag": "div", "settings": [] }{% endschema %}

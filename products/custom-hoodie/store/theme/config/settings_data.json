@@ -1,0 +1,12 @@
+{
+  "current": {
+    "type_font": "poppins_n4",
+    "cm_palette": "6"
+  },
+  "presets": {
+    "Default": {
+      "type_font": "poppins_n4",
+      "cm_palette": "6"
+    }
+  }
+}

@@ -1,0 +1,6 @@
+<section class="cm-basic"><div class="cm-page cm-basic__inner">
+  <h1 class="cm-title" style="text-align:center">{{ 'cm.search' | t }}</h1>
+  <form action="{{ routes.search_url }}" method="get" class="cm-search"><input type="search" name="q" value="{{ search.terms | escape }}" placeholder="{{ 'cm.search' | t }}"><input type="hidden" name="type" value="product"><button class="cm-btn" type="submit">{{ 'cm.search' | t }}</button></form>
+  {%- if search.performed -%}<div class="cm-grid">{%- for p in search.results -%}{%- if p.object_type == 'product' -%}{% render 'cm-card', p: p %}{%- endif -%}{%- endfor -%}</div>{%- endif -%}
+</div></section>
+{% schema %}{ "name": "CM search", "tag": "div", "settings": [] }{% endschema %}

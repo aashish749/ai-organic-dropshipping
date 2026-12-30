@@ -1,0 +1,31 @@
+{
+ "robe": {
+  "id": "gid://shopify/Product/15698910740629",
+  "handle": "robe-for-two-theme-test",
+  "variants": {
+   "Cuddle Basic": "gid://shopify/ProductVariant/69394894979221",
+   "Cuddle Premium": "gid://shopify/ProductVariant/69394895011989"
+  }
+ },
+ "gift1": {
+  "id": "gid://shopify/Product/15698910970005",
+  "handle": "question-dare-game-theme-test",
+  "variants": {
+   "Default Title": "gid://shopify/ProductVariant/69394898583701"
+  }
+ },
+ "gift2": {
+  "id": "gid://shopify/Product/15698911133845",
+  "handle": "priority-shipping-theme-test",
+  "variants": {
+   "Default Title": "gid://shopify/ProductVariant/69394902089877"
+  }
+ },
+ "gift3": {
+  "id": "gid://shopify/Product/15698911264917",
+  "handle": "diy-love-coupons-theme-test",
+  "variants": {
+   "Default Title": "gid://shopify/ProductVariant/69394905104533"
+  }
+ }
+}

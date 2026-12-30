@@ -1,0 +1,29 @@
+{%- comment -%}
+  Announcement bar like clingmates: one message at a time, centered, never a marquee.
+  One message = static. Several = they slide in one after another every N seconds (like their autoplay slider).
+{%- endcomment -%}
+{%- if section.blocks.size > 0 -%}
+<div class="cm-announcement">
+  <div class="cm-page">
+    <div class="cm-ann" data-cm-ann data-speed="{{ section.settings.speed }}">
+      <ul class="cm-ann__track" role="list">
+        {%- for block in section.blocks -%}
+          <li class="cm-ann__slide{% if forloop.first %} is-active{% endif %}" {{ block.shopify_attributes }}>
+            {%- if block.settings.link != blank -%}<a href="{{ block.settings.link }}">{{ block.settings.text }}</a>{%- else -%}<p>{{ block.settings.text }}</p>{%- endif -%}
+          </li>
+        {%- endfor -%}
+      </ul>
+    </div>
+  </div>
+</div>
+{%- endif -%}
+{% schema %}
+{ "name": "CM announcement bar", "tag": "div",
+  "settings": [
+    { "type": "range", "id": "speed", "label": "Seconds per message (only with 2+ messages)", "min": 2, "max": 15, "step": 1, "default": 5 }
+  ],
+  "blocks": [{ "type": "text", "name": "Message", "settings": [
+    { "type": "text", "id": "text", "label": "Text", "default": "🏷️ LAST 20 UNITS – 30% OFF 🏷️" },
+    { "type": "url", "id": "link", "label": "Link" } ] }],
+  "presets": [{ "name": "CM announcement bar", "blocks": [{ "type": "text" }] }] }
+{% endschema %}

@@ -1,0 +1,45 @@
+{
+ "type": "footer",
+ "name": "CM footer group",
+ "sections": {
+  "footer_divider": {
+   "type": "cm-divider",
+   "settings": {
+    "top_role": "bg",
+    "wave_role": "bg2",
+    "top_color": "#ffffff",
+    "wave_color": "#f8c9cc",
+    "flip": false
+   }
+  },
+  "footer": {
+   "type": "cm-footer",
+   "settings": {
+    "show_payment": true,
+    "payment_list": "",
+    "show_policies": true,
+    "language_label": "Language"
+   }
+  },
+  "cart_drawer": {
+   "type": "cm-cart-drawer",
+   "settings": {
+    "title": "Your Cart",
+    "save_text": "(You save [amount])",
+    "gifts_title": "Your free gifts ([count])",
+    "free_text": "FREE",
+    "savings_label": "Savings",
+    "subtotal_label": "Subtotal",
+    "checkout_label": "Check out",
+    "empty_text": "Your cart is empty",
+    "continue_text": "Continue shopping",
+    "payment_list": "visa,master,paypal,apple_pay,klarna,google_pay"
+   }
+  }
+ },
+ "order": [
+  "footer_divider",
+  "footer",
+  "cart_drawer"
+ ]
+}

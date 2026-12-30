@@ -1,0 +1,600 @@
+{
+ "sections": {
+  "main": {
+   "type": "cm-product",
+   "blocks": {
+    "rating": {
+     "type": "rating",
+     "settings": {
+      "rating": 5,
+      "text": "[avg]/5 | [count] reviews",
+      "from_reviews": true,
+      "metaobject_type": "door_review"
+     }
+    },
+    "title": {
+     "type": "title",
+     "settings": {
+      "title": ""
+     }
+    },
+    "lines": {
+     "type": "lines",
+     "settings": {
+      "text": "<p>🚪 Turns a plain door into your dream door</p><p>⚡ Slips on in 60 seconds, no tools</p><p>🧺 Stretch fabric, machine washable</p>"
+     }
+    },
+    "offer_head": {
+     "type": "offer_heading",
+     "settings": {
+      "text": "NEW YEAR SALE"
+     }
+    },
+    "tier_1": {
+     "type": "tier",
+     "settings": {
+      "title": "<p>Buy 1</p>",
+      "subtitle": "+ shipping",
+      "variant_position": 1,
+      "quantity": 1,
+      "gifts_unlocked": 1,
+      "badge": "",
+      "benefits": "Shipping Protection",
+      "locked": "Free shipping\nLifetime Fit Guarantee\nPriority Production",
+      "bundle_percent": 0,
+      "show_picker": false,
+      "selected": false
+     }
+    },
+    "tier_2": {
+     "type": "tier",
+     "settings": {
+      "title": "<p>Buy 2 – mix any designs</p>",
+      "subtitle": "",
+      "variant_position": 1,
+      "quantity": 2,
+      "gifts_unlocked": 3,
+      "badge": "BEST VALUE",
+      "benefits": "FREE shipping\nPick any 2 designs\nAll 3 free gifts",
+      "locked": "",
+      "bundle_percent": 9.64,
+      "show_picker": true,
+      "selected": true
+     }
+    },
+    "gift1": {
+     "type": "gift",
+     "settings": {
+      "title": "Shipping Protection",
+      "image": "shopify://shop_images/dc-gift-shipping-protection.jpg",
+      "value": "",
+      "value_cents": 495,
+      "order_text": "Shipping Protection (free reship if lost or damaged in transit)",
+      "label": "Free",
+      "locked_text": "Locked"
+     }
+    },
+    "gift2": {
+     "type": "gift",
+     "settings": {
+      "title": "Lifetime Fit Guarantee",
+      "image": "shopify://shop_images/dc-gift-lifetime-fit-guarantee.jpg",
+      "value": "",
+      "value_cents": 995,
+      "order_text": "Lifetime Fit Guarantee (free replacement if it doesn't fit)",
+      "label": "Free",
+      "locked_text": "Locked"
+     }
+    },
+    "gift3": {
+     "type": "gift",
+     "settings": {
+      "title": "Priority Production",
+      "image": "shopify://shop_images/dc-gift-skip-the-line.jpg",
+      "value": "",
+      "value_cents": 500,
+      "order_text": "Priority Production (printed first)",
+      "label": "Free",
+      "locked_text": "Locked"
+     }
+    },
+    "picker": {
+     "type": "design_picker",
+     "settings": {
+      "heading": "Tap a design for your 2nd door",
+      "same_label": "Same design",
+      "choose_label": "Choose this design",
+      "chosen_label": "✓ Chosen – done",
+      "chosen_prefix": "2nd door",
+      "change_label": "Change",
+      "collection": "all-products",
+      "limit": 24
+     }
+    },
+    "atc": {
+     "type": "buy_button",
+     "settings": {
+      "label": "Add to cart"
+     }
+    },
+    "pay": {
+     "type": "payment",
+     "settings": {
+      "list": "visa,master,paypal,apple_pay,klarna,google_pay"
+     }
+    },
+    "urgency": {
+     "type": "urgency",
+     "settings": {
+      "strong": "Sale ends in [timer]",
+      "rest": "then back to full price"
+     }
+    },
+    "quote1": {
+     "type": "quote",
+     "settings": {
+      "image": "shopify://shop_images/dc-avatar-1.jpg",
+      "text": "I have bought 3 and will continue to buy more when they have more design's for my Team. They work great for my Football Room.",
+      "author": "Terry W.",
+      "rating": 5
+     }
+    },
+    "quote2": {
+     "type": "quote",
+     "settings": {
+      "image": "shopify://shop_images/dc-avatar-2.jpg",
+      "text": "Looks fantastic. Was more than easy to install and we have received nothing but complements on its appearance.",
+      "author": "Dennis R.",
+      "rating": 5
+     }
+    },
+    "quote3": {
+     "type": "quote",
+     "settings": {
+      "image": "shopify://shop_images/dc-avatar-3.jpg",
+      "text": "It's not often that an online product looks just like it's picture and is as easy to install as claimed. But this one achieves both.",
+      "author": "Steven C.",
+      "rating": 5
+     }
+    },
+    "acc1": {
+     "type": "accordion",
+     "settings": {
+      "icon": "local_shipping",
+      "title": "Shipping & Delivery",
+      "content": "<p>Buy 2 or more and shipping is free. A single door cover ships for $5 (€5 in Europe).</p><p>Your order is made and dispatched in 1–3 business days, then delivered in about 5–9 business days. The tracking link comes by email.</p>"
+     }
+    },
+    "acc2": {
+     "type": "accordion",
+     "settings": {
+      "icon": "verified_user",
+      "title": "30-Day Returns",
+      "content": "<p>Not happy? Tell us within 30 days of delivery and we refund or replace it. Arrived damaged? We send a new one.</p>"
+     }
+    },
+    "acc3": {
+     "type": "accordion",
+     "settings": {
+      "icon": "straighten",
+      "title": "Size & Fit",
+      "content": "<p>One size: about 81 × 200 cm (32 × 79 in) of stretch fabric with elastic edges.</p><p>It fits most standard interior doors, usually 76–86 cm (30–34 in) wide and 198–203 cm (78–80 in) tall. You cut one small slit for the handle.</p>"
+     }
+    },
+    "row_head": {
+     "type": "heading",
+     "settings": {
+      "text": "Made for fan rooms"
+     }
+    },
+    "room1": {
+     "type": "video",
+     "settings": {
+      "image": "shopify://shop_images/dc-room-red-devil-teen-bedroom.jpg"
+     }
+    },
+    "room2": {
+     "type": "video",
+     "settings": {
+      "image": "shopify://shop_images/dc-room-barcelona-kid-arms-up.jpg"
+     }
+    },
+    "room3": {
+     "type": "video",
+     "settings": {
+      "image": "shopify://shop_images/dc-room-liverpool-gaming-room-evening.jpg"
+     }
+    },
+    "room4": {
+     "type": "video",
+     "settings": {
+      "image": "shopify://shop_images/dc-room-chelsea-hallway-dog.jpg"
+     }
+    },
+    "room5": {
+     "type": "video",
+     "settings": {
+      "image": "shopify://shop_images/dc-room-psg-apartment-low-angle.jpg"
+     }
+    },
+    "room6": {
+     "type": "video",
+     "settings": {
+      "image": "shopify://shop_images/dc-room-arsenal-handle-closeup-flash.jpg"
+     }
+    },
+    "room7": {
+     "type": "video",
+     "settings": {
+      "image": "shopify://shop_images/dc-room-mbappe-door-ajar-lamp.jpg"
+     }
+    },
+    "room8": {
+     "type": "video",
+     "settings": {
+      "image": "shopify://shop_images/dc-room-real-madrid-squad-mirror-selfie.jpg"
+     }
+    }
+   },
+   "block_order": [
+    "rating",
+    "title",
+    "lines",
+    "offer_head",
+    "tier_1",
+    "tier_2",
+    "gift1",
+    "gift2",
+    "gift3",
+    "picker",
+    "atc",
+    "pay",
+    "urgency",
+    "quote1",
+    "quote2",
+    "quote3",
+    "acc1",
+    "acc2",
+    "acc3",
+    "row_head",
+    "room1",
+    "room2",
+    "room3",
+    "room4",
+    "room5",
+    "room6",
+    "room7",
+    "room8"
+   ],
+   "settings": {
+    "media_ratio": "3 / 4",
+    "sticky": true,
+    "sticky_label": "Add to cart"
+   }
+  },
+  "div_a": {
+   "type": "cm-divider",
+   "settings": {
+    "top_role": "bg",
+    "wave_role": "bg2",
+    "top_color": "#ffffff",
+    "wave_color": "#f8c9cc",
+    "flip": false
+   }
+  },
+  "ticker_1": {
+   "type": "cm-ticker",
+   "settings": {
+    "speed": 40,
+    "repeat": 6
+   },
+   "blocks": {
+    "t1": {
+     "type": "text",
+     "settings": {
+      "text": "🚚 Free Shipping on 2"
+     }
+    },
+    "t2": {
+     "type": "text",
+     "settings": {
+      "text": "⚡ 60-Second Install"
+     }
+    },
+    "t3": {
+     "type": "text",
+     "settings": {
+      "text": "🎁 Free Gifts"
+     }
+    }
+   },
+   "block_order": [
+    "t1",
+    "t2",
+    "t3"
+   ]
+  },
+  "div_b": {
+   "type": "cm-divider",
+   "settings": {
+    "top_role": "band",
+    "wave_role": "bg2",
+    "top_color": "#ffffff",
+    "wave_color": "#f8c9cc",
+    "flip": true
+   }
+  },
+  "desc": {
+   "type": "cm-band",
+   "settings": {
+    "eyebrow": "2-minute makeover",
+    "heading": "Pull it over. That's it.",
+    "text": "<p>The stretch fabric slips over your door like a fitted sheet.</p><p>Elastic edges grip all four sides, so it sits tight and flat.</p>",
+    "button": "Shop now",
+    "link": "",
+    "flip": false,
+    "image": "shopify://shop_images/red-devil-legend-door-cover-hq-pulling-on_7fac9333-eb2c-40c3-8de2-3e9dc51ade96.png"
+   }
+  },
+  "div_c": {
+   "type": "cm-divider",
+   "settings": {
+    "top_role": "band",
+    "wave_role": "bg",
+    "top_color": "#ffffff",
+    "wave_color": "#f8c9cc",
+    "flip": false
+   }
+  },
+  "more": {
+   "type": "cm-more",
+   "settings": {
+    "heading": "More designs",
+    "collection": "all-products",
+    "limit": 16
+   }
+  },
+  "div_more": {
+   "type": "cm-divider",
+   "settings": {
+    "top_role": "bg",
+    "wave_role": "bg2",
+    "top_color": "#ffffff",
+    "wave_color": "#f8c9cc",
+    "flip": false
+   }
+  },
+  "faq": {
+   "type": "cm-faq",
+   "settings": {
+    "heading": "FAQs"
+   },
+   "blocks": {
+    "q1": {
+     "type": "question",
+     "settings": {
+      "icon": "help",
+      "question": "Will it fit my door?",
+      "answer": "<p>It fits most standard interior doors (about 76–86 cm / 30–34 in wide and 198–203 cm / 78–80 in tall). The stretch fabric and elastic edges adjust to small differences in size and thickness.</p>"
+     }
+    },
+    "q2": {
+     "type": "question",
+     "settings": {
+      "icon": "help",
+      "question": "Will it damage my door?",
+      "answer": "<p>No. Nothing sticks to the door: no glue, no tape, no nails. It comes off without leaving a mark.</p>"
+     }
+    },
+    "q3": {
+     "type": "question",
+     "settings": {
+      "icon": "help",
+      "question": "Can I wash it?",
+      "answer": "<p>Yes. Machine wash cold on a gentle cycle and hang it to dry.</p>"
+     }
+    },
+    "q4": {
+     "type": "question",
+     "settings": {
+      "icon": "help",
+      "question": "What about the door handle?",
+      "answer": "<p>Pull the cover on, find the handle with your hand and cut one small slit. Push the handle through and the door opens and closes as usual.</p>"
+     }
+    },
+    "q5": {
+     "type": "question",
+     "settings": {
+      "icon": "help",
+      "question": "How long does shipping take?",
+      "answer": "<p>Orders are made and dispatched in 1–3 business days, then delivered in about 5–9 business days with tracking. Shipping is free when you buy 2 or more.</p>"
+     }
+    },
+    "q6": {
+     "type": "question",
+     "settings": {
+      "icon": "help",
+      "question": "Can I return it?",
+      "answer": "<p>Yes. You have 30 days from delivery. Tell us and we refund or replace it.</p>"
+     }
+    }
+   },
+   "block_order": [
+    "q1",
+    "q2",
+    "q3",
+    "q4",
+    "q5",
+    "q6"
+   ]
+  },
+  "div_h": {
+   "type": "cm-divider",
+   "settings": {
+    "top_role": "bg",
+    "wave_role": "bg2",
+    "top_color": "#ffffff",
+    "wave_color": "#f8c9cc",
+    "flip": true
+   }
+  },
+  "rooms": {
+   "type": "cm-rooms",
+   "settings": {
+    "heading": "See it in real rooms"
+   },
+   "blocks": {
+    "r1": {
+     "type": "image",
+     "settings": {
+      "image": "shopify://shop_images/dc-real-room-01-red-devil-teen-bedroom-night.jpg",
+      "alt": "Door cover in a room"
+     }
+    },
+    "r2": {
+     "type": "image",
+     "settings": {
+      "image": "shopify://shop_images/dc-real-room-02-real-madrid-kids-room-day.jpg",
+      "alt": "Door cover in a room"
+     }
+    },
+    "r3": {
+     "type": "image",
+     "settings": {
+      "image": "shopify://shop_images/dc-real-room-03-blaugrana-game-room.jpg",
+      "alt": "Door cover in a room"
+     }
+    },
+    "r4": {
+     "type": "image",
+     "settings": {
+      "image": "shopify://shop_images/dc-real-room-04-never-walk-alone-dorm.jpg",
+      "alt": "Door cover in a room"
+     }
+    },
+    "r5": {
+     "type": "image",
+     "settings": {
+      "image": "shopify://shop_images/dc-real-room-05-north-london-hallway.jpg",
+      "alt": "Door cover in a room"
+     }
+    },
+    "r6": {
+     "type": "image",
+     "settings": {
+      "image": "shopify://shop_images/dc-real-room-06-bavarian-teen-room-ajar.jpg",
+      "alt": "Door cover in a room"
+     }
+    },
+    "r7": {
+     "type": "image",
+     "settings": {
+      "image": "shopify://shop_images/dc-real-room-07-bavarian-striker-loft.jpg",
+      "alt": "Door cover in a room"
+     }
+    },
+    "r8": {
+     "type": "image",
+     "settings": {
+      "image": "shopify://shop_images/dc-real-room-09-royal-white-squad-game-room.jpg",
+      "alt": "Door cover in a room"
+     }
+    },
+    "r9": {
+     "type": "image",
+     "settings": {
+      "image": "shopify://shop_images/dc-real-room-10-blaugrana-teen-room-evening.jpg",
+      "alt": "Door cover in a room"
+     }
+    },
+    "r10": {
+     "type": "image",
+     "settings": {
+      "image": "shopify://shop_images/dc-real-room-11-number-10-dorm-desk.jpg",
+      "alt": "Door cover in a room"
+     }
+    },
+    "r11": {
+     "type": "image",
+     "settings": {
+      "image": "shopify://shop_images/dc-real-room-12-red-devil-hallway-day.jpg",
+      "alt": "Door cover in a room"
+     }
+    },
+    "r12": {
+     "type": "image",
+     "settings": {
+      "image": "shopify://shop_images/dc-real-room-13-real-madrid-teen-mirror.jpg",
+      "alt": "Door cover in a room"
+     }
+    },
+    "r13": {
+     "type": "image",
+     "settings": {
+      "image": "shopify://shop_images/dc-real-room-14-royal-white-dark-game-room.jpg",
+      "alt": "Door cover in a room"
+     }
+    },
+    "r14": {
+     "type": "image",
+     "settings": {
+      "image": "shopify://shop_images/dc-real-room-15-number-10-silver-kids-room.jpg",
+      "alt": "Door cover in a room"
+     }
+    }
+   },
+   "block_order": [
+    "r1",
+    "r2",
+    "r3",
+    "r4",
+    "r5",
+    "r6",
+    "r7",
+    "r8",
+    "r9",
+    "r10",
+    "r11",
+    "r12",
+    "r13",
+    "r14"
+   ]
+  },
+  "reviews": {
+   "type": "cm-reviews",
+   "settings": {
+    "metaobject_type": "door_review",
+    "per_page": 20,
+    "more_step": 10,
+    "default_sort": "photos",
+    "count_label": "Reviews",
+    "all_label": "Show all reviews",
+    "sort_title": "Sort by",
+    "sort_recent": "Most recent",
+    "sort_high": "Highest rating",
+    "sort_low": "Lowest rating",
+    "sort_photos": "Photos first",
+    "filter_label": "Only reviews with photos",
+    "showing_label": "Showing [n] reviews",
+    "clear_label": "Clear",
+    "more_label": "Show more reviews",
+    "verified_label": "Verified",
+    "date_format": "%d/%m/%Y"
+   }
+  }
+ },
+ "order": [
+  "main",
+  "div_a",
+  "ticker_1",
+  "div_b",
+  "desc",
+  "div_c",
+  "more",
+  "div_more",
+  "faq",
+  "div_h",
+  "rooms",
+  "reviews"
+ ]
+}

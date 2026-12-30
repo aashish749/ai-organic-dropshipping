@@ -1,0 +1,5 @@
+<section class="cm-basic"><div class="cm-page cm-basic__inner">
+  <h1 class="cm-title" style="text-align:center">{{ 'cm.collections' | t }}</h1>
+  <div class="cm-grid">{%- for c in collections -%}<a class="cm-card" href="{{ c.url }}"><div class="cm-card__img">{%- if c.featured_image -%}{{ c.featured_image | image_url: width: 600 | image_tag: loading: 'lazy', alt: c.title }}{%- endif -%}</div><div class="cm-card__title">{{ c.title }}</div></a>{%- endfor -%}</div>
+</div></section>
+{% schema %}{ "name": "CM collections", "tag": "div", "settings": [] }{% endschema %}

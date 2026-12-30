@@ -1,0 +1,38 @@
+{%- liquid
+  assign top = section.settings.top_color
+  assign wave = section.settings.wave_color
+  if section.settings.top_role == 'bg'
+    assign top = 'var(--cm-bg)'
+  elsif section.settings.top_role == 'bg2'
+    assign top = 'var(--cm-bg-2)'
+  elsif section.settings.top_role == 'band'
+    assign top = 'var(--cm-band)'
+  endif
+  if section.settings.wave_role == 'bg'
+    assign wave = 'var(--cm-bg)'
+  elsif section.settings.wave_role == 'bg2'
+    assign wave = 'var(--cm-bg-2)'
+  elsif section.settings.wave_role == 'band'
+    assign wave = 'var(--cm-band)'
+  endif
+-%}
+<div class="cm-divider{% if section.settings.flip %} cm-divider--flip{% endif %}" style="--cm-divider-top: {{ top }}; --cm-divider-wave: {{ wave }};">
+  <svg viewBox="0 24 150 28" preserveAspectRatio="none" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <defs><path id="cm-wave-{{ section.id }}" d="M-160 44c30 0 58-18 88-18s 58 18 88 18 58-18 88-18 58 18 88 18 v44h-352z"/></defs>
+    <g class="w1"><use xlink:href="#cm-wave-{{ section.id }}" x="50" y="3" fill="currentColor"/></g>
+    <g class="w2"><use xlink:href="#cm-wave-{{ section.id }}" x="50" y="0" fill="currentColor"/></g>
+    <g class="w3"><use xlink:href="#cm-wave-{{ section.id }}" x="50" y="9" fill="currentColor"/></g>
+    <g class="w4"><use xlink:href="#cm-wave-{{ section.id }}" x="50" y="6" fill="currentColor"/></g>
+  </svg>
+</div>
+{% schema %}
+{ "name": "CM wave divider", "tag": "div",
+  "settings": [
+    { "type": "select", "id": "top_role", "label": "Background", "default": "bg", "options": [ { "value": "bg", "label": "Page background (palette)" }, { "value": "bg2", "label": "Band color (palette)" }, { "value": "band", "label": "Dark band (description)" }, { "value": "custom", "label": "Custom color below" } ] },
+    { "type": "select", "id": "wave_role", "label": "Wave", "default": "bg2", "options": [ { "value": "bg", "label": "Page background (palette)" }, { "value": "bg2", "label": "Band color (palette)" }, { "value": "band", "label": "Dark band (description)" }, { "value": "custom", "label": "Custom color below" } ] },
+    { "type": "color", "id": "top_color", "label": "Custom background", "default": "#ffffff" },
+    { "type": "color", "id": "wave_color", "label": "Custom wave", "default": "#f8c9cc" },
+    { "type": "checkbox", "id": "flip", "label": "Flip (wave color on top)", "default": false }
+  ],
+  "presets": [{ "name": "CM wave divider" }] }
+{% endschema %}

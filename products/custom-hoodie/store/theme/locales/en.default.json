@@ -1,0 +1,25 @@
+{
+  "cm": {
+    "skip": "Skip to content",
+    "menu": "Menu",
+    "log_in": "Log in",
+    "sold_out": "Sold out",
+    "not_found": "Page not found",
+    "continue": "Continue shopping",
+    "collections": "Collections",
+    "search": "Search",
+    "your_cart": "Your Cart",
+    "subtotal": "Subtotal",
+    "checkout": "Check out",
+    "cart_empty": "Your cart is empty",
+    "enlarge": "Enlarge photo",
+    "days_short": "d"
+  },
+  "hg": {
+    "cookie_title": "Cookies",
+    "cookie_text": "We use cookies to make the store work and to improve your visit.",
+    "cookie_more": "Learn more",
+    "cookie_decline": "Decline",
+    "cookie_accept": "Accept"
+  }
+}

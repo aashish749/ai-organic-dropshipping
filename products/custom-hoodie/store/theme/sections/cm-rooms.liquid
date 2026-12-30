@@ -1,0 +1,33 @@
+{%- comment -%} Photo row: swipe row on mobile, grid on desktop, tap = enlarge (prev/next, Esc, tap outside). Not customer photos. {%- endcomment -%}
+{%- if section.blocks.size > 0 -%}
+<section class="cm-rooms" data-cm-rooms>
+  <div class="cm-page">
+    {%- if section.settings.heading != blank -%}<h2 class="cm-h2">{{ section.settings.heading }}</h2>{%- endif -%}
+    <ul class="cm-rooms__list" role="list">
+      {%- for block in section.blocks -%}
+        {%- if block.settings.image != blank -%}
+          <li class="cm-rooms__item" {{ block.shopify_attributes }}>
+            <button type="button" class="cm-rooms__btn" data-full="{{ block.settings.image | image_url: width: 1400 }}" aria-label="{{ 'cm.enlarge' | t }} {{ forloop.index }}">
+              {{ block.settings.image | image_url: width: 600 | image_tag: loading: 'lazy', widths: '300, 450, 600', sizes: '(min-width: 750px) 20vw, 45vw', alt: block.settings.alt }}
+            </button>
+          </li>
+        {%- endif -%}
+      {%- endfor -%}
+    </ul>
+  </div>
+  <div class="cm-lightbox cm-rooms__lb has-media" data-cm-rooms-lb hidden role="dialog" aria-modal="true">
+    <div class="cm-lightbox__box">
+      <button type="button" class="cm-lightbox__close" data-cm-rl-close aria-label="Close">{% render 'cm-svg', icon: 'close' %}</button>
+      <div class="cm-lightbox__media"><img data-cm-rl-img alt=""></div>
+      <button type="button" class="cm-lightbox__nav cm-lightbox__nav--prev" data-cm-rl-prev aria-label="Previous">{% render 'cm-svg', icon: 'arrow-left' %}</button>
+      <button type="button" class="cm-lightbox__nav cm-lightbox__nav--next" data-cm-rl-next aria-label="Next">{% render 'cm-svg', icon: 'arrow-right' %}</button>
+    </div>
+  </div>
+</section>
+{%- endif -%}
+{% schema %}
+{ "name": "CM photo row (rooms)", "tag": "div",
+  "settings": [ { "type": "text", "id": "heading", "label": "Heading", "default": "See it in real rooms" } ],
+  "blocks": [ { "type": "image", "name": "Image", "settings": [ { "type": "image_picker", "id": "image", "label": "Image" }, { "type": "text", "id": "alt", "label": "Alt text" } ] } ],
+  "presets": [{ "name": "CM photo row (rooms)" }] }
+{% endschema %}

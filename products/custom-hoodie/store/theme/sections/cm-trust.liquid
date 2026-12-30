@@ -1,0 +1,20 @@
+<section class="cm-trust">
+  <div class="cm-trust__media">
+    {%- if section.settings.image != blank -%}
+      {{ section.settings.image | image_url: width: 3000 | image_tag: loading: 'lazy', widths: '390, 750, 1100, 1500, 2000, 3000', sizes: '100vw', alt: section.settings.image.alt | default: section.settings.heading }}
+    {%- else -%}{{ 'lifestyle-2' | placeholder_svg_tag }}{%- endif -%}
+  </div>
+  <div class="cm-trust__box">
+    {%- if section.settings.heading != blank -%}<h2 class="cm-h2">{{ section.settings.heading }}</h2>{%- endif -%}
+    <div class="cm-trust__text">{{ section.settings.text }}</div>
+  </div>
+</section>
+{% schema %}
+{ "name": "CM guarantee banner", "tag": "div",
+  "settings": [
+    { "type": "image_picker", "id": "image", "label": "Image (square)" },
+    { "type": "text", "id": "heading", "label": "Heading", "default": "Every Cuddle, Backed" },
+    { "type": "richtext", "id": "text", "label": "Text", "default": "<p><strong>Brand</strong> is backed by a <strong>30-Day</strong> Guarantee.</p>" }
+  ],
+  "presets": [{ "name": "CM guarantee banner" }] }
+{% endschema %}

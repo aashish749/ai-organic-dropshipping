@@ -1,0 +1,3 @@
+{%- comment -%} Payment icons. list = comma list of Shopify payment types (visa,master,...) or blank = shop.enabled_payment_types {%- endcomment -%}
+{%- if list != blank -%}{%- assign types = list | remove: ' ' | split: ',' -%}{%- else -%}{%- assign types = shop.enabled_payment_types -%}{%- endif -%}
+<ul class="cm-pay" role="list">{%- for type in types -%}<li>{{ type | payment_type_svg_tag: class: 'cm-pay__icon' }}</li>{%- endfor -%}</ul>

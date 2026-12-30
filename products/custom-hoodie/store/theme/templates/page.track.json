@@ -1,0 +1,19 @@
+{
+ "sections": {
+  "main": {
+   "type": "cm-track",
+   "settings": {
+    "heading": "Track your order",
+    "sub": "Enter your tracking number to see where your order is.",
+    "label": "Tracking number",
+    "placeholder": "e.g. YT2412345678901234",
+    "error": "Please enter your tracking number.",
+    "button": "Track my order",
+    "help": "<p>Your tracking number is in your shipping confirmation email. Can't find it? <a href=\"/pages/contact\">Contact us</a> and we'll help right away.</p>"
+   }
+  }
+ },
+ "order": [
+  "main"
+ ]
+}

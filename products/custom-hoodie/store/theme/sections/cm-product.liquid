@@ -1,0 +1,351 @@
+{%- comment -%}
+  Main product section (Clingmates layout): gallery left / buy box right, everything below editable as blocks.
+  Consecutive blocks of the same kind are grouped: tier -> one offer list, gift -> one gift row,
+  quote -> one testimonial slider, video -> one video slider.
+  Tier = variant (by position) of this product or of another product, x quantity. Tier "unlocks" the first N gifts.
+  A gift with a product set is added to the cart (qty 1, property _gift) when it is unlocked.
+{%- endcomment -%}
+{%- liquid
+  if section.settings.product != blank
+    assign product = section.settings.product
+  endif
+  assign sid = section.id
+  assign media_list = product.media
+  assign first_tier_index = -1
+  assign default_tier = 0
+  assign tier_i = 0
+  for block in section.blocks
+    if block.type == 'tier'
+      if block.settings.selected
+        assign default_tier = tier_i
+      endif
+      assign tier_i = tier_i | plus: 1
+    endif
+  endfor
+-%}
+<section class="cm-product" data-cm-product data-section="{{ sid }}" style="--cm-media-ratio: {{ section.settings.media_ratio | default: '1 / 1' }};">
+  <div class="cm-page">
+    <div class="cm-product__grid">
+      {%- comment -%} ---------- gallery ---------- {%- endcomment -%}
+      <div class="cm-product__media">
+        <div class="cm-gallery" data-cm-gallery>
+          <div class="cm-gallery__main">
+            <ul class="cm-gallery__slides" data-cm-slides>
+              {%- for m in media_list -%}
+                <li class="cm-gallery__slide" data-index="{{ forloop.index0 }}">
+                  {%- if forloop.first -%}{%- assign ld = 'eager' -%}{%- else -%}{%- assign ld = 'lazy' -%}{%- endif -%}
+                  {%- if m.media_type == 'image' -%}
+                    {{ m | image_url: width: 1946 | image_tag: widths: '390, 493, 750, 845, 1100, 1500, 1946', sizes: '(min-width: 750px) 60vw, 100vw', loading: ld, alt: m.alt | default: product.title }}
+                  {%- elsif m.media_type == 'video' -%}
+                    {{ m | video_tag: autoplay: true, loop: true, muted: true, playsinline: true, controls: false }}
+                  {%- else -%}
+                    {{ m | media_tag }}
+                  {%- endif -%}
+                </li>
+              {%- else -%}
+                <li class="cm-gallery__slide">{{ 'product-1' | placeholder_svg_tag }}</li>
+              {%- endfor -%}
+            </ul>
+          </div>
+          {%- if media_list.size > 1 -%}
+          <div class="cm-gallery__thumbs-wrap">
+            <button type="button" class="cm-gallery__arrow" data-cm-thumb-prev aria-label="Previous">{% render 'cm-svg', icon: 'chev-left' %}</button>
+            <ul class="cm-gallery__thumbs" data-cm-thumbs>
+              {%- for m in media_list -%}
+                <li><button type="button" class="cm-gallery__thumb" data-index="{{ forloop.index0 }}" aria-current="{% if forloop.first %}true{% else %}false{% endif %}" aria-label="Image {{ forloop.index }}">{{ m.preview_image | image_url: width: 208 | image_tag: loading: 'lazy', alt: '' }}</button></li>
+              {%- endfor -%}
+            </ul>
+            <button type="button" class="cm-gallery__arrow" data-cm-thumb-next aria-label="Next">{% render 'cm-svg', icon: 'chev-right' %}</button>
+          </div>
+          {%- endif -%}
+        </div>
+      </div>
+
+      {%- comment -%} ---------- buy box ---------- {%- endcomment -%}
+      <div class="cm-product__info">
+        <form class="cm-form" data-cm-form action="{{ routes.cart_add_url }}" method="post" novalidate>
+          <input type="hidden" name="id" value="{{ product.selected_or_first_available_variant.id }}" data-cm-main-id>
+          {%- assign prev = '' -%}
+          {%- assign tier_i = 0 -%}
+          {%- assign gift_i = 0 -%}
+          {%- for block in section.blocks -%}
+            {%- assign nxt_i = forloop.index0 | plus: 1 -%}
+            {%- assign nxt = section.blocks[nxt_i].type | default: '' -%}
+            {%- assign t = block.type -%}
+            {%- case t -%}
+
+              {%- when 'rating' -%}
+                {%- liquid
+                  assign r_show = true
+                  assign r_stars = block.settings.rating
+                  assign r_text = block.settings.text
+                  if block.settings.from_reviews
+                    assign r_type = block.settings.metaobject_type | default: 'hg_review'
+                    assign r_sum = 0
+                    assign r_n = 0
+                    for rv in shop.metaobjects[r_type].values
+                      assign r_v = rv.rating.value | default: 5
+                      assign r_sum = r_sum | plus: r_v
+                      assign r_n = r_n | plus: 1
+                    endfor
+                    if r_n == 0
+                      assign r_show = false
+                    else
+                      assign r_avg = r_sum | times: 1.0 | divided_by: r_n | round: 1
+                      assign r_stars = r_avg
+                      assign r_text = block.settings.text | replace: '[avg]', r_avg | replace: '[count]', r_n
+                    endif
+                  endif
+                -%}
+                {%- if r_show -%}<a class="cm-rating" href="#reviews" {{ block.shopify_attributes }}>{% render 'cm-stars', rating: r_stars %}<span class="cm-rating__label">{{ r_text }}</span></a>{%- endif -%}
+
+              {%- when 'title' -%}
+                <h1 class="cm-title" {{ block.shopify_attributes }}>{{ block.settings.title | default: product.title }}</h1>
+
+              {%- when 'lines' -%}
+                <div class="cm-lines" {{ block.shopify_attributes }}>{{ block.settings.text }}</div>
+
+              {%- when 'description' -%}
+                <div class="cm-lines" {{ block.shopify_attributes }}>{{ product.description }}</div>
+
+              {%- when 'offer_heading' -%}
+                <div class="cm-offer-head" {{ block.shopify_attributes }}><span>{{ block.settings.text }}</span></div>
+
+              {%- when 'tier' -%}
+                {%- if prev != 'tier' -%}<div class="cm-tiers" role="radiogroup" data-cm-tiers>{%- endif -%}
+                {%- liquid
+                  assign tp = block.settings.product | default: product
+                  assign vpos = block.settings.variant_position | minus: 1 | at_least: 0
+                  assign v = tp.variants[vpos] | default: tp.selected_or_first_available_variant
+                  assign q = block.settings.quantity | at_least: 1
+                  assign price = v.price | times: q
+                  if block.settings.bundle_percent > 0
+                    assign bf = 100.0 | minus: block.settings.bundle_percent | divided_by: 100.0
+                    assign price = price | times: bf | round
+                  endif
+                  assign cmp = v.compare_at_price | times: q
+                  assign sel = false
+                  if tier_i == default_tier
+                    assign sel = true
+                  endif
+                -%}
+                <label class="cm-tier{% if sel %} is-selected{% endif %}" data-cm-tier data-variant="{{ v.id }}" data-qty="{{ q }}" data-gifts="{{ block.settings.gifts_unlocked }}" data-picker="{{ block.settings.show_picker }}" data-price="{{ price }}" data-compare="{{ cmp }}" {{ block.shopify_attributes }}>
+                  <input type="radio" name="cm-tier-{{ sid }}" value="{{ tier_i }}"{% if sel %} checked{% endif %}>
+                  {%- if block.settings.badge != blank -%}<span class="cm-tier__badge">{{ block.settings.badge }}</span>{%- endif -%}
+                  <span class="cm-tier__main">
+                    <span class="cm-tier__radio" aria-hidden="true"></span>
+                    <span class="cm-tier__text">
+                      <span class="cm-tier__title">{{ block.settings.title }}</span>
+                      {%- if block.settings.subtitle != blank -%}<span class="cm-tier__sub" style="display:block">{{ block.settings.subtitle }}</span>{%- endif -%}
+                    </span>
+                    <span class="cm-tier__prices">
+                      <span class="cm-tier__price">{{ price | money }}</span>
+                      {%- if cmp > price -%}<span class="cm-tier__compare">{{ cmp | money }}</span>{%- endif -%}
+                    </span>
+                  </span>
+                  {%- if block.settings.benefits != blank -%}
+                    {%- assign bl = block.settings.benefits | newline_to_br | split: '<br />' -%}
+                    <ul class="cm-tier__benefits">{%- for b in bl -%}{%- assign bs = b | strip -%}{%- if bs != blank -%}<li>{% render 'cm-svg', icon: 'check' %}<span>{{ bs }}</span></li>{%- endif -%}{%- endfor -%}</ul>
+                  {%- endif -%}
+                  {%- if block.settings.locked != blank -%}
+                    {%- assign ll = block.settings.locked | newline_to_br | split: '<br />' -%}
+                    <ul class="cm-tier__benefits cm-tier__locked">{%- for b in ll -%}{%- assign bs = b | strip -%}{%- if bs != blank -%}<li>{% render 'cm-svg', icon: 'lock' %}<span>{{ bs }}</span></li>{%- endif -%}{%- endfor -%}</ul>
+                  {%- endif -%}
+                </label>
+                {%- assign tier_i = tier_i | plus: 1 -%}
+                {%- if nxt != 'tier' -%}</div>{%- endif -%}
+
+              {%- when 'gift' -%}
+                {%- if prev != 'gift' -%}<div class="cm-gifts" data-cm-gifts>{%- endif -%}
+                {%- liquid
+                  assign gp = block.settings.product
+                  assign gv = gp.selected_or_first_available_variant
+                  assign gimg = block.settings.image | default: gp.featured_image
+                  assign gval = block.settings.value
+                  if gval == blank and gv.compare_at_price > 0
+                    assign gval = gv.compare_at_price | money
+                  endif
+                  if gval == blank and block.settings.value_cents > 0
+                    assign gval = block.settings.value_cents | money
+                  endif
+                -%}
+                {%- assign gimg_url = '' -%}{%- if gimg != blank -%}{%- assign gimg_url = gimg | image_url: width: 200 -%}{%- endif -%}
+                <div class="cm-gift" data-cm-gift data-index="{{ gift_i }}"{% if gv %} data-variant="{{ gv.id }}"{% endif %} data-name="{{ block.settings.title | escape }}" data-note="{{ block.settings.order_text | default: block.settings.title | escape }}" data-value="{{ block.settings.value_cents }}" data-img="{{ gimg_url }}" {{ block.shopify_attributes }}>
+                  {%- if gval != blank -%}<span class="cm-gift__label">{{ block.settings.label }} <del>{{ gval }}</del></span>{%- endif -%}
+                  <div class="cm-gift__box">
+                    {%- if gimg != blank -%}{{ gimg | image_url: width: 200 | image_tag: loading: 'lazy', alt: block.settings.title }}{%- endif -%}
+                    <span class="cm-gift__locked"><span class="cm-gift__lock">{% render 'cm-svg', icon: 'lock' %}</span>{{ block.settings.locked_text }}</span>
+                  </div>
+                  <span class="cm-gift__name">{{ block.settings.title }}</span>
+                </div>
+                {%- assign gift_i = gift_i | plus: 1 -%}
+                {%- if nxt != 'gift' -%}</div>{%- endif -%}
+
+              {%- when 'design_picker' -%}
+                <div class="cm-picker" data-cm-picker hidden {{ block.shopify_attributes }}>
+                  <p class="cm-picker__head" data-chosen="{{ block.settings.chosen_label | escape }}">{{ block.settings.heading }}</p>
+                  <ul class="cm-picker__list" role="radiogroup">
+                    <li><button type="button" class="cm-picker__item is-on" role="radio" aria-checked="true" data-variant="{{ product.selected_or_first_available_variant.id }}" data-name="{{ block.settings.same_label | escape }}" data-title="{{ product.title | escape }}" data-price="{{ product.price | money | escape }}" data-compare="{% if product.compare_at_price > product.price %}{{ product.compare_at_price | money | escape }}{% endif %}" data-full="{{ product.featured_media | image_url: width: 1100 }}" title="{{ product.title | escape }}">{{ product.featured_media | image_url: width: 160 | image_tag: loading: 'lazy', alt: product.title }}</button></li>
+                    {%- for p in block.settings.collection.products limit: block.settings.limit -%}
+                      {%- if p.id != product.id and p.available -%}
+                        <li><button type="button" class="cm-picker__item" role="radio" aria-checked="false" data-variant="{{ p.selected_or_first_available_variant.id }}" data-name="{{ p.title | remove: ' Door Cover' | escape }}" data-title="{{ p.title | escape }}" data-price="{{ p.price | money | escape }}" data-compare="{% if p.compare_at_price > p.price %}{{ p.compare_at_price | money | escape }}{% endif %}" data-full="{{ p.featured_media | image_url: width: 1100 }}" title="{{ p.title | escape }}">{{ p.featured_media | image_url: width: 160 | image_tag: loading: 'lazy', alt: p.title }}</button></li>
+                      {%- endif -%}
+                    {%- endfor -%}
+                  </ul>
+                  <div class="cm-picker__chosen" data-cm-picker-chosen>
+                    <span>{{ block.settings.chosen_prefix }}: <b data-cm-picker-name>{{ block.settings.same_label }}</b> <span class="cm-picker__tick" aria-hidden="true">✓</span></span>
+                    <button type="button" class="cm-picker__change" data-cm-picker-change>{{ block.settings.change_label }}</button>
+                  </div>
+                  <div class="cm-pv" data-cm-pv hidden role="dialog" aria-modal="true" aria-label="{{ block.settings.heading | escape }}">
+                    <div class="cm-pv__top"><span class="cm-pv__count" data-cm-pv-count></span><button type="button" class="cm-pv__close" data-cm-pv-close aria-label="Close">{% render 'cm-svg', icon: 'close' %}</button></div>
+                    <div class="cm-pv__track" data-cm-pv-track></div>
+                    <button type="button" class="cm-pv__nav cm-pv__nav--prev" data-cm-pv-prev aria-label="Previous">{% render 'cm-svg', icon: 'arrow-left' %}</button>
+                    <button type="button" class="cm-pv__nav cm-pv__nav--next" data-cm-pv-next aria-label="Next">{% render 'cm-svg', icon: 'arrow-right' %}</button>
+                    <div class="cm-pv__bar"><div class="cm-pv__info"><b data-cm-pv-title></b><span><span data-cm-pv-price></span> <s data-cm-pv-compare></s></span></div><button type="button" class="cm-btn cm-pv__choose" data-cm-pv-choose>{{ block.settings.choose_label }}</button></div>
+                  </div>
+                </div>
+
+              {%- when 'buy_button' -%}
+                <div class="cm-atc" {{ block.shopify_attributes }}>
+                  <button type="submit" class="cm-btn" data-cm-atc{% unless product.available %} disabled{% endunless %}>
+                    <span class="cm-btn__label">{%- if product.available -%}{{ block.settings.label }}{%- else -%}{{ 'cm.sold_out' | t }}{%- endif -%}</span><span class="cm-btn__spinner" aria-hidden="true"></span>
+                  </button>
+                  <p class="cm-atc__error" data-cm-error hidden></p>
+                </div>
+
+              {%- when 'payment' -%}
+                <div {{ block.shopify_attributes }}>{% render 'cm-pay-icons', list: block.settings.list %}</div>
+
+              {%- when 'urgency' -%}
+                <div class="cm-urgency" {{ block.shopify_attributes }}><span class="cm-urgency__dot" aria-hidden="true"></span><strong>{{ block.settings.strong | replace: '[timer]', '<span class="notranslate" data-cm-urgency-timer>--:--:--</span>' }} <span class="cm-urgency__rest">{{ block.settings.rest }}</span></strong></div>
+
+              {%- when 'quote' -%}
+                {%- if prev != 'quote' -%}<div class="cm-quotes cm-slider" data-cm-slider><ul class="cm-slider__track" data-cm-track>{%- endif -%}
+                <li class="cm-slider__slide" {{ block.shopify_attributes }}>
+                  <div class="cm-quote">
+                    {%- if block.settings.image != blank -%}<div class="cm-quote__img">{{ block.settings.image | image_url: width: 120 | image_tag: loading: 'lazy', alt: block.settings.author }}</div>{%- else -%}<div class="cm-quote__img cm-quote__init" aria-hidden="true">{{ block.settings.author | strip | slice: 0 | upcase }}</div>{%- endif -%}
+                    <div>
+                      <div class="cm-quote__text"><p>{{ block.settings.text }}</p></div>
+                      <div class="cm-quote__author">{{ block.settings.author }} {% render 'cm-stars', rating: block.settings.rating %}</div>
+                    </div>
+                  </div>
+                </li>
+                {%- if nxt != 'quote' -%}</ul><div class="cm-dots" data-cm-dots></div></div>{%- endif -%}
+
+              {%- when 'accordion' -%}
+                <details class="cm-acc cm-acc--buybox" {{ block.shopify_attributes }}>
+                  <summary><span class="cm-acc__title"><span class="cm-icon" aria-hidden="true">{{ block.settings.icon }}</span><h2>{{ block.settings.title }}</h2></span><span class="cm-acc__caret">{% render 'cm-svg', icon: 'caret' %}</span></summary>
+                  <div class="cm-acc__body">{{ block.settings.content }}</div>
+                </details>
+
+              {%- when 'heading' -%}
+                <h2 class="cm-h2 cm-vs-head" {{ block.shopify_attributes }}>{{ block.settings.text }}</h2>
+
+              {%- when 'video' -%}
+                {%- if prev != 'video' -%}<div class="cm-vs cm-slider" data-cm-slider data-loop="true"><ul class="cm-slider__track" data-cm-track>{%- endif -%}
+                <li class="cm-slider__slide" {{ block.shopify_attributes }}>
+                  {%- if block.settings.video != blank -%}
+                    {{ block.settings.video | video_tag: autoplay: true, loop: true, muted: true, playsinline: true, controls: false, preload: 'metadata' }}
+                  {%- elsif block.settings.video_url != blank -%}
+                    <video src="{{ block.settings.video_url }}" autoplay loop muted playsinline preload="metadata"></video>
+                  {%- elsif block.settings.image != blank -%}
+                    {{ block.settings.image | image_url: width: 500 | image_tag: loading: 'lazy', class: 'cm-vs__img' }}
+                  {%- endif -%}
+                </li>
+                {%- if nxt != 'video' -%}</ul>
+                  <button type="button" class="cm-arrow cm-arrow--prev" data-cm-prev aria-label="Previous">{% render 'cm-svg', icon: 'arrow-left' %}</button>
+                  <button type="button" class="cm-arrow cm-arrow--next" data-cm-next aria-label="Next">{% render 'cm-svg', icon: 'arrow-right' %}</button>
+                  <div class="cm-dots" data-cm-dots></div></div>{%- endif -%}
+
+              {%- when 'liquid' -%}
+                <div {{ block.shopify_attributes }}>{{ block.settings.liquid }}</div>
+            {%- endcase -%}
+            {%- assign prev = t -%}
+          {%- endfor -%}
+        </form>
+      </div>
+    </div>
+  </div>
+
+  {%- if section.settings.sticky -%}
+  <div class="cm-sticky" data-cm-sticky aria-hidden="true">
+    <div class="cm-page"><button type="button" class="cm-btn" data-cm-sticky-btn tabindex="-1"><span class="cm-btn__label">{{ section.settings.sticky_label }}</span><span class="cm-btn__spinner" aria-hidden="true"></span></button></div>
+  </div>
+  {%- endif -%}
+</section>
+
+{% schema %}
+{
+  "name": "CM product",
+  "tag": "div",
+  "settings": [
+    { "type": "product", "id": "product", "label": "Product (only needed on the home page)" },
+    { "type": "select", "id": "media_ratio", "label": "Gallery shape", "default": "1 / 1", "options": [ { "value": "1 / 1", "label": "Square (clingmates)" }, { "value": "4 / 5", "label": "4:5" }, { "value": "3 / 4", "label": "3:4 (tall, doors)" }, { "value": "2 / 3", "label": "2:3" } ] },
+    { "type": "checkbox", "id": "sticky", "label": "Sticky add to cart (after scrolling past the button)", "default": true },
+    { "type": "text", "id": "sticky_label", "label": "Sticky button text", "default": "Add to cart" }
+  ],
+  "blocks": [
+    { "type": "rating", "name": "Rating line", "limit": 1, "settings": [
+      { "type": "number", "id": "rating", "label": "Stars", "default": 5 },
+      { "type": "text", "id": "text", "label": "Text ([avg] [count] = real numbers)", "default": "[avg]/5 | [count] reviews" },
+      { "type": "checkbox", "id": "from_reviews", "label": "Use real review average + count", "info": "Hidden when there are no reviews", "default": true },
+      { "type": "text", "id": "metaobject_type", "label": "Reviews metaobject type", "default": "hg_review" } ] },
+    { "type": "title", "name": "Title", "limit": 1, "settings": [ { "type": "text", "id": "title", "label": "Title (blank = product title)" } ] },
+    { "type": "lines", "name": "Short lines", "settings": [ { "type": "richtext", "id": "text", "label": "Lines (one paragraph each)", "default": "<p>💝 The Valentine's gift you both wear</p>" } ] },
+    { "type": "description", "name": "Product description", "limit": 1, "settings": [] },
+    { "type": "offer_heading", "name": "Offer heading", "settings": [ { "type": "text", "id": "text", "label": "Text", "default": "NEW YEAR SALE" } ] },
+    { "type": "tier", "name": "Offer tier", "settings": [
+      { "type": "richtext", "id": "title", "label": "Title", "default": "<p>Cuddle Basic</p>" },
+      { "type": "text", "id": "subtitle", "label": "Subtitle" },
+      { "type": "product", "id": "product", "label": "Other product (blank = this product)" },
+      { "type": "number", "id": "variant_position", "label": "Variant (1 = first variant)", "default": 1 },
+      { "type": "number", "id": "quantity", "label": "Quantity added", "default": 1 },
+      { "type": "number", "id": "gifts_unlocked", "label": "Gifts unlocked (first N gift blocks)", "default": 0 },
+      { "type": "text", "id": "badge", "label": "Badge (e.g. BEST VALUE)" },
+      { "type": "textarea", "id": "benefits", "label": "Check lines (one per line)" },
+      { "type": "number", "id": "bundle_percent", "label": "Bundle discount shown (%)", "info": "Must match the automatic discount", "default": 0 },
+      { "type": "textarea", "id": "locked", "label": "Locked perks (one per line, shown with a lock)" },
+      { "type": "checkbox", "id": "show_picker", "label": "Show the design picker", "default": false },
+      { "type": "checkbox", "id": "selected", "label": "Selected by default", "default": false } ] },
+    { "type": "design_picker", "name": "Design picker (Buy 2)", "limit": 1, "settings": [
+      { "type": "text", "id": "heading", "label": "Heading", "default": "Pick the design for your 2nd door" },
+      { "type": "text", "id": "same_label", "label": "Same design label", "default": "Same design" },
+      { "type": "text", "id": "choose_label", "label": "Viewer button", "default": "Choose this design" },
+      { "type": "text", "id": "chosen_prefix", "label": "Chosen line label", "default": "2nd door" },
+      { "type": "text", "id": "change_label", "label": "Change link", "default": "Change" },
+      { "type": "text", "id": "chosen_label", "label": "Viewer button (already chosen)", "default": "Chosen" },
+      { "type": "collection", "id": "collection", "label": "Designs from collection" },
+      { "type": "range", "id": "limit", "label": "Max designs", "min": 4, "max": 40, "step": 1, "default": 24 } ] },
+    { "type": "gift", "name": "Free gift", "settings": [
+      { "type": "text", "id": "title", "label": "Name", "default": "Question & Dare Game" },
+      { "type": "image_picker", "id": "image", "label": "Image (blank = product image)" },
+      { "type": "product", "id": "product", "label": "Gift product added to cart (optional)" },
+      { "type": "text", "id": "value", "label": "Value shown crossed out (blank = gift product compare price)" },
+      { "type": "text", "id": "order_text", "label": "Text written on the order", "info": "Shows in cart, checkout, thank-you page and order email. Put discount codes here." },
+      { "type": "number", "id": "value_cents", "label": "Gift value in cents", "default": 0 },
+      { "type": "text", "id": "label", "label": "Label", "default": "Free" },
+      { "type": "text", "id": "locked_text", "label": "Locked text", "default": "Locked" } ] },
+    { "type": "buy_button", "name": "Add to cart button", "limit": 1, "settings": [ { "type": "text", "id": "label", "label": "Text", "default": "Add to cart" } ] },
+    { "type": "payment", "name": "Payment icons", "settings": [ { "type": "text", "id": "list", "label": "Icons (comma list)", "default": "visa,master,paypal,apple_pay,klarna,google_pay" } ] },
+    { "type": "urgency", "name": "Urgency line", "settings": [
+      { "type": "text", "id": "strong", "label": "Red text ([timer] = countdown)", "default": "Last units with gift:" },
+      { "type": "text", "id": "rest", "label": "Black text", "default": "order before we sell out!" } ] },
+    { "type": "quote", "name": "Testimonial", "settings": [
+      { "type": "image_picker", "id": "image", "label": "Photo" },
+      { "type": "textarea", "id": "text", "label": "Text", "default": "My husband and I have made this our Sunday morning tradition." },
+      { "type": "text", "id": "author", "label": "Name", "default": "Emma L." },
+      { "type": "number", "id": "rating", "label": "Stars", "default": 5 } ] },
+    { "type": "accordion", "name": "Collapsible row", "settings": [
+      { "type": "text", "id": "icon", "label": "Icon (Material Symbols name)", "info": "e.g. local_shipping, verified_user, redeem, help", "default": "local_shipping" },
+      { "type": "text", "id": "title", "label": "Title", "default": "Secure Shipping" },
+      { "type": "richtext", "id": "content", "label": "Text", "default": "<p>Every order is shipped free and with tracking.</p>" } ] },
+    { "type": "heading", "name": "Heading", "settings": [ { "type": "text", "id": "text", "label": "Text", "default": "+2,000 Happy Couples" } ] },
+    { "type": "video", "name": "Video slide", "settings": [
+      { "type": "video", "id": "video", "label": "Video (Shopify)" },
+      { "type": "url", "id": "video_url", "label": "or video URL (.mp4)" },
+      { "type": "image_picker", "id": "image", "label": "or image" } ] },
+    { "type": "liquid", "name": "Custom liquid", "settings": [ { "type": "liquid", "id": "liquid", "label": "Liquid" } ] }
+  ],
+  "presets": [{ "name": "CM product" }]
+}
+{% endschema %}

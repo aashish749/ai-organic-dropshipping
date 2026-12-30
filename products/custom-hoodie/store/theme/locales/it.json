@@ -1,0 +1,25 @@
+{
+  "hg": {
+    "cookie_title": "Cookie",
+    "cookie_text": "Usiamo i cookie per far funzionare il negozio e migliorare la tua visita.",
+    "cookie_more": "Scopri di più",
+    "cookie_decline": "Rifiuta",
+    "cookie_accept": "Accetta"
+  },
+  "cm": {
+    "skip": "Vai al contenuto",
+    "menu": "Menu",
+    "log_in": "Accedi",
+    "sold_out": "Esaurito",
+    "not_found": "Pagina non trovata",
+    "continue": "Continua lo shopping",
+    "collections": "Collezioni",
+    "search": "Cerca",
+    "your_cart": "Il tuo carrello",
+    "subtotal": "Subtotale",
+    "checkout": "Vai alla cassa",
+    "cart_empty": "Il tuo carrello è vuoto",
+    "enlarge": "Ingrandisci la foto",
+    "days_short": "g"
+  }
+}

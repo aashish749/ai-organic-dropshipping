@@ -1,0 +1,42 @@
+<div class="cm-header-wrap">
+<header class="cm-header">
+  <div class="cm-page cm-header__inner">
+    <div class="cm-header__left">
+      <button type="button" class="cm-header__btn cm-header__burger" data-cm-menu-open aria-label="Menu">{% render 'cm-svg', icon: 'menu' %}</button>
+      <nav class="cm-header__nav" aria-label="Main">
+        {%- for link in section.settings.menu.links -%}<a href="{{ link.url }}">{{ link.title }}</a>{%- endfor -%}
+      </nav>
+    </div>
+    <a class="cm-header__logo" href="{{ routes.root_url }}">
+      {%- if section.settings.logo != blank -%}
+        {%- assign lw = 'width:' | append: section.settings.logo_width_mobile | append: 'px' -%}
+        {{ section.settings.logo | image_url: width: 500 | image_tag: alt: shop.name, loading: 'eager', style: lw }}
+      {%- else -%}<span class="cm-header__logo-text">{{ shop.name }}</span>{%- endif -%}
+    </a>
+    <div class="cm-header__right">
+      {%- if shop.customer_accounts_enabled -%}<a class="cm-header__btn cm-header__account" href="{{ routes.account_url }}" aria-label="Account">{% render 'cm-svg', icon: 'user' %}</a>{%- endif -%}
+      <a class="cm-header__btn" href="{{ routes.cart_url }}" data-cm-cart-open aria-label="Cart">{% render 'cm-svg', icon: 'bag' %}<span class="cm-cart-count" data-cm-cart-count{% if cart.item_count == 0 %} hidden{% endif %}>{{ cart.item_count }}</span></a>
+    </div>
+  </div>
+</header>
+</div>
+<div class="cm-drawer-overlay" data-cm-overlay></div>
+<nav class="cm-menu" data-cm-menu aria-label="Menu" aria-hidden="true">
+  <div class="cm-menu__head"><span class="cm-menu__title">{{ 'cm.menu' | t }}</span><button type="button" class="cm-menu__close" data-cm-menu-close aria-label="Close">{% render 'cm-svg', icon: 'close' %}</button></div>
+  <div class="cm-menu__body">
+    {%- for link in section.settings.menu.links -%}<a class="cm-menu__link" href="{{ link.url }}">{{ link.title }}</a>{%- endfor -%}
+    {%- if shop.customer_accounts_enabled -%}<a class="cm-menu__account" href="{{ routes.account_url }}">{{ 'cm.log_in' | t }}</a>{%- endif -%}
+  </div>
+</nav>
+<style>
+  @media (min-width: 750px) { .cm-header__logo img { width: {{ section.settings.logo_width_desktop }}px !important; } }
+</style>
+{% schema %}
+{ "name": "CM header", "tag": "div",
+  "settings": [
+    { "type": "image_picker", "id": "logo", "label": "Logo" },
+    { "type": "range", "id": "logo_width_mobile", "label": "Logo width mobile", "min": 60, "max": 240, "step": 2, "unit": "px", "default": 140 },
+    { "type": "range", "id": "logo_width_desktop", "label": "Logo width desktop", "min": 80, "max": 280, "step": 2, "unit": "px", "default": 170 },
+    { "type": "link_list", "id": "menu", "label": "Menu", "default": "main-menu" }
+  ] }
+{% endschema %}

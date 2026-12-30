@@ -1,0 +1,704 @@
+{{ 'component-accordion.css' | asset_url | stylesheet_tag }}
+{{ 'collapsible-content.css' | asset_url | stylesheet_tag }}
+
+{%- style -%}
+  .section-{{ section.id }}-padding {
+    padding-top: {{ section.settings.padding_top | times: 0.75 | round: 0 }}px;
+    padding-bottom: {{ section.settings.padding_bottom | times: 0.75 | round: 0 }}px;
+  }
+
+  @media screen and (min-width: 750px) {
+    .section-{{ section.id }}-padding {
+      padding-top: {{ section.settings.padding_top }}px;
+      padding-bottom: {{ section.settings.padding_bottom }}px;
+    }
+  }
+{%- endstyle -%}
+
+{% case product.handle %}
+  {% when "vital-ring" %}
+    {% assign collapsible_row_4mt3jc_heading = "Advanced Health Tracking" %}
+    {% assign collapsible_row_4mt3jc_row_content = "<p>Monitors vital health metrics including blood pressure, heart rate, and sleep patterns to provide comprehensive wellness insights.</p>" %}
+    {% assign collapsible_row_zrhzGn_heading = "Elegant Design Options" %}
+    {% assign collapsible_row_zrhzGn_row_content = "<p>Choose between Black and Silver finishes, ensuring the ring matches your style while delivering powerful functionality.</p>" %}
+    {% assign collapsible_row_8NYaGp_heading = "Lightweight and Comfortable" %}
+    {% assign collapsible_row_8NYaGp_row_content = "<p>At just 0.083 kg, the ring is designed for all-day wear without discomfort, seamlessly fitting into your daily routine.</p>" %}
+    {% assign collapsible_row_mXE67H_heading = "User-Friendly Experience" %}
+    {% assign collapsible_row_mXE67H_row_content = "<p>Comes with a detailed user manual and intuitive interface, making it easy to access and interpret your health data.</p>" %}
+
+  {% when "waterproof-automatic-steel-watch" %}
+    {% assign collapsible_row_4mt3jc_heading = "Stainless Steel Construction" %}
+    {% assign collapsible_row_4mt3jc_row_content = "<p>Crafted with a durable stainless steel case and band, offering a sleek and polished appearance.</p>" %}
+    {% assign collapsible_row_zrhzGn_heading = "Waterproof Design" %}
+    {% assign collapsible_row_zrhzGn_row_content = "<p>Engineered to resist water, making it ideal for rainy days and outdoor activities.</p>" %}
+    {% assign collapsible_row_8NYaGp_heading = "Automatic Movement" %}
+    {% assign collapsible_row_8NYaGp_row_content = "<p>Eliminates the need for batteries, utilizing the motion of your wrist for precise timekeeping.</p>" %}
+    {% assign collapsible_row_mXE67H_heading = "Scratch-Resistant Glass" %}
+    {% assign collapsible_row_mXE67H_row_content = "<p>Features a strong, scratch-resistant glass that maintains a clear and pristine dial.</p>" %}
+
+  {% when "portable-thermal-printer" %}
+    {% assign collapsible_row_4mt3jc_heading = "Compact and Lightweight" %}
+    {% assign collapsible_row_4mt3jc_row_content = "<p>Designed with portability in mind, this printer measures only 291 × 100 × 62 mm and weighs just 1.23 kg, making it easy to carry wherever you go.</p>" %}
+    {% assign collapsible_row_zrhzGn_heading = "Inkless Thermal Printing" %}
+    {% assign collapsible_row_zrhzGn_row_content = "<p>Utilizes thermal paper technology, eliminating the need for ink or toner while ensuring sharp and clear printouts.</p>" %}
+    {% assign collapsible_row_8NYaGp_heading = "Wireless and Battery-Powered" %}
+    {% assign collapsible_row_8NYaGp_row_content = "<p>Equipped with a built-in lithium battery for complete wireless printing, allowing you to print without being tethered to a power outlet.</p>" %}
+    {% assign collapsible_row_mXE67H_heading = "Stylish Color Choices" %}
+    {% assign collapsible_row_mXE67H_row_content = "<p>Available in two attractive colors, White and Pink, to suit your personal aesthetic and preferences.</p>" %}
+
+  {% when "m47-tws-waterproof-hi-fi-earbuds" %}
+    {% assign collapsible_row_4mt3jc_heading = "High-Fidelity Audio" %}
+    {% assign collapsible_row_4mt3jc_row_content = "<p>Experience crystal-clear sound with a frequency response range of 60Hz to 15KHz, ensuring every note is heard with precision.</p>" %}
+    {% assign collapsible_row_zrhzGn_heading = "1200mAh Charging Case" %}
+    {% assign collapsible_row_zrhzGn_row_content = "<p>Enjoy extended listening sessions with a powerful charging case that keeps your earbuds ready for all-day use.</p>" %}
+    {% assign collapsible_row_8NYaGp_heading = "Waterproof Design" %}
+    {% assign collapsible_row_8NYaGp_row_content = "<p>Engineered to withstand sweat and water, these earbuds are perfect for workouts and outdoor adventures.</p>" %}
+    {% assign collapsible_row_mXE67H_heading = "Stylish Color Options" %}
+    {% assign collapsible_row_mXE67H_row_content = "<p>Choose from Black, Red, or Orange to match your personal style and make a statement wherever you go.</p>" %}
+
+  {% when "usb-c-hub-dock" %}
+    {% assign collapsible_row_4mt3jc_heading = "Multiple Ports" %}
+    {% assign collapsible_row_4mt3jc_row_content = "<p>Includes HDMI, USB, and SD card slots to connect a wide range of devices and peripherals.</p>" %}
+    {% assign collapsible_row_zrhzGn_heading = "Ultra HD Video Output" %}
+    {% assign collapsible_row_zrhzGn_row_content = "<p>Supports stunning 4K HDMI output for an enhanced viewing experience on compatible displays.</p>" %}
+    {% assign collapsible_row_8NYaGp_heading = "Fast Data Transfer" %}
+    {% assign collapsible_row_8NYaGp_row_content = "<p>Equipped with high-speed USB 3.0 ports for quick and efficient file transfers.</p>" %}
+    {% assign collapsible_row_mXE67H_heading = "Compact and Portable" %}
+    {% assign collapsible_row_mXE67H_row_content = "<p>Designed to be lightweight and easy to carry, perfect for both desk setups and on-the-go use.</p>" %}
+
+  {% when "magnetic-power-bank" %}
+    {% assign collapsible_row_4mt3jc_heading = "Magnetic Wireless Charging" %}
+    {% assign collapsible_row_4mt3jc_row_content = "<p>Utilizes advanced magnetic technology for a secure and reliable charging connection without cables.</p>" %}
+    {% assign collapsible_row_zrhzGn_heading = "3000mAh Battery Capacity" %}
+    {% assign collapsible_row_zrhzGn_row_content = "<p>Provides ample power to recharge your devices multiple times, ensuring you're always connected.</p>" %}
+    {% assign collapsible_row_8NYaGp_heading = "Universal Compatibility" %}
+    {% assign collapsible_row_8NYaGp_row_content = "<p>Supports multiple interfaces including Micro, iOS, and Type-C, for versatile charging options.</p>" %}
+    {% assign collapsible_row_mXE67H_heading = "Compact and Durable Design" %}
+    {% assign collapsible_row_mXE67H_row_content = "<p>Constructed from robust ABS and PC materials, this power bank is designed to withstand daily use while remaining portable.</p>" %}
+
+  {% when "magnetic-power-bank" %}
+    {% assign collapsible_row_4mt3jc_heading = "Compact and Lightweight" %}
+    {% assign collapsible_row_4mt3jc_row_content = "<p>Designed to fit seamlessly into your pocket or bag, ensuring effortless portability and convenience.</p>" %}
+    {% assign collapsible_row_zrhzGn_heading = "Fast Charging Technology" %}
+    {% assign collapsible_row_zrhzGn_row_content = "<p>Equipped with two-way fast charging to power up your devices and the power bank in record time.</p>" %}
+    {% assign collapsible_row_8NYaGp_heading = "Wireless and Magnetic Charging" %}
+    {% assign collapsible_row_8NYaGp_row_content = "<p>Supports wireless charging for all QI-enabled devices and offers magnetic suction for compatible iPhone models.</p>" %}
+    {% assign collapsible_row_mXE67H_heading = "Sturdy and Stylish" %}
+    {% assign collapsible_row_mXE67H_row_content = "<p>Made from a durable mix of plastic, silicone, and aluminum alloy, this power bank is built to last and looks great doing it.</p>" %}
+
+  {% when "portable-power-bank" %}
+    {% assign collapsible_row_4mt3jc_heading = "30000mAh High Capacity" %}
+    {% assign collapsible_row_4mt3jc_row_content = "<p>Charge your devices multiple times with the impressive 30000mAh capacity, ensuring extended power on the go.</p>" %}
+    {% assign collapsible_row_zrhzGn_heading = "Versatile Type-C Interface" %}
+    {% assign collapsible_row_zrhzGn_row_content = "<p>Equipped with a Type-C interface, this power bank supports a wide array of devices, enhancing its versatility and convenience.</p>" %}
+    {% assign collapsible_row_8NYaGp_heading = "Sleek and Portable Design" %}
+    {% assign collapsible_row_8NYaGp_row_content = "<p>Designed to be lightweight and compact, making it easy to carry during travel, outdoor adventures, or daily commutes.</p>" %}
+    {% assign collapsible_row_mXE67H_heading = "LED Digital Display" %}
+    {% assign collapsible_row_mXE67H_row_content = "<p>The built-in LED display provides a clear view of the remaining battery life, helping you manage your charging needs effortlessly.</p>" %}
+
+  {% when "wireless-earbuds" %}
+    {% assign collapsible_row_4mt3jc_heading = "Advanced Bluetooth 4.1 Technology" %}
+    {% assign collapsible_row_4mt3jc_row_content = "<p>Ensures high-quality stereo sound and a stable connection for uninterrupted audio experiences.</p>" %}
+    {% assign collapsible_row_zrhzGn_heading = "Sleek Portable Charger Box" %}
+    {% assign collapsible_row_zrhzGn_row_content = "<p>Provides convenient on-the-go power, so your earbuds are always ready whenever you need them.</p>" %}
+    {% assign collapsible_row_8NYaGp_heading = "Ergonomic Design" %}
+    {% assign collapsible_row_8NYaGp_row_content = "<p>Offers a snug and secure fit, making these earbuds ideal for active lifestyles and daily commutes.</p>" %}
+    {% assign collapsible_row_mXE67H_heading = "Lightweight and Comfortable" %}
+    {% assign collapsible_row_mXE67H_row_content = "<p>Designed for all-day wear, ensuring comfort without sacrificing audio performance.</p>" %}
+
+  {% when "bluetooth-50-earbuds" %}
+    {% assign collapsible_row_4mt3jc_heading = "Advanced Bluetooth 5.0 Technology" %}
+    {% assign collapsible_row_4mt3jc_row_content = "<p>Ensures stable, high-fidelity audio connections and quick pairing with both iOS and Android devices.</p>" %}
+    {% assign collapsible_row_zrhzGn_heading = "Immersive Sound Quality" %}
+    {% assign collapsible_row_zrhzGn_row_content = "<p>Delivers crystal-clear highs, rich mids, and deep bass for an outstanding audio experience.</p>" %}
+    {% assign collapsible_row_8NYaGp_heading = "Designed for Active Use" %}
+    {% assign collapsible_row_8NYaGp_row_content = "<p>Features a secure in-ear fit and sweat-resistant design, ideal for workouts and sports activities.</p>" %}
+    {% assign collapsible_row_mXE67H_heading = "Noise-Cancellation Microphones" %}
+    {% assign collapsible_row_mXE67H_row_content = "<p>Provides clear HD calls by filtering out background noise, so your voice is always heard clearly.</p>" %}
+
+  {% when "touch-screen-wireless-earbuds" %}
+    {% assign collapsible_row_4mt3jc_heading = "Advanced Bluetooth Technology" %}
+    {% assign collapsible_row_4mt3jc_row_content = "<p>Ensures seamless and stable connections with your devices for uninterrupted audio experiences.</p>" %}
+    {% assign collapsible_row_zrhzGn_heading = "Intuitive Touch Controls" %}
+    {% assign collapsible_row_zrhzGn_row_content = "<p>Easily control your music and calls with simple touch gestures, no need to reach for your device.</p>" %}
+    {% assign collapsible_row_8NYaGp_heading = "Ergonomic and Lightweight Design" %}
+    {% assign collapsible_row_8NYaGp_row_content = "<p>Designed to fit snugly in your ears, providing comfort even during extended use.</p>" %}
+    {% assign collapsible_row_mXE67H_heading = "Compact and Stylish" %}
+    {% assign collapsible_row_mXE67H_row_content = "<p>A sleek design that offers true portability, perfect for both active and everyday use.</p>" %}
+
+  {% when "wireless-speaker" %}
+    {% assign collapsible_row_4mt3jc_heading = "Compact and Lightweight" %}
+    {% assign collapsible_row_4mt3jc_row_content = "<p>Designed for portability, the EWA A110 Wireless Speaker is easy to carry, making it perfect for travel, outdoor activities, and everyday use.</p>" %}
+    {% assign collapsible_row_zrhzGn_heading = "Long-lasting Battery Life" %}
+    {% assign collapsible_row_zrhzGn_row_content = "<p>Enjoy up to 12 hours of uninterrupted playtime on a single charge, thanks to the robust built-in battery, allowing you to enjoy music all day long.</p>" %}
+    {% assign collapsible_row_8NYaGp_heading = "High-Quality Audio" %}
+    {% assign collapsible_row_8NYaGp_row_content = "<p>Experience rich stereo sound with a frequency response range of 60Hz to 15KHz and a signal-to-noise ratio of ≥70dB, ensuring clear and immersive audio.</p>" %}
+    {% assign collapsible_row_mXE67H_heading = "Built-in Flashlight and TF Card Support" %}
+    {% assign collapsible_row_mXE67H_row_content = "<p>Enhance your adventures with a built-in flashlight for added convenience and TF card support for playing music directly from your memory card.</p>" %}
+
+  {% when "zealot-s51-pro-40w-wireless-speaker" %}
+    {% assign collapsible_row_4mt3jc_heading = "Powerful Dual Speakers" %}
+    {% assign collapsible_row_4mt3jc_row_content = "<p>Equipped with dual 57mm speakers that deliver rich, immersive sound with exceptional clarity and deep bass.</p>" %}
+    {% assign collapsible_row_zrhzGn_heading = "Extended Battery Life" %}
+    {% assign collapsible_row_zrhzGn_row_content = "<p>Features a robust 6000mAh battery, providing hours of continuous playtime for uninterrupted listening.</p>" %}
+    {% assign collapsible_row_8NYaGp_heading = "Advanced Bluetooth 5.2" %}
+    {% assign collapsible_row_8NYaGp_row_content = "<p>Ensures a fast and stable connection with your devices, allowing seamless streaming without dropouts.</p>" %}
+    {% assign collapsible_row_mXE67H_heading = "IPX5 Waterproof Design" %}
+    {% assign collapsible_row_mXE67H_row_content = "<p>Splash-resistant build makes it ideal for outdoor use, from beach trips to poolside gatherings.</p>" %}
+
+  {% when "40x60-hd-monocular-scope" %}
+    {% assign collapsible_row_4mt3jc_heading = "40X Magnification" %}
+    {% assign collapsible_row_4mt3jc_row_content = "<p>Bring distant landscapes and wildlife into sharp focus with powerful 40X magnification, perfect for detailed viewing.</p>" %}
+    {% assign collapsible_row_zrhzGn_heading = "HD Optical Clarity" %}
+    {% assign collapsible_row_zrhzGn_row_content = "<p>Enjoy bright, crisp images with superior optics that ensure every detail is captured with incredible sharpness and brightness.</p>" %}
+    {% assign collapsible_row_8NYaGp_heading = "Smartphone Adapter" %}
+    {% assign collapsible_row_8NYaGp_row_content = "<p>Easily mount your smartphone to the monocular, transforming it into a professional-grade camera for stunning photos and videos.</p>" %}
+    {% assign collapsible_row_mXE67H_heading = "Compact and Lightweight" %}
+    {% assign collapsible_row_mXE67H_row_content = "<p>Designed for the outdoors, this monocular is lightweight and easy to carry, making it an essential companion for all your adventures.</p>" %}
+
+  {% when "wireless-bluetooth-headphones" %}
+    {% assign collapsible_row_4mt3jc_heading = "Advanced Bluetooth 4.1 Technology" %}
+    {% assign collapsible_row_4mt3jc_row_content = "<p>Ensures a stable and reliable wireless connection for seamless audio streaming and hands-free calls.</p>" %}
+    {% assign collapsible_row_zrhzGn_heading = "Lightweight and Foldable Design" %}
+    {% assign collapsible_row_zrhzGn_row_content = "<p>Easily portable and perfect for travel, with a compact design that can be conveniently stored in a bag or pocket.</p>" %}
+    {% assign collapsible_row_8NYaGp_heading = "Comfortable Sponge Earmuffs" %}
+    {% assign collapsible_row_8NYaGp_row_content = "<p>Soft, plush earmuffs provide a comfortable fit for extended listening sessions without irritation.</p>" %}
+    {% assign collapsible_row_mXE67H_heading = "Built-in Microphone" %}
+    {% assign collapsible_row_mXE67H_row_content = "<p>Enables smooth transition between music and phone calls, making it perfect for multitasking on the go.</p>" %}
+
+  {% when "spiral-phone-holder" %}
+    {% assign collapsible_row_4mt3jc_heading = "Flexible Spiral Design" %}
+    {% assign collapsible_row_4mt3jc_row_content = "<p>Bends, twists, and wraps to provide a customized fit and viewing angle for your smartphone.</p>" %}
+    {% assign collapsible_row_zrhzGn_heading = "Strong and Secure Grip" %}
+    {% assign collapsible_row_zrhzGn_row_content = "<p>Holds your device firmly in place, preventing slips and ensuring stability during use.</p>" %}
+    {% assign collapsible_row_8NYaGp_heading = "Universal Compatibility" %}
+    {% assign collapsible_row_8NYaGp_row_content = "<p>Accommodates most smartphone sizes, making it a versatile accessory for any device.</p>" %}
+    {% assign collapsible_row_mXE67H_heading = "Lightweight and Portable" %}
+    {% assign collapsible_row_mXE67H_row_content = "<p>Easy to carry and perfect for on-the-go use, ensuring convenience wherever you are.</p>" %}
+
+  {% when "luminous-night-light" %}
+    {% assign collapsible_row_4mt3jc_heading = "Soft, Warm Glow" %}
+    {% assign collapsible_row_4mt3jc_row_content = "<p>Emits a gentle light that creates a calming environment, perfect for winding down before bed.</p>" %}
+    {% assign collapsible_row_zrhzGn_heading = "Compact Design" %}
+    {% assign collapsible_row_zrhzGn_row_content = "<p>With its small footprint, this night light is easy to place on any surface, fitting seamlessly into your space.</p>" %}
+    {% assign collapsible_row_8NYaGp_heading = "Energy Efficient" %}
+    {% assign collapsible_row_8NYaGp_row_content = "<p>Designed to provide optimal lighting while conserving energy, making it both eco-friendly and cost-effective.</p>" %}
+    {% assign collapsible_row_mXE67H_heading = "Child-Safe Construction" %}
+    {% assign collapsible_row_mXE67H_row_content = "<p>Made with materials that are safe for children, ensuring peace of mind for parents when used in nurseries or kids' rooms.</p>" %}
+
+  {% when "card-reader-pd-computer-hub" %}
+    {% assign collapsible_row_4mt3jc_heading = "Multi-Interface Connectivity" %}
+    {% assign collapsible_row_4mt3jc_row_content = "<p>Equipped with multiple ports, this hub offers versatile connectivity options for a range of devices, enhancing your computer's capabilities.</p>" %}
+    {% assign collapsible_row_zrhzGn_heading = "Built-In Card Reader" %}
+    {% assign collapsible_row_zrhzGn_row_content = "<p>Easily access and transfer data from SD and TF memory cards, ideal for photographers and designers working with large media files.</p>" %}
+    {% assign collapsible_row_8NYaGp_heading = "Power Delivery Technology" %}
+    {% assign collapsible_row_8NYaGp_row_content = "<p>Charge your laptop, tablet, or smartphone rapidly while simultaneously transferring files, thanks to integrated PD fast-charging.</p>" %}
+    {% assign collapsible_row_mXE67H_heading = "Compact and Portable" %}
+    {% assign collapsible_row_mXE67H_row_content = "<p>Its sleek, durable design makes it easy to carry in your laptop bag, providing essential functionality without adding bulk.</p>" %}
+
+  {% when "waterproof-action-camera" %}
+    {% assign collapsible_row_4mt3jc_heading = "Waterproof Design" %}
+    {% assign collapsible_row_4mt3jc_row_content = "<p>Dive into the action with confidence, as this camera is designed to perform flawlessly underwater and in wet conditions.</p>" %}
+    {% assign collapsible_row_zrhzGn_heading = "High-Definition Recording" %}
+    {% assign collapsible_row_zrhzGn_row_content = "<p>Capture every detail with stunning HD video and photo capabilities, ensuring clarity and precision in every frame.</p>" %}
+    {% assign collapsible_row_8NYaGp_heading = "Compact and Portable" %}
+    {% assign collapsible_row_8NYaGp_row_content = "<p>Lightweight and easy to carry, this camera is perfect for adventurers who are always on the move.</p>" %}
+    {% assign collapsible_row_mXE67H_heading = "Easy Mounting Options" %}
+    {% assign collapsible_row_mXE67H_row_content = "<p>Equipped with versatile mounting accessories, allowing you to attach the camera to helmets, bikes, and more for dynamic footage.</p>" %}
+
+  {% when "wireless-speaker" %}
+    {% assign collapsible_row_4mt3jc_heading = "Bluetooth 5.0 Technology" %}
+    {% assign collapsible_row_4mt3jc_row_content = "<p>Enjoy fast and reliable wireless streaming from any Bluetooth-enabled device, ensuring you can listen to your favorite tracks effortlessly.</p>" %}
+    {% assign collapsible_row_zrhzGn_heading = "Built-in Stereo Speakers" %}
+    {% assign collapsible_row_zrhzGn_row_content = "<p>Experience crystal-clear audio with the integrated stereo sound system, delivering rich and immersive music quality.</p>" %}
+    {% assign collapsible_row_8NYaGp_heading = "Retro Turntable Design" %}
+    {% assign collapsible_row_8NYaGp_row_content = "<p>Add a vintage touch to your decor with the elegant design of a classic vinyl record player, perfect for any music enthusiast.</p>" %}
+    {% assign collapsible_row_mXE67H_heading = "RGB Projection Lamp Effect" %}
+    {% assign collapsible_row_mXE67H_row_content = "<p>Enhance your listening environment with dynamic RGB lighting, creating a vibrant and colorful atmosphere.</p>" %}
+
+{% endcase %}
+{% assign custom_handles = "vital-ring,waterproof-automatic-steel-watch,portable-thermal-printer,m47-tws-waterproof-hi-fi-earbuds,usb-c-hub-dock,magnetic-power-bank,magnetic-power-bank,portable-power-bank,wireless-earbuds,bluetooth-50-earbuds,touch-screen-wireless-earbuds,wireless-speaker,zealot-s51-pro-40w-wireless-speaker,40x60-hd-monocular-scope,wireless-bluetooth-headphones,spiral-phone-holder,luminous-night-light,card-reader-pd-computer-hub,waterproof-action-camera,wireless-speaker" | split: "," %}
+
+
+
+{% assign has_custom_data = false %}
+  
+{% for handle in custom_handles %}
+  {% if handle == product.handle %}
+    {% assign has_custom_data = true %}
+  {% endif %}
+{% endfor %}
+
+
+{% if has_custom_data %}
+  <div class="color-{{ section.settings.color_scheme }} gradient">
+    <div class="collapsible-content collapsible-{{ section.settings.layout }}-layout isolate{% if section.settings.layout == 'section' %} page-width{% elsif section.settings.layout == 'none' %} content-container content-container--full-width{% endif %}">
+      <div class="collapsible-content__wrapper section-{{ section.id }}-padding{% if section.settings.layout == 'section' %} content-container color-{{ section.settings.container_color_scheme }} gradient{% endif %}">
+        <div class="{% if section.settings.image == blank %}collapsible-content-wrapper-narrow{% else %}page-width{% endif %}">
+          <div class="collapsible-content__header" style="text-align: {{ section.settings.heading_alignment }};">
+            {% if section.settings.caption != blank %}
+              <p class="caption-with-letter-spacing">{{ section.settings.caption | escape }}</p>
+            {% endif %}
+            {% if section.settings.heading != blank %}
+              <h2 class="collapsible-content__heading inline-richtext {{ section.settings.heading_size }}">
+                {{ section.settings.heading }}
+              </h2>
+            {% else %}
+              <h2 class="visually-hidden">{{ 'accessibility.collapsible_content_title' | t }}</h2>
+            {% endif %}
+          </div>
+          <div class="grid grid--1-col grid--2-col-tablet collapsible-content__grid{% if section.settings.desktop_layout == 'image_second' %} collapsible-content__grid--reverse{% endif %}">
+            {% if section.settings.image != blank %}
+              <div class="grid__item collapsible-content__grid-item">
+                <div class="collapsible-content__media collapsible-content__media--{{ section.settings.image_ratio }} media global-media-settings gradient" {% if section.settings.image_ratio == 'adapt' %}style="padding-bottom: {{ 1 | divided_by: section.settings.image.aspect_ratio | times: 100 }}%;"{% endif %}>
+                  {{ section.settings.image | image_url: width: 3200 | image_tag }}
+                </div>
+              </div>
+            {% endif %}
+            <div class="grid__item">
+              {% for block in section.blocks %}
+                {% assign heading_var = block.id | append: "_heading" %}
+                {% assign row_content_var = block.id | append: "_row_content" %}
+                {% assign override_heading = self[heading_var] | default: block.settings.heading %}
+                {% assign override_row_content = self[row_content_var] | default: block.settings.row_content %}
+                <div class="accordion{% if section.settings.layout == 'row' %} content-container color-{{ section.settings.container_color_scheme }} gradient{% endif %}" {{ block.shopify_attributes }}>
+                  <details id="Details-{{ block.id }}-{{ section.id }}" {% if section.settings.open_first_collapsible_row and forloop.first %}open{% endif %}>
+                    <summary id="Summary-{{ block.id }}-{{ section.id }}">
+                      {% render 'icon-accordion', icon: block.settings.icon %}
+                      <h3 class="accordion__title inline-richtext h4">
+                        {{ override_heading }}
+                      </h3>
+                      {% render 'icon-caret' %}
+                    </summary>
+                    <div class="accordion__content rte" id="CollapsibleAccordion-{{ block.id }}-{{ section.id }}" role="region" aria-labelledby="Summary-{{ block.id }}-{{ section.id }}">
+                      {{ override_row_content }}
+                    </div>
+                  </details>
+                </div>
+              {% endfor %}
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+{% endif %}
+
+
+{% schema %}
+{
+  "name": "t:sections.collapsible_content.name",
+  "tag": "section",
+  "class": "section",
+  "disabled_on": {
+    "groups": ["header", "footer"]
+  },
+  "settings": [
+    {
+      "type": "text",
+      "id": "caption",
+      "label": "t:sections.collapsible_content.settings.caption.label"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading",
+      "label": "t:sections.collapsible_content.settings.heading.label",
+      "default": "Collapsible content"
+    },
+    {
+      "type": "select",
+      "id": "heading_size",
+      "options": [
+        {
+          "value": "h2",
+          "label": "t:sections.all.heading_size.options__1.label"
+        },
+        {
+          "value": "h1",
+          "label": "t:sections.all.heading_size.options__2.label"
+        },
+        {
+          "value": "h0",
+          "label": "t:sections.all.heading_size.options__3.label"
+        }
+      ],
+      "default": "h1",
+      "label": "t:sections.all.heading_size.label"
+    },
+    {
+      "type": "select",
+      "id": "heading_alignment",
+      "label": "t:sections.collapsible_content.settings.heading_alignment.label",
+      "options": [
+        {
+          "value": "left",
+          "label": "t:sections.collapsible_content.settings.heading_alignment.options__1.label"
+        },
+        {
+          "value": "center",
+          "label": "t:sections.collapsible_content.settings.heading_alignment.options__2.label"
+        },
+        {
+          "value": "right",
+          "label": "t:sections.collapsible_content.settings.heading_alignment.options__3.label"
+        }
+      ],
+      "default": "center"
+    },
+    {
+      "type": "select",
+      "id": "layout",
+      "label": "t:sections.collapsible_content.settings.layout.label",
+      "options": [
+        {
+          "value": "none",
+          "label": "t:sections.collapsible_content.settings.layout.options__1.label"
+        },
+        {
+          "value": "row",
+          "label": "t:sections.collapsible_content.settings.layout.options__2.label"
+        },
+        {
+          "value": "section",
+          "label": "t:sections.collapsible_content.settings.layout.options__3.label"
+        }
+      ],
+      "default": "none"
+    },
+    {
+      "type": "color_scheme",
+      "id": "color_scheme",
+      "label": "t:sections.all.colors.label",
+      "default": "scheme-1"
+    },
+    {
+      "type": "color_scheme",
+      "id": "container_color_scheme",
+      "label": "t:sections.collapsible_content.settings.container_color_scheme.label",
+      "info": "t:sections.collapsible_content.settings.container_color_scheme.info",
+      "default": "scheme-2"
+    },
+    {
+      "type": "checkbox",
+      "id": "open_first_collapsible_row",
+      "default": false,
+      "label": "t:sections.collapsible_content.settings.open_first_collapsible_row.label"
+    },
+    {
+      "type": "header",
+      "content": "t:sections.collapsible_content.settings.header.content"
+    },
+    {
+      "type": "image_picker",
+      "id": "image",
+      "label": "t:sections.collapsible_content.settings.image.label"
+    },
+    {
+      "type": "select",
+      "id": "image_ratio",
+      "options": [
+        {
+          "value": "adapt",
+          "label": "t:sections.collapsible_content.settings.image_ratio.options__1.label"
+        },
+        {
+          "value": "small",
+          "label": "t:sections.collapsible_content.settings.image_ratio.options__2.label"
+        },
+        {
+          "value": "large",
+          "label": "t:sections.collapsible_content.settings.image_ratio.options__3.label"
+        }
+      ],
+      "default": "adapt",
+      "label": "t:sections.collapsible_content.settings.image_ratio.label"
+    },
+    {
+      "type": "select",
+      "id": "desktop_layout",
+      "options": [
+        {
+          "value": "image_first",
+          "label": "t:sections.collapsible_content.settings.desktop_layout.options__1.label"
+        },
+        {
+          "value": "image_second",
+          "label": "t:sections.collapsible_content.settings.desktop_layout.options__2.label"
+        }
+      ],
+      "default": "image_second",
+      "label": "t:sections.collapsible_content.settings.desktop_layout.label",
+      "info": "t:sections.collapsible_content.settings.desktop_layout.info"
+    },
+    {
+      "type": "header",
+      "content": "t:sections.all.padding.section_padding_heading"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "label": "t:sections.all.padding.padding_top",
+      "default": 36
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "label": "t:sections.all.padding.padding_bottom",
+      "default": 36
+    }
+  ],
+  "blocks": [
+    {
+      "type": "collapsible_row",
+      "name": "t:sections.collapsible_content.blocks.collapsible_row.name",
+      "settings": [
+        {
+          "type": "text",
+          "id": "heading",
+          "default": "Collapsible row",
+          "label": "t:sections.collapsible_content.blocks.collapsible_row.settings.heading.label",
+          "info": "t:sections.collapsible_content.blocks.collapsible_row.settings.heading.info"
+        },
+        {
+          "type": "select",
+          "id": "icon",
+          "options": [
+            {
+              "value": "none",
+              "label": "t:sections.collapsible_content.blocks.collapsible_row.settings.icon.options__1.label"
+            },
+            {
+              "value": "apple",
+              "label": "t:sections.collapsible_content.blocks.collapsible_row.settings.icon.options__2.label"
+            },
+            {
+              "value": "banana",
+              "label": "t:sections.collapsible_content.blocks.collapsible_row.settings.icon.options__3.label"
+            },
+            {
+              "value": "bottle",
+              "label": "t:sections.collapsible_content.blocks.collapsible_row.settings.icon.options__4.label"
+            },
+            {
+              "value": "box",
+              "label": "t:sections.collapsible_content.blocks.collapsible_row.settings.icon.options__5.label"
+            },
+            {
+              "value": "carrot",
+              "label": "t:sections.collapsible_content.blocks.collapsible_row.settings.icon.options__6.label"
+            },
+            {
+              "value": "chat_bubble",
+              "label": "t:sections.collapsible_content.blocks.collapsible_row.settings.icon.options__7.label"
+            },
+            {
+              "value": "check_mark",
+              "label": "t:sections.collapsible_content.blocks.collapsible_row.settings.icon.options__8.label"
+            },
+            {
+              "value": "clipboard",
+              "label": "t:sections.collapsible_content.blocks.collapsible_row.settings.icon.options__9.label"
+            },
+            {
+              "value": "dairy",
+              "label": "t:sections.collapsible_content.blocks.collapsible_row.settings.icon.options__10.label"
+            },
+            {
+              "value": "dairy_free",
+              "label": "t:sections.collapsible_content.blocks.collapsible_row.settings.icon.options__11.label"
+            },
+            {
+              "value": "dryer",
+              "label": "t:sections.collapsible_content.blocks.collapsible_row.settings.icon.options__12.label"
+            },
+            {
+              "value": "eye",
+              "label": "t:sections.collapsible_content.blocks.collapsible_row.settings.icon.options__13.label"
+            },
+            {
+              "value": "fire",
+              "label": "t:sections.collapsible_content.blocks.collapsible_row.settings.icon.options__14.label"
+            },
+            {
+              "value": "gluten_free",
+              "label": "t:sections.collapsible_content.blocks.collapsible_row.settings.icon.options__15.label"
+            },
+            {
+              "value": "heart",
+              "label": "t:sections.collapsible_content.blocks.collapsible_row.settings.icon.options__16.label"
+            },
+            {
+              "value": "iron",
+              "label": "t:sections.collapsible_content.blocks.collapsible_row.settings.icon.options__17.label"
+            },
+            {
+              "value": "leaf",
+              "label": "t:sections.collapsible_content.blocks.collapsible_row.settings.icon.options__18.label"
+            },
+            {
+              "value": "leather",
+              "label": "t:sections.collapsible_content.blocks.collapsible_row.settings.icon.options__19.label"
+            },
+            {
+              "value": "lightning_bolt",
+              "label": "t:sections.collapsible_content.blocks.collapsible_row.settings.icon.options__20.label"
+            },
+            {
+              "value": "lipstick",
+              "label": "t:sections.collapsible_content.blocks.collapsible_row.settings.icon.options__21.label"
+            },
+            {
+              "value": "lock",
+              "label": "t:sections.collapsible_content.blocks.collapsible_row.settings.icon.options__22.label"
+            },
+            {
+              "value": "map_pin",
+              "label": "t:sections.collapsible_content.blocks.collapsible_row.settings.icon.options__23.label"
+            },
+            {
+              "value": "nut_free",
+              "label": "t:sections.collapsible_content.blocks.collapsible_row.settings.icon.options__24.label"
+            },
+            {
+              "value": "pants",
+              "label": "t:sections.collapsible_content.blocks.collapsible_row.settings.icon.options__25.label"
+            },
+            {
+              "value": "paw_print",
+              "label": "t:sections.collapsible_content.blocks.collapsible_row.settings.icon.options__26.label"
+            },
+            {
+              "value": "pepper",
+              "label": "t:sections.collapsible_content.blocks.collapsible_row.settings.icon.options__27.label"
+            },
+            {
+              "value": "perfume",
+              "label": "t:sections.collapsible_content.blocks.collapsible_row.settings.icon.options__28.label"
+            },
+            {
+              "value": "plane",
+              "label": "t:sections.collapsible_content.blocks.collapsible_row.settings.icon.options__29.label"
+            },
+            {
+              "value": "plant",
+              "label": "t:sections.collapsible_content.blocks.collapsible_row.settings.icon.options__30.label"
+            },
+            {
+              "value": "price_tag",
+              "label": "t:sections.collapsible_content.blocks.collapsible_row.settings.icon.options__31.label"
+            },
+            {
+              "value": "question_mark",
+              "label": "t:sections.collapsible_content.blocks.collapsible_row.settings.icon.options__32.label"
+            },
+            {
+              "value": "recycle",
+              "label": "t:sections.collapsible_content.blocks.collapsible_row.settings.icon.options__33.label"
+            },
+            {
+              "value": "return",
+              "label": "t:sections.collapsible_content.blocks.collapsible_row.settings.icon.options__34.label"
+            },
+            {
+              "value": "ruler",
+              "label": "t:sections.collapsible_content.blocks.collapsible_row.settings.icon.options__35.label"
+            },
+            {
+              "value": "serving_dish",
+              "label": "t:sections.collapsible_content.blocks.collapsible_row.settings.icon.options__36.label"
+            },
+            {
+              "value": "shirt",
+              "label": "t:sections.collapsible_content.blocks.collapsible_row.settings.icon.options__37.label"
+            },
+            {
+              "value": "shoe",
+              "label": "t:sections.collapsible_content.blocks.collapsible_row.settings.icon.options__38.label"
+            },
+            {
+              "value": "silhouette",
+              "label": "t:sections.collapsible_content.blocks.collapsible_row.settings.icon.options__39.label"
+            },
+            {
+              "value": "snowflake",
+              "label": "t:sections.collapsible_content.blocks.collapsible_row.settings.icon.options__40.label"
+            },
+            {
+              "value": "star",
+              "label": "t:sections.collapsible_content.blocks.collapsible_row.settings.icon.options__41.label"
+            },
+            {
+              "value": "stopwatch",
+              "label": "t:sections.collapsible_content.blocks.collapsible_row.settings.icon.options__42.label"
+            },
+            {
+              "value": "truck",
+              "label": "t:sections.collapsible_content.blocks.collapsible_row.settings.icon.options__43.label"
+            },
+            {
+              "value": "washing",
+              "label": "t:sections.collapsible_content.blocks.collapsible_row.settings.icon.options__44.label"
+            }
+          ],
+          "default": "check_mark",
+          "label": "t:sections.collapsible_content.blocks.collapsible_row.settings.icon.label"
+        },
+        {
+          "type": "richtext",
+          "id": "row_content",
+          "label": "t:sections.collapsible_content.blocks.collapsible_row.settings.row_content.label"
+        },
+        {
+          "type": "page",
+          "id": "page",
+          "label": "t:sections.collapsible_content.blocks.collapsible_row.settings.page.label"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "t:sections.collapsible_content.presets.name",
+      "blocks": [
+        {
+          "type": "collapsible_row"
+        },
+        {
+          "type": "collapsible_row"
+        },
+        {
+          "type": "collapsible_row"
+        },
+        {
+          "type": "collapsible_row"
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}
+{% comment %}
+
+This file has been rewritten to preserve the original behavior.
+
+---
+Changes:
+- from: "{% assign override_heading = [heading_var] | default: block.settings.heading
+    %}"
+  to: "{% assign override_heading = self[heading_var] | default: block.settings.heading
+    %}"
+  position: 24401..24484
+- from: "{% assign override_row_content = [row_content_var] | default: block.settings.row_content
+    %}"
+  to: "{% assign override_row_content = self[row_content_var] | default: block.settings.row_content
+    %}"
+  position: 24501..24596
+{% endcomment %}
